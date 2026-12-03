@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:11:10Z",
+  "generatedAt": "2026-12-03T07:55:57Z",
   "inventory": {
     "failedRepos": [],
     "images": {
@@ -292,13 +292,13 @@
       "ghcr.io/sirkirby/unifi-network-mcp": {
         "pins": [
           {
-            "digest": "sha256:998a13aca929db477158fd4efb94a6189ec8cc200f2fb391a61e8d888797c2a3",
+            "digest": "sha256:33ceb50cf878b80250d56f259ea73b08de54e689a217a0ae780c7c1441fd02a2",
             "repo": "anthony-spruyt/spruyt-labs",
-            "tag": "0.50.2"
+            "tag": "0.50.3"
           }
         ],
         "tags": [
-          "0.50.2"
+          "0.50.3"
         ]
       },
       "ghcr.io/spegel-org/helm-charts/spegel": {
@@ -824,6 +824,36 @@
     ],
     "ghcr.io/berriai/litellm-non_root": [
       {
+        "digest": "sha256:2a97c9d9c36c71d984abcf6ed47d2b38a43c548bff879dc706711f0906c7bb07",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796240090,
+        "tag": "v1.108.23-lts"
+      },
+      {
+        "digest": "sha256:2a97c9d9c36c71d984abcf6ed47d2b38a43c548bff879dc706711f0906c7bb07",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796240090,
+        "tag": "1.108.23-lts"
+      },
+      {
+        "digest": "sha256:2a97c9d9c36c71d984abcf6ed47d2b38a43c548bff879dc706711f0906c7bb07",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796240090,
+        "tag": "1.108.23"
+      },
+      {
+        "digest": "sha256:2a97c9d9c36c71d984abcf6ed47d2b38a43c548bff879dc706711f0906c7bb07",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796240090,
+        "tag": "v1.108.23"
+      },
+      {
+        "digest": "sha256:2a97c9d9c36c71d984abcf6ed47d2b38a43c548bff879dc706711f0906c7bb07",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796240090,
+        "tag": "lts"
+      },
+      {
         "digest": "sha256:2e20cae2bb16defe67a56be7804f995e6816373db00790d023a40e040fc96e56",
         "firstSeen": 1796181070,
         "pushedAt": 1796170201,
@@ -846,12 +876,6 @@
         "firstSeen": 1796181070,
         "pushedAt": 1796170201,
         "tag": "v1.108.22"
-      },
-      {
-        "digest": "sha256:2e20cae2bb16defe67a56be7804f995e6816373db00790d023a40e040fc96e56",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796170201,
-        "tag": "lts"
       },
       {
         "digest": "sha256:307d3402a8c4c6bcc6b2582efb1e18f4bcc7c6bd15590b7f99ab8c737005fc20",
@@ -1236,18 +1260,6 @@
         "firstSeen": 1794988018,
         "pushedAt": 1794965632,
         "tag": "v1.110.0"
-      },
-      {
-        "digest": "sha256:abfc965b8c832677f4614844333709a9b651a13473316b9e9d08ff8b5d4078d8",
-        "firstSeen": 1794988018,
-        "pushedAt": 1794954402,
-        "tag": "v1.108.11-lts"
-      },
-      {
-        "digest": "sha256:abfc965b8c832677f4614844333709a9b651a13473316b9e9d08ff8b5d4078d8",
-        "firstSeen": 1794988018,
-        "pushedAt": 1794954402,
-        "tag": "1.108.11-lts"
       },
       {
         "digest": "sha256:abfc965b8c832677f4614844333709a9b651a13473316b9e9d08ff8b5d4078d8",
@@ -3104,16 +3116,22 @@
     ],
     "ghcr.io/controlplaneio-fluxcd/flux-operator-manifests": [
       {
-        "digest": "sha256:0cd5c2a6ed87bebc235f12b73091b2fd1cf836b851f17b19887545450fd70d12",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796145030,
-        "tag": "v0.64.0-1796145018"
+        "digest": "sha256:d9fd63f76f926612fac0a3d9fe2610772146bc46c7b99d090e5b2ff4d0ca33ed",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796207829,
+        "tag": "v0.64.0-1796207817"
+      },
+      {
+        "digest": "sha256:d9fd63f76f926612fac0a3d9fe2610772146bc46c7b99d090e5b2ff4d0ca33ed",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796207829,
+        "tag": "latest"
       },
       {
         "digest": "sha256:0cd5c2a6ed87bebc235f12b73091b2fd1cf836b851f17b19887545450fd70d12",
         "firstSeen": 1796181070,
         "pushedAt": 1796145030,
-        "tag": "latest"
+        "tag": "v0.64.0-1796145018"
       },
       {
         "digest": "sha256:ee4ad1e5e3128e57ae01a43d0f38051fb539ef7cc5b356154c428b64f9ce2e35",
@@ -3426,12 +3444,6 @@
         "firstSeen": 1793853272,
         "pushedAt": 1781172153,
         "tag": "v0.52.0-1781172141"
-      },
-      {
-        "digest": "sha256:cb8413e9db063ebcbf7d847924dea24e10648b6b3e939cce13cb51336932c770",
-        "firstSeen": 1793853272,
-        "pushedAt": 1781099992,
-        "tag": "v0.52.0"
       }
     ],
     "ghcr.io/coredns/charts/coredns": [
@@ -4012,78 +4024,6 @@
         "firstSeen": 1793853272,
         "pushedAt": 1792684450,
         "tag": "2.96.1"
-      },
-      {
-        "digest": "sha256:9389d7cf8af7dcd0079ce76820705789c3298451694f98bd15a632a6c2e6735f",
-        "firstSeen": 1793853272,
-        "pushedAt": 1792683176,
-        "tag": "2.96.0"
-      },
-      {
-        "digest": "sha256:41f03f45896081afbb109ef8b158839bfe01c180dba5409c4f346ca668afeb1c",
-        "firstSeen": 1793853272,
-        "pushedAt": 1792618971,
-        "tag": "2.95.0"
-      },
-      {
-        "digest": "sha256:b23767667690ff51318ede6b16d321b2f966c6be9897d3f0b777426d03dff88b",
-        "firstSeen": 1793853272,
-        "pushedAt": 1792390887,
-        "tag": "2.94.3"
-      },
-      {
-        "digest": "sha256:878c8f420c694f47c0e6c1e7562991763318ef7d5b1e8a9e1da3683d5d0e2bcc",
-        "firstSeen": 1795815059,
-        "pushedAt": 1792316097,
-        "tag": "2.94.2"
-      },
-      {
-        "digest": "sha256:17af9324a4c3e821b8ee4f74cf7345d88b43dfa2e6988b08a1470106d077bbaa",
-        "firstSeen": 1795815059,
-        "pushedAt": 1792313417,
-        "tag": "2.94.1"
-      },
-      {
-        "digest": "sha256:7586839fd48002b90a400ffd3955bf5c4c12893807427aad4aeaa2c889681b65",
-        "firstSeen": 1795815059,
-        "pushedAt": 1792075808,
-        "tag": "2.94.0"
-      },
-      {
-        "digest": "sha256:e44e62aa9cf72410bce3a0b5189983fc59aa5773452fbd6ced8993c1b5d25b72",
-        "firstSeen": 1795815059,
-        "pushedAt": 1791998203,
-        "tag": "2.93.0"
-      },
-      {
-        "digest": "sha256:53cc0cdc12a12af929751c2898fda0317fae029e07b142c06d79e5243e8b851f",
-        "firstSeen": 1795815059,
-        "pushedAt": 1791288758,
-        "tag": "2.92.1"
-      },
-      {
-        "digest": "sha256:cee19231e1b490e57cc8755b5688478697112e54e7cbeb62e616dd09ff8867c1",
-        "firstSeen": 1795815059,
-        "pushedAt": 1791285714,
-        "tag": "2.92.0"
-      },
-      {
-        "digest": "sha256:f5505daf0d75bba3533c98e148c30f6d2e7482569f75920886b4f6f18937943b",
-        "firstSeen": 1795815059,
-        "pushedAt": 1790878017,
-        "tag": "2.91.0"
-      },
-      {
-        "digest": "sha256:5015cb75cc129894af1b05152d589966c5b135097b6a877086458a213b0f1faf",
-        "firstSeen": 1795815059,
-        "pushedAt": 1790522307,
-        "tag": "2.90.0"
-      },
-      {
-        "digest": "sha256:6e852750079f073cb34513b0d86829e166075c6c3802a66fbdf9d6e6ce4d70c7",
-        "firstSeen": 1795815059,
-        "pushedAt": 1790166031,
-        "tag": "2.89.0"
       }
     ],
     "ghcr.io/devcontainers/features/github-cli": [
@@ -5716,15 +5656,15 @@
     ],
     "ghcr.io/mcxboxbroadcast/standalone": [
       {
-        "digest": "sha256:6a8c8ad0442f12b6d7cfcafd948c116cd6471429d8ad2254344ec313d9518462",
-        "firstSeen": 1794867925,
-        "pushedAt": 1794835630,
+        "digest": "sha256:80b37d1d8ef9d1f670e8e512851aba031ff27399b11ccccbed03e64e6465eefb",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796248239,
         "tag": "master"
       },
       {
-        "digest": "sha256:6a8c8ad0442f12b6d7cfcafd948c116cd6471429d8ad2254344ec313d9518462",
-        "firstSeen": 1794867925,
-        "pushedAt": 1794835630,
+        "digest": "sha256:80b37d1d8ef9d1f670e8e512851aba031ff27399b11ccccbed03e64e6465eefb",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796248239,
         "tag": "latest"
       }
     ],
@@ -6926,40 +6866,16 @@
         "tag": "v1.37.0-beta.0-fat"
       },
       {
-        "digest": "sha256:3a494b247f724472ad67c6f31c1b7b908afb6d3195e176bcf53db6c19e77e931",
-        "firstSeen": 1793853272,
-        "pushedAt": 1784139687,
-        "tag": "v1.37.0-alpha.3"
-      },
-      {
-        "digest": "sha256:2c93c942f0f2cdc3ed87fa0b1747b0c3cd43bef6b76b1db500044473cf80d9db",
-        "firstSeen": 1793853272,
-        "pushedAt": 1784139681,
-        "tag": "v1.37.0-alpha.3-fat"
-      },
-      {
         "digest": "sha256:e594fcc880e6d2816b3334e4ddfd586b420ca8c3a4dd2b40e9de1571e69e559a",
         "firstSeen": 1793853272,
         "pushedAt": 1781268832,
         "tag": "v1.36.2"
       },
       {
-        "digest": "sha256:8b58e5c8443347fff55fd27adc1a6605cc4b1fd1cad451eb3d16a911f04fcf1b",
-        "firstSeen": 1793853272,
-        "pushedAt": 1781268827,
-        "tag": "v1.36.2-fat"
-      },
-      {
         "digest": "sha256:e35862bd03e57c656bf2daec14086e1294e20eae0f5079163d04e977f8999173",
         "firstSeen": 1793853272,
         "pushedAt": 1781268702,
         "tag": "v1.35.6"
-      },
-      {
-        "digest": "sha256:b1fb3845f80237d75c8c152fe0ef6a41b700e764772ce4998b85300b1ab391e2",
-        "firstSeen": 1793853272,
-        "pushedAt": 1781268696,
-        "tag": "v1.35.6-fat"
       },
       {
         "digest": "sha256:9a921a1a075e7fb0a30ccf58f565ca5b46eea0c00d409706b05ea3743ba96500",
@@ -6970,28 +6886,70 @@
     ],
     "ghcr.io/sirkirby/unifi-network-mcp": [
       {
+        "digest": "sha256:49dc85effc20318f0667942c7288f91b91df4ca1fab6a525a9a2d438efc241af",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796248011,
+        "tag": "sha-ab0d5fe"
+      },
+      {
+        "digest": "sha256:49dc85effc20318f0667942c7288f91b91df4ca1fab6a525a9a2d438efc241af",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796248011,
+        "tag": "main"
+      },
+      {
+        "digest": "sha256:ed4bde12d26624c224145db92b10e43eb2263650fb9ca79a462c10611693dbf0",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796239955,
+        "tag": "0.53.2"
+      },
+      {
+        "digest": "sha256:ed4bde12d26624c224145db92b10e43eb2263650fb9ca79a462c10611693dbf0",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796239955,
+        "tag": "latest"
+      },
+      {
+        "digest": "sha256:03870f4835afff743c7864b5537a1d6b1328efb3da55317aac282adf023c3fe7",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796239916,
+        "tag": "sha-d2c8bf4"
+      },
+      {
+        "digest": "sha256:d2b617a01f82ceff93aaa43d6f04d4725d11420d81942daf6314871042bf5433",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796239642,
+        "tag": "sha-3af7f84"
+      },
+      {
+        "digest": "sha256:2cfddcb1da9a9d18a3f396ba603a35e2eb2b5615cec8c342779e60752df6af89",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796235338,
+        "tag": "sha-eebfb5f"
+      },
+      {
+        "digest": "sha256:02e0aeeb18beab1f1efb43d03243c9804a239186f5c982c22afad94e4d15a338",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796234456,
+        "tag": "sha-c195282"
+      },
+      {
+        "digest": "sha256:2462de11e1c53d956c79a7b83700327ffa42384c2bc4338bad0c595fe2bcbb89",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796225660,
+        "tag": "sha-211df68"
+      },
+      {
         "digest": "sha256:526125df32e8b7420f2039d9a618a64dbde3662c047535e5edf1653e6fea4cbf",
         "firstSeen": 1795985154,
         "pushedAt": 1795983458,
         "tag": "sha-8e6d8a7"
       },
       {
-        "digest": "sha256:526125df32e8b7420f2039d9a618a64dbde3662c047535e5edf1653e6fea4cbf",
-        "firstSeen": 1795985154,
-        "pushedAt": 1795983458,
-        "tag": "main"
-      },
-      {
         "digest": "sha256:e5e9c6d44cc594fe3d15ffc9c6c5aed3b645dca82127f842b97b17a914f10c59",
         "firstSeen": 1795985154,
         "pushedAt": 1795983451,
         "tag": "0.53.1"
-      },
-      {
-        "digest": "sha256:e5e9c6d44cc594fe3d15ffc9c6c5aed3b645dca82127f842b97b17a914f10c59",
-        "firstSeen": 1795985154,
-        "pushedAt": 1795983451,
-        "tag": "latest"
       },
       {
         "digest": "sha256:6d629095286d4ecc1433f1334b0362fc557a2fe1a90c0f89631638366bfedc04",
@@ -7600,88 +7558,10 @@
         "tag": "sha-8284ab5"
       },
       {
-        "digest": "sha256:ec7323aef44cac01862c6d45a38b55131af24d3d32054c1a8d40f4e8812d7ecf",
-        "firstSeen": 1795289662,
-        "pushedAt": 1795284408,
-        "tag": "sha-3085175"
-      },
-      {
-        "digest": "sha256:f2425d8dcce7b9ebf29d4ffbc7149a9da731d1f41174d784f00f198f9dfee84f",
-        "firstSeen": 1795289662,
-        "pushedAt": 1795284065,
-        "tag": "sha-7f7cf26"
-      },
-      {
-        "digest": "sha256:b480b2299e007159828aed3d79e1f5af852546d70d967d04d63c1200becd560f",
-        "firstSeen": 1795246159,
-        "pushedAt": 1795230302,
-        "tag": "sha-5d3e405"
-      },
-      {
         "digest": "sha256:86ccf7729ec8a89e47fe08cf3a2904d4d0aba1543202ba061222d89638b494b6",
         "firstSeen": 1795246159,
         "pushedAt": 1795229379,
         "tag": "0.50.0"
-      },
-      {
-        "digest": "sha256:0550ceb744adac725da879c0dbaa1c52a373d164d626f3d4698a6a07431f5444",
-        "firstSeen": 1795246159,
-        "pushedAt": 1795229303,
-        "tag": "sha-4a1ca07"
-      },
-      {
-        "digest": "sha256:4c1fd5ada25fcceb29dda047a1abe5fa432b3a374e320a103a341b53c201dff1",
-        "firstSeen": 1795246159,
-        "pushedAt": 1795229088,
-        "tag": "sha-71b9fef"
-      },
-      {
-        "digest": "sha256:2cd102b9830201da41e718b89076f178ff1d968e577345dd883ba951c37a475e",
-        "firstSeen": 1795246159,
-        "pushedAt": 1795227463,
-        "tag": "sha-79f0e13"
-      },
-      {
-        "digest": "sha256:ac7af882bc11fbfb9f3305ebe15c490b87c28c05d9ca81df6ed9ca784efccf76",
-        "firstSeen": 1795246159,
-        "pushedAt": 1795221956,
-        "tag": "sha-f194c81"
-      },
-      {
-        "digest": "sha256:2a64c971fb7f4c8b7f7fb2c03f4ab13f662e9638e23068e5f919b62b5ef16e19",
-        "firstSeen": 1795246159,
-        "pushedAt": 1795218845,
-        "tag": "sha-430bf32"
-      },
-      {
-        "digest": "sha256:88917ef431c46702cf4167feed5111dc9c7326601c9bd100b9b96df8d7d1e8a5",
-        "firstSeen": 1795246159,
-        "pushedAt": 1795218813,
-        "tag": "sha-64c25f2"
-      },
-      {
-        "digest": "sha256:12a1f8fb8ccbb6a91143161a5aa05f35246c4042370a1152e051abf960350ef3",
-        "firstSeen": 1795246159,
-        "pushedAt": 1795215172,
-        "tag": "sha-db2434a"
-      },
-      {
-        "digest": "sha256:5f37e7a83d265aa06aa81e58fb3e740c27ab5c8766c6155d6114a210056b7792",
-        "firstSeen": 1795246159,
-        "pushedAt": 1795207282,
-        "tag": "0.49.2"
-      },
-      {
-        "digest": "sha256:9c0db5d7a2f2314f7f87241dbca224c8b5940abd92eb87b652e82bc4829d6f05",
-        "firstSeen": 1795246159,
-        "pushedAt": 1795207271,
-        "tag": "sha-fc2d0a8"
-      },
-      {
-        "digest": "sha256:6b085d497508960d7728443370a4934aebb088fb74b35254f8e5130fe77270ce",
-        "firstSeen": 1795206992,
-        "pushedAt": 1795207035,
-        "tag": "sha-444fded"
       }
     ],
     "ghcr.io/spegel-org/helm-charts/spegel": [
@@ -9636,34 +9516,406 @@
     ],
     "mcr.microsoft.com/dotnet/aspnet": [
       {
+        "digest": "sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260461,
+        "tag": "10.0.15"
+      },
+      {
+        "digest": "sha256:d0497b535a3f200b4f7673236004c18efc2fd5288ce018cc88faa9721e5ef30d",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260460,
+        "tag": "10.0-noble-arm64v8"
+      },
+      {
+        "digest": "sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260460,
+        "tag": "10.0.15-noble"
+      },
+      {
+        "digest": "sha256:59b7bb0011a17fb87fce525c8feebc06b8979a0af61ae59d2d11c93ea51d7abb",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260459,
+        "tag": "10.0.15-noble-arm32v7"
+      },
+      {
+        "digest": "sha256:59b7bb0011a17fb87fce525c8feebc06b8979a0af61ae59d2d11c93ea51d7abb",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260457,
+        "tag": "10.0-noble-arm32v7"
+      },
+      {
+        "digest": "sha256:d0497b535a3f200b4f7673236004c18efc2fd5288ce018cc88faa9721e5ef30d",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260456,
+        "tag": "10.0.15-noble-arm64v8"
+      },
+      {
+        "digest": "sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260401,
+        "tag": "10.0"
+      },
+      {
+        "digest": "sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260401,
+        "tag": "10.0-noble"
+      },
+      {
+        "digest": "sha256:081617753619f9111e62790524909f9126e2a0fe3846dd0a25a4abd53be8b35f",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260399,
+        "tag": "10.0-noble-amd64"
+      },
+      {
+        "digest": "sha256:081617753619f9111e62790524909f9126e2a0fe3846dd0a25a4abd53be8b35f",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260399,
+        "tag": "10.0.15-noble-amd64"
+      },
+      {
+        "digest": "sha256:5adc4b3991a488793d038f110b86d1faef11f053a3975861b7de982d3ce48de1",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232341,
+        "tag": "11.0-azurelinux3.0"
+      },
+      {
+        "digest": "sha256:a84bc8546dce7b25c8bd4b51b331e407dcdfe78dd201fba7a77a601d60e9eea1",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232340,
+        "tag": "11.0.0-azurelinux3.0-arm64v8"
+      },
+      {
+        "digest": "sha256:0664aa1bc382deafb4d5ae77cf63e73fd93c299473403e672f0d67379e35f2d7",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232339,
+        "tag": "10.0-azurelinux3.0-arm64v8"
+      },
+      {
+        "digest": "sha256:ad2721259d9cbf404744c458b3921f220e587faf10b27d5c9e9eff48e55945cb",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232338,
+        "tag": "10.0-azurelinux3.0-amd64"
+      },
+      {
+        "digest": "sha256:a84bc8546dce7b25c8bd4b51b331e407dcdfe78dd201fba7a77a601d60e9eea1",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232337,
+        "tag": "11.0-azurelinux3.0-arm64v8"
+      },
+      {
+        "digest": "sha256:d86d09c1563b574b911211048cb75825aae6d3a89ff7f6f8ec5f65aee02f680b",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232335,
+        "tag": "11.0.0-azurelinux3.0-amd64"
+      },
+      {
+        "digest": "sha256:299040d3d7dca44ba533c2942f3e2352d20f131483bccab3c74eab77c5c59730",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232282,
+        "tag": "10.0.15-azurelinux3.0"
+      },
+      {
+        "digest": "sha256:0664aa1bc382deafb4d5ae77cf63e73fd93c299473403e672f0d67379e35f2d7",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232281,
+        "tag": "10.0.15-azurelinux3.0-arm64v8"
+      },
+      {
+        "digest": "sha256:299040d3d7dca44ba533c2942f3e2352d20f131483bccab3c74eab77c5c59730",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232280,
+        "tag": "10.0-azurelinux3.0"
+      },
+      {
+        "digest": "sha256:ad2721259d9cbf404744c458b3921f220e587faf10b27d5c9e9eff48e55945cb",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232280,
+        "tag": "10.0.15-azurelinux3.0-amd64"
+      },
+      {
+        "digest": "sha256:5adc4b3991a488793d038f110b86d1faef11f053a3975861b7de982d3ce48de1",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232280,
+        "tag": "11.0.0-azurelinux3.0"
+      },
+      {
+        "digest": "sha256:d86d09c1563b574b911211048cb75825aae6d3a89ff7f6f8ec5f65aee02f680b",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232279,
+        "tag": "11.0-azurelinux3.0-amd64"
+      },
+      {
+        "digest": "sha256:edaaad13b7fe5b0e503645e63245a81ff1433dd0c270bf531134121eada40f1b",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179036,
+        "tag": "10.0-resolute-chiseled-composite-extra"
+      },
+      {
         "digest": "sha256:7e235fa0149ae6335c452e448fa96d4491bfdd9b6665682297de62605ee5899f",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178996,
+        "pushedAt": 1796179036,
         "tag": "10.0-resolute-chiseled-composite-extra-arm32v7"
       },
       {
         "digest": "sha256:8c2b5776c9a3c8be114fd922572c19f06cfaa62115abc33c5ef62c762bf6300a",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178996,
+        "pushedAt": 1796179036,
         "tag": "10.0-resolute-chiseled-composite-extra-arm64v8"
       },
       {
         "digest": "sha256:7e235fa0149ae6335c452e448fa96d4491bfdd9b6665682297de62605ee5899f",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178996,
+        "pushedAt": 1796179035,
         "tag": "10.0.15-resolute-chiseled-composite-extra-arm32v7"
+      },
+      {
+        "digest": "sha256:b647af5e6e60681433bb28ad403dfc1033d129e04e23faa4574864b2d922ce23",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179008,
+        "tag": "11.0-resolute-chiseled-arm64v8"
+      },
+      {
+        "digest": "sha256:f2235755bd5791359beeb7e392ca38d713fcbc4b21c0c16d0ad79a2f97284c80",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179007,
+        "tag": "10.0-noble-chiseled-arm64v8"
+      },
+      {
+        "digest": "sha256:8dc9450831f5b86a50c7117d32fecbd372bc26908aae2a671beaaa74ff334ca0",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179007,
+        "tag": "10.0-noble-chiseled-composite"
+      },
+      {
+        "digest": "sha256:7f60a757f2e3054b616290bca4a50cb2f298f6b8a70b351e1740d623ff4b8edd",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179007,
+        "tag": "11.0-resolute-chiseled-extra-amd64"
+      },
+      {
+        "digest": "sha256:70712b6c919203daa97f686fc46797f8de0399696407e168fbfdef3630a42643",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179006,
+        "tag": "10.0-noble-chiseled-composite-arm32v7"
+      },
+      {
+        "digest": "sha256:f5f644e8ad7a542d3d477abe2bb9c4909c00a90f5c6a3c4cf7246231009f9149",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179006,
+        "tag": "10.0-noble-chiseled-composite-arm64v8"
+      },
+      {
+        "digest": "sha256:2137a160de52d832e824f4e88db5e74ad5abeac01d887a72d058fe67c2eeed12",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179006,
+        "tag": "10.0.15-resolute-chiseled-composite"
+      },
+      {
+        "digest": "sha256:7155f29d8f7a7e45497d1b47ff8ea880919f1a8879d02368cd63bec71ef8d5f0",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179006,
+        "tag": "11.0.0-resolute-chiseled-extra"
+      },
+      {
+        "digest": "sha256:25a199ca3990e0ac31c0fe5d19621d6ada23ce10fd8b68dcd01eef32439b4cb4",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179005,
+        "tag": "10.0-noble-chiseled-arm32v7"
+      },
+      {
+        "digest": "sha256:f5f644e8ad7a542d3d477abe2bb9c4909c00a90f5c6a3c4cf7246231009f9149",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179005,
+        "tag": "10.0.15-noble-chiseled-composite-arm64v8"
+      },
+      {
+        "digest": "sha256:00580128e59b17b294edbf00dddbc91881b358092f7a99cc574c9aadacf84ab0",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179005,
+        "tag": "10.0.15-resolute-chiseled-amd64"
+      },
+      {
+        "digest": "sha256:f21471603f9f0bc1154b5ba2c0452ecb990e3aa64922be9570526cc156e947f4",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179005,
+        "tag": "11.0-resolute-chiseled-composite-arm32v7"
+      },
+      {
+        "digest": "sha256:c91ba12e2a2bb88cdf0017c20c1001e80f1b8f160b920ddf4a991e2257ab8926",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179005,
+        "tag": "11.0-resolute-chiseled-extra-arm64v8"
+      },
+      {
+        "digest": "sha256:469d2585e4ed152c74960adc32bc48818d9ff422392b0f652120cba93a4b7a54",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179005,
+        "tag": "11.0.0-resolute-chiseled-composite-amd64"
+      },
+      {
+        "digest": "sha256:70712b6c919203daa97f686fc46797f8de0399696407e168fbfdef3630a42643",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179004,
+        "tag": "10.0.15-noble-chiseled-composite-arm32v7"
+      },
+      {
+        "digest": "sha256:6b0000ef3dd7ec7a763bb0b67983a1d5bca7542676d8fcfed68578522bb7e306",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179004,
+        "tag": "10.0.15-noble-chiseled-extra-arm64v8"
+      },
+      {
+        "digest": "sha256:91e6f4914c5768cab3c80ae41f0016f6d0cffd703830b11ee8ca40e9889765d7",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179004,
+        "tag": "11.0-resolute-arm32v7"
+      },
+      {
+        "digest": "sha256:fb542a17902a8b900554b77da3966f1d29d7e4b2a81aedfba74990cbf3a858c6",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179003,
+        "tag": "10.0.15-resolute-chiseled-arm32v7"
+      },
+      {
+        "digest": "sha256:3723d866fb35d0169bb7725184bd20cffe7dc90f0a20c24669db0086b53fbabc",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179003,
+        "tag": "11.0-resolute-amd64"
+      },
+      {
+        "digest": "sha256:1406eb24b0e789d50ff50868deff946617a6e6fca3eb9ba06f7b16e1b915eef3",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179003,
+        "tag": "11.0-resolute-chiseled-composite-extra"
+      },
+      {
+        "digest": "sha256:2e1fbb1d185907e374b28b52f5941674fc5fa3453d5e464f190b242112ba33ab",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179003,
+        "tag": "11.0-resolute-chiseled-composite-extra-amd64"
+      },
+      {
+        "digest": "sha256:529e320c926237e4e65460db697c580d8f83c0c573bb340e6846a7e8d46cb8bf",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179003,
+        "tag": "11.0.0-resolute"
+      },
+      {
+        "digest": "sha256:3723d866fb35d0169bb7725184bd20cffe7dc90f0a20c24669db0086b53fbabc",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179003,
+        "tag": "11.0.0-resolute-amd64"
+      },
+      {
+        "digest": "sha256:b647af5e6e60681433bb28ad403dfc1033d129e04e23faa4574864b2d922ce23",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179003,
+        "tag": "11.0.0-resolute-chiseled-arm64v8"
+      },
+      {
+        "digest": "sha256:a3810ab57d04af424957ff2e5ebacb8fa4ae41a2ff7b04b0514ab3a139dd2d7d",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179002,
+        "tag": "10.0-resolute-arm32v7"
+      },
+      {
+        "digest": "sha256:00580128e59b17b294edbf00dddbc91881b358092f7a99cc574c9aadacf84ab0",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179002,
+        "tag": "10.0-resolute-chiseled-amd64"
+      },
+      {
+        "digest": "sha256:7a4d337b5351dea2df8bfbae4c784f94ee74b29fd2cc142605b8303a5b203a4a",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179002,
+        "tag": "11.0.0-resolute-chiseled-amd64"
+      },
+      {
+        "digest": "sha256:2fdf7b4a62db07b3279d8d7c78fb6ae98e3789cf9943321088ebe34286b32fdf",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179001,
+        "tag": "10.0-noble-chiseled-composite-extra"
+      },
+      {
+        "digest": "sha256:76d45cf0b74e298e05300e9aea75b72d0fd61f663b4425000d010409596365a4",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179001,
+        "tag": "10.0-noble-chiseled-extra-arm32v7"
+      },
+      {
+        "digest": "sha256:d3cda008a191c232005f33df1d366a4c473c54ed11482b555e1aba08ac003c57",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179001,
+        "tag": "11.0.0-resolute-chiseled-composite-extra-arm64v8"
+      },
+      {
+        "digest": "sha256:a3810ab57d04af424957ff2e5ebacb8fa4ae41a2ff7b04b0514ab3a139dd2d7d",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179000,
+        "tag": "10.0.15-resolute-arm32v7"
+      },
+      {
+        "digest": "sha256:d3cda008a191c232005f33df1d366a4c473c54ed11482b555e1aba08ac003c57",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796179000,
+        "tag": "11.0-resolute-chiseled-composite-extra-arm64v8"
+      },
+      {
+        "digest": "sha256:469d2585e4ed152c74960adc32bc48818d9ff422392b0f652120cba93a4b7a54",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178999,
+        "tag": "11.0-resolute-chiseled-composite-amd64"
+      },
+      {
+        "digest": "sha256:af9e7eb070267f4cd3b05d082eb54fab49eebf728016daf28787a1ed5d5599b1",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178999,
+        "tag": "11.0-resolute-chiseled-composite-arm64v8"
+      },
+      {
+        "digest": "sha256:c91ba12e2a2bb88cdf0017c20c1001e80f1b8f160b920ddf4a991e2257ab8926",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178999,
+        "tag": "11.0.0-resolute-chiseled-extra-arm64v8"
+      },
+      {
+        "digest": "sha256:f2235755bd5791359beeb7e392ca38d713fcbc4b21c0c16d0ad79a2f97284c80",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178998,
+        "tag": "10.0.15-noble-chiseled-arm64v8"
       },
       {
         "digest": "sha256:8c2b5776c9a3c8be114fd922572c19f06cfaa62115abc33c5ef62c762bf6300a",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178996,
+        "pushedAt": 1796178998,
         "tag": "10.0.15-resolute-chiseled-composite-extra-arm64v8"
       },
       {
-        "digest": "sha256:edaaad13b7fe5b0e503645e63245a81ff1433dd0c270bf531134121eada40f1b",
+        "digest": "sha256:9a3539fc9df2027ed478fd1c5b751fcb3e10dd790205e9d825beb077827f2357",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178997,
+        "tag": "10.0-noble-chiseled-composite-extra-arm32v7"
+      },
+      {
+        "digest": "sha256:d6fe64f0b8c63c2d19630fc6d38dae0aba3f1fefbb5cb462b8fcabb3dbd43511",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178997,
+        "tag": "10.0-resolute-chiseled-extra-arm64v8"
+      },
+      {
+        "digest": "sha256:b948c1254dc67e04e167deb8f596ed60680985e91d07c125c875cacd069c06a5",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178996,
+        "tag": "10.0.15-resolute-chiseled-extra-amd64"
+      },
+      {
+        "digest": "sha256:079aa822427002f56a79b97a85a9d07a48fd416e093d9812a40f7cb8655fa334",
         "firstSeen": 1796181070,
         "pushedAt": 1796178995,
-        "tag": "10.0-resolute-chiseled-composite-extra"
+        "tag": "10.0-resolute-chiseled-composite-arm64v8"
       },
       {
         "digest": "sha256:edaaad13b7fe5b0e503645e63245a81ff1433dd0c270bf531134121eada40f1b",
@@ -9672,28 +9924,82 @@
         "tag": "10.0.15-resolute-chiseled-composite-extra"
       },
       {
-        "digest": "sha256:d3cda008a191c232005f33df1d366a4c473c54ed11482b555e1aba08ac003c57",
+        "digest": "sha256:ce94ee7702b0089614db3450d415a21a680bc937d5f711c617a4cdd5fd7a897b",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178988,
-        "tag": "11.0-resolute-chiseled-composite-extra-arm64v8"
+        "pushedAt": 1796178995,
+        "tag": "11.0.0-resolute-chiseled-composite"
       },
       {
-        "digest": "sha256:d3cda008a191c232005f33df1d366a4c473c54ed11482b555e1aba08ac003c57",
+        "digest": "sha256:079aa822427002f56a79b97a85a9d07a48fd416e093d9812a40f7cb8655fa334",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178988,
-        "tag": "11.0.0-resolute-chiseled-composite-extra-arm64v8"
+        "pushedAt": 1796178993,
+        "tag": "10.0.15-resolute-chiseled-composite-arm64v8"
+      },
+      {
+        "digest": "sha256:b948c1254dc67e04e167deb8f596ed60680985e91d07c125c875cacd069c06a5",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178991,
+        "tag": "10.0-resolute-chiseled-extra-amd64"
+      },
+      {
+        "digest": "sha256:9ff147edbb811d8943cef69d05ede5b54f1420e90e3485e2a09150b7ebc0a832",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178987,
+        "tag": "10.0.15-noble-chiseled"
+      },
+      {
+        "digest": "sha256:7a4d337b5351dea2df8bfbae4c784f94ee74b29fd2cc142605b8303a5b203a4a",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178987,
+        "tag": "11.0-resolute-chiseled-amd64"
+      },
+      {
+        "digest": "sha256:715baead9bf169e2dd8087021524dc5f6a2c8b3047883160afe9828491df05d8",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178986,
+        "tag": "10.0.15-resolute-amd64"
       },
       {
         "digest": "sha256:1406eb24b0e789d50ff50868deff946617a6e6fca3eb9ba06f7b16e1b915eef3",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178985,
-        "tag": "11.0-resolute-chiseled-composite-extra"
-      },
-      {
-        "digest": "sha256:1406eb24b0e789d50ff50868deff946617a6e6fca3eb9ba06f7b16e1b915eef3",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178985,
+        "pushedAt": 1796178986,
         "tag": "11.0.0-resolute-chiseled-composite-extra"
+      },
+      {
+        "digest": "sha256:239d808f52a7f111395b4bbb7ac0e35f0efd47db59eb5e2f08613673d439815e",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178985,
+        "tag": "10.0.15-resolute-chiseled"
+      },
+      {
+        "digest": "sha256:8caf3970b218fb9493e4be79399cb7ce2689576ea93877a28f3079d9ffb644af",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178984,
+        "tag": "10.0.15-noble-chiseled-composite-extra-arm64v8"
+      },
+      {
+        "digest": "sha256:ba0528bc67771d70ff8984621eb270c353eb095df7244e65abbff86e1a4a1748",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178983,
+        "tag": "10.0-resolute-chiseled-composite-extra-amd64"
+      },
+      {
+        "digest": "sha256:91e6f4914c5768cab3c80ae41f0016f6d0cffd703830b11ee8ca40e9889765d7",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178983,
+        "tag": "11.0.0-resolute-arm32v7"
+      },
+      {
+        "digest": "sha256:a986cd6c53fe886ff12820afea108166804753252fa2a9b8165bbfdf27f62ac4",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178983,
+        "tag": "11.0.0-resolute-chiseled-arm32v7"
+      },
+      {
+        "digest": "sha256:6b0000ef3dd7ec7a763bb0b67983a1d5bca7542676d8fcfed68578522bb7e306",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178982,
+        "tag": "10.0-noble-chiseled-extra-arm64v8"
       },
       {
         "digest": "sha256:239d808f52a7f111395b4bbb7ac0e35f0efd47db59eb5e2f08613673d439815e",
@@ -9702,22 +10008,28 @@
         "tag": "10.0-resolute-chiseled"
       },
       {
-        "digest": "sha256:239d808f52a7f111395b4bbb7ac0e35f0efd47db59eb5e2f08613673d439815e",
+        "digest": "sha256:2e1fbb1d185907e374b28b52f5941674fc5fa3453d5e464f190b242112ba33ab",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178982,
-        "tag": "10.0.15-resolute-chiseled"
+        "pushedAt": 1796178981,
+        "tag": "11.0.0-resolute-chiseled-composite-extra-amd64"
+      },
+      {
+        "digest": "sha256:a986cd6c53fe886ff12820afea108166804753252fa2a9b8165bbfdf27f62ac4",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178980,
+        "tag": "11.0-resolute-chiseled-arm32v7"
       },
       {
         "digest": "sha256:7155f29d8f7a7e45497d1b47ff8ea880919f1a8879d02368cd63bec71ef8d5f0",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178979,
+        "pushedAt": 1796178980,
         "tag": "11.0-resolute-chiseled-extra"
       },
       {
-        "digest": "sha256:7155f29d8f7a7e45497d1b47ff8ea880919f1a8879d02368cd63bec71ef8d5f0",
+        "digest": "sha256:af9e7eb070267f4cd3b05d082eb54fab49eebf728016daf28787a1ed5d5599b1",
         "firstSeen": 1796181070,
         "pushedAt": 1796178979,
-        "tag": "11.0.0-resolute-chiseled-extra"
+        "tag": "11.0.0-resolute-chiseled-composite-arm64v8"
       },
       {
         "digest": "sha256:9ff147edbb811d8943cef69d05ede5b54f1420e90e3485e2a09150b7ebc0a832",
@@ -9726,64 +10038,70 @@
         "tag": "10.0-noble-chiseled"
       },
       {
-        "digest": "sha256:00580128e59b17b294edbf00dddbc91881b358092f7a99cc574c9aadacf84ab0",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178976,
-        "tag": "10.0-resolute-chiseled-amd64"
-      },
-      {
-        "digest": "sha256:9ff147edbb811d8943cef69d05ede5b54f1420e90e3485e2a09150b7ebc0a832",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178976,
-        "tag": "10.0.15-noble-chiseled"
-      },
-      {
-        "digest": "sha256:00580128e59b17b294edbf00dddbc91881b358092f7a99cc574c9aadacf84ab0",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178976,
-        "tag": "10.0.15-resolute-chiseled-amd64"
-      },
-      {
-        "digest": "sha256:2137a160de52d832e824f4e88db5e74ad5abeac01d887a72d058fe67c2eeed12",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178974,
-        "tag": "10.0-resolute-chiseled-composite"
-      },
-      {
-        "digest": "sha256:2137a160de52d832e824f4e88db5e74ad5abeac01d887a72d058fe67c2eeed12",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178974,
-        "tag": "10.0.15-resolute-chiseled-composite"
-      },
-      {
         "digest": "sha256:22a5d2276b92021c21595dd32bd5de18c95e5f5046478e40d1b4badca060370f",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178960,
-        "tag": "10.0-resolute"
-      },
-      {
-        "digest": "sha256:22a5d2276b92021c21595dd32bd5de18c95e5f5046478e40d1b4badca060370f",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178960,
+        "pushedAt": 1796178976,
         "tag": "10.0.15-resolute"
       },
       {
-        "digest": "sha256:70712b6c919203daa97f686fc46797f8de0399696407e168fbfdef3630a42643",
+        "digest": "sha256:65bfa42c6bf466fc7c77f8227b376dbf70e4b5a056552edad5e7112244f09e8e",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178940,
-        "tag": "10.0-noble-chiseled-composite-arm32v7"
+        "pushedAt": 1796178973,
+        "tag": "10.0.15-noble-chiseled-composite-extra-amd64"
       },
       {
-        "digest": "sha256:70712b6c919203daa97f686fc46797f8de0399696407e168fbfdef3630a42643",
+        "digest": "sha256:2137a160de52d832e824f4e88db5e74ad5abeac01d887a72d058fe67c2eeed12",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178940,
-        "tag": "10.0.15-noble-chiseled-composite-arm32v7"
+        "pushedAt": 1796178972,
+        "tag": "10.0-resolute-chiseled-composite"
       },
       {
-        "digest": "sha256:8dc9450831f5b86a50c7117d32fecbd372bc26908aae2a671beaaa74ff334ca0",
+        "digest": "sha256:d65614f569196c51b093c6ca79cd15c05ca048ab3b7308add972d04b225500c8",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178939,
-        "tag": "10.0-noble-chiseled-composite"
+        "pushedAt": 1796178972,
+        "tag": "11.0.0-resolute-chiseled"
+      },
+      {
+        "digest": "sha256:0a3a6fe2231af13e33486b83fea28e1b4ea33401637abc2124aec6bcf1b07f1e",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178971,
+        "tag": "10.0-noble-chiseled-extra-amd64"
+      },
+      {
+        "digest": "sha256:5327b22a87a8894a8f206e71be9b7c42520ab47ac004659e395a9789648ac1fa",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178971,
+        "tag": "10.0.15-resolute-chiseled-composite-arm32v7"
+      },
+      {
+        "digest": "sha256:529e320c926237e4e65460db697c580d8f83c0c573bb340e6846a7e8d46cb8bf",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178971,
+        "tag": "11.0-resolute"
+      },
+      {
+        "digest": "sha256:f58f72df067c95dea46da47d792a97ad1378e8e59c3384d2cc017c9278408869",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178971,
+        "tag": "11.0.0-resolute-chiseled-extra-arm32v7"
+      },
+      {
+        "digest": "sha256:22a5d2276b92021c21595dd32bd5de18c95e5f5046478e40d1b4badca060370f",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178961,
+        "tag": "10.0-resolute"
+      },
+      {
+        "digest": "sha256:5ecd4ba1d7bf29be0ede0efa7056e46f41d79d0e3db0ad6182fbb4b4cf8aaf5a",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178960,
+        "tag": "10.0.15-resolute-arm64v8"
+      },
+      {
+        "digest": "sha256:b14bbb129d21386375af687048ca976acbf4fd5cc47edc292684c9969a817d4c",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178945,
+        "tag": "10.0-resolute-chiseled-extra-arm32v7"
       },
       {
         "digest": "sha256:8dc9450831f5b86a50c7117d32fecbd372bc26908aae2a671beaaa74ff334ca0",
@@ -9792,52 +10110,82 @@
         "tag": "10.0.15-noble-chiseled-composite"
       },
       {
+        "digest": "sha256:26b270d42cc945c009a3d34239ad454a6a07d0b2ae573d08fd049bbca712808c",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178937,
+        "tag": "10.0-resolute-chiseled-composite-amd64"
+      },
+      {
+        "digest": "sha256:fcbc9346323c2c23652fe03597da029456d4cf4843f33bf6029bd7277d940e4a",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178937,
+        "tag": "10.0-resolute-chiseled-extra"
+      },
+      {
         "digest": "sha256:ce94ee7702b0089614db3450d415a21a680bc937d5f711c617a4cdd5fd7a897b",
         "firstSeen": 1796181070,
         "pushedAt": 1796178937,
         "tag": "11.0-resolute-chiseled-composite"
       },
       {
-        "digest": "sha256:af9e7eb070267f4cd3b05d082eb54fab49eebf728016daf28787a1ed5d5599b1",
+        "digest": "sha256:529e320c926237e4e65460db697c580d8f83c0c573bb340e6846a7e8d46cb8bf",
         "firstSeen": 1796181070,
         "pushedAt": 1796178937,
-        "tag": "11.0-resolute-chiseled-composite-arm64v8"
+        "tag": "11.0.0"
       },
       {
-        "digest": "sha256:ce94ee7702b0089614db3450d415a21a680bc937d5f711c617a4cdd5fd7a897b",
+        "digest": "sha256:715baead9bf169e2dd8087021524dc5f6a2c8b3047883160afe9828491df05d8",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178937,
-        "tag": "11.0.0-resolute-chiseled-composite"
+        "pushedAt": 1796178936,
+        "tag": "10.0-resolute-amd64"
       },
       {
-        "digest": "sha256:af9e7eb070267f4cd3b05d082eb54fab49eebf728016daf28787a1ed5d5599b1",
+        "digest": "sha256:76d45cf0b74e298e05300e9aea75b72d0fd61f663b4425000d010409596365a4",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178937,
-        "tag": "11.0.0-resolute-chiseled-composite-arm64v8"
+        "pushedAt": 1796178936,
+        "tag": "10.0.15-noble-chiseled-extra-arm32v7"
       },
       {
-        "digest": "sha256:f5f644e8ad7a542d3d477abe2bb9c4909c00a90f5c6a3c4cf7246231009f9149",
+        "digest": "sha256:c68230e8be4da5ff004a263010bd17337003f1905e8b5f039b62b0a777521f8c",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178928,
-        "tag": "10.0-noble-chiseled-composite-arm64v8"
+        "pushedAt": 1796178935,
+        "tag": "10.0-noble-chiseled-composite-amd64"
       },
       {
-        "digest": "sha256:f5f644e8ad7a542d3d477abe2bb9c4909c00a90f5c6a3c4cf7246231009f9149",
+        "digest": "sha256:34effe1dcde0312696c4d45bcb8782f8b3f8dbc7b05510e4c80b3d7ba23252b6",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178928,
-        "tag": "10.0.15-noble-chiseled-composite-arm64v8"
+        "pushedAt": 1796178935,
+        "tag": "10.0-noble-chiseled-extra"
       },
       {
-        "digest": "sha256:5327b22a87a8894a8f206e71be9b7c42520ab47ac004659e395a9789648ac1fa",
+        "digest": "sha256:0a3a6fe2231af13e33486b83fea28e1b4ea33401637abc2124aec6bcf1b07f1e",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178927,
-        "tag": "10.0-resolute-chiseled-composite-arm32v7"
+        "pushedAt": 1796178935,
+        "tag": "10.0.15-noble-chiseled-extra-amd64"
       },
       {
-        "digest": "sha256:5327b22a87a8894a8f206e71be9b7c42520ab47ac004659e395a9789648ac1fa",
+        "digest": "sha256:ab7e022eb28ec35ab3205c79a4e2549f327155fbf5978353f9375f8be99dac75",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178927,
-        "tag": "10.0.15-resolute-chiseled-composite-arm32v7"
+        "pushedAt": 1796178935,
+        "tag": "10.0.15-resolute-chiseled-arm64v8"
+      },
+      {
+        "digest": "sha256:529e320c926237e4e65460db697c580d8f83c0c573bb340e6846a7e8d46cb8bf",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178935,
+        "tag": "latest"
+      },
+      {
+        "digest": "sha256:f58f72df067c95dea46da47d792a97ad1378e8e59c3384d2cc017c9278408869",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178934,
+        "tag": "11.0-resolute-chiseled-extra-arm32v7"
+      },
+      {
+        "digest": "sha256:c0e11039147e8bede040b19b7e0d5186673a0098f472ee5a6d856e840bf8e9ae",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178926,
+        "tag": "10.0-noble-chiseled-amd64"
       },
       {
         "digest": "sha256:fb542a17902a8b900554b77da3966f1d29d7e4b2a81aedfba74990cbf3a858c6",
@@ -9846,196 +10194,46 @@
         "tag": "10.0-resolute-chiseled-arm32v7"
       },
       {
-        "digest": "sha256:fb542a17902a8b900554b77da3966f1d29d7e4b2a81aedfba74990cbf3a858c6",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178926,
-        "tag": "10.0.15-resolute-chiseled-arm32v7"
-      },
-      {
-        "digest": "sha256:529e320c926237e4e65460db697c580d8f83c0c573bb340e6846a7e8d46cb8bf",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178926,
-        "tag": "11.0"
-      },
-      {
-        "digest": "sha256:529e320c926237e4e65460db697c580d8f83c0c573bb340e6846a7e8d46cb8bf",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178926,
-        "tag": "11.0-resolute"
-      },
-      {
-        "digest": "sha256:3723d866fb35d0169bb7725184bd20cffe7dc90f0a20c24669db0086b53fbabc",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178926,
-        "tag": "11.0-resolute-amd64"
-      },
-      {
-        "digest": "sha256:469d2585e4ed152c74960adc32bc48818d9ff422392b0f652120cba93a4b7a54",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178926,
-        "tag": "11.0-resolute-chiseled-composite-amd64"
-      },
-      {
-        "digest": "sha256:2e1fbb1d185907e374b28b52f5941674fc5fa3453d5e464f190b242112ba33ab",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178926,
-        "tag": "11.0-resolute-chiseled-composite-extra-amd64"
-      },
-      {
-        "digest": "sha256:529e320c926237e4e65460db697c580d8f83c0c573bb340e6846a7e8d46cb8bf",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178926,
-        "tag": "11.0.0"
-      },
-      {
-        "digest": "sha256:529e320c926237e4e65460db697c580d8f83c0c573bb340e6846a7e8d46cb8bf",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178926,
-        "tag": "11.0.0-resolute"
-      },
-      {
-        "digest": "sha256:3723d866fb35d0169bb7725184bd20cffe7dc90f0a20c24669db0086b53fbabc",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178926,
-        "tag": "11.0.0-resolute-amd64"
-      },
-      {
-        "digest": "sha256:469d2585e4ed152c74960adc32bc48818d9ff422392b0f652120cba93a4b7a54",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178926,
-        "tag": "11.0.0-resolute-chiseled-composite-amd64"
-      },
-      {
-        "digest": "sha256:2e1fbb1d185907e374b28b52f5941674fc5fa3453d5e464f190b242112ba33ab",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178926,
-        "tag": "11.0.0-resolute-chiseled-composite-extra-amd64"
-      },
-      {
-        "digest": "sha256:529e320c926237e4e65460db697c580d8f83c0c573bb340e6846a7e8d46cb8bf",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178926,
-        "tag": "latest"
-      },
-      {
-        "digest": "sha256:cfc0d5f38a50533169f06f4e15d899d0925ff1f3da3c285af6ae8fef4f325ba5",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178925,
-        "tag": "10.0-noble-arm32v7"
-      },
-      {
         "digest": "sha256:2fdf7b4a62db07b3279d8d7c78fb6ae98e3789cf9943321088ebe34286b32fdf",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178925,
-        "tag": "10.0-noble-chiseled-composite-extra"
-      },
-      {
-        "digest": "sha256:715baead9bf169e2dd8087021524dc5f6a2c8b3047883160afe9828491df05d8",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178925,
-        "tag": "10.0-resolute-amd64"
-      },
-      {
-        "digest": "sha256:fcbc9346323c2c23652fe03597da029456d4cf4843f33bf6029bd7277d940e4a",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178925,
-        "tag": "10.0-resolute-chiseled-extra"
-      },
-      {
-        "digest": "sha256:cfc0d5f38a50533169f06f4e15d899d0925ff1f3da3c285af6ae8fef4f325ba5",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178925,
-        "tag": "10.0.15-noble-arm32v7"
-      },
-      {
-        "digest": "sha256:2fdf7b4a62db07b3279d8d7c78fb6ae98e3789cf9943321088ebe34286b32fdf",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178925,
+        "pushedAt": 1796178926,
         "tag": "10.0.15-noble-chiseled-composite-extra"
       },
       {
-        "digest": "sha256:715baead9bf169e2dd8087021524dc5f6a2c8b3047883160afe9828491df05d8",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178925,
-        "tag": "10.0.15-resolute-amd64"
-      },
-      {
-        "digest": "sha256:fcbc9346323c2c23652fe03597da029456d4cf4843f33bf6029bd7277d940e4a",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178925,
-        "tag": "10.0.15-resolute-chiseled-extra"
-      },
-      {
-        "digest": "sha256:a986cd6c53fe886ff12820afea108166804753252fa2a9b8165bbfdf27f62ac4",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178925,
-        "tag": "11.0-resolute-chiseled-arm32v7"
-      },
-      {
-        "digest": "sha256:a986cd6c53fe886ff12820afea108166804753252fa2a9b8165bbfdf27f62ac4",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178925,
-        "tag": "11.0.0-resolute-chiseled-arm32v7"
-      },
-      {
-        "digest": "sha256:a3810ab57d04af424957ff2e5ebacb8fa4ae41a2ff7b04b0514ab3a139dd2d7d",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178924,
-        "tag": "10.0-resolute-arm32v7"
-      },
-      {
-        "digest": "sha256:a3810ab57d04af424957ff2e5ebacb8fa4ae41a2ff7b04b0514ab3a139dd2d7d",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178924,
-        "tag": "10.0.15-resolute-arm32v7"
-      },
-      {
-        "digest": "sha256:f21471603f9f0bc1154b5ba2c0452ecb990e3aa64922be9570526cc156e947f4",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178924,
-        "tag": "11.0-resolute-chiseled-composite-arm32v7"
-      },
-      {
-        "digest": "sha256:f21471603f9f0bc1154b5ba2c0452ecb990e3aa64922be9570526cc156e947f4",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178924,
-        "tag": "11.0.0-resolute-chiseled-composite-arm32v7"
-      },
-      {
-        "digest": "sha256:f2235755bd5791359beeb7e392ca38d713fcbc4b21c0c16d0ad79a2f97284c80",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178923,
-        "tag": "10.0-noble-chiseled-arm64v8"
-      },
-      {
-        "digest": "sha256:f2235755bd5791359beeb7e392ca38d713fcbc4b21c0c16d0ad79a2f97284c80",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178923,
-        "tag": "10.0.15-noble-chiseled-arm64v8"
-      },
-      {
         "digest": "sha256:d65614f569196c51b093c6ca79cd15c05ca048ab3b7308add972d04b225500c8",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178923,
+        "pushedAt": 1796178925,
         "tag": "11.0-resolute-chiseled"
       },
       {
-        "digest": "sha256:7f60a757f2e3054b616290bca4a50cb2f298f6b8a70b351e1740d623ff4b8edd",
+        "digest": "sha256:5327b22a87a8894a8f206e71be9b7c42520ab47ac004659e395a9789648ac1fa",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178923,
-        "tag": "11.0-resolute-chiseled-extra-amd64"
+        "pushedAt": 1796178924,
+        "tag": "10.0-resolute-chiseled-composite-arm32v7"
       },
       {
-        "digest": "sha256:f58f72df067c95dea46da47d792a97ad1378e8e59c3384d2cc017c9278408869",
+        "digest": "sha256:529e320c926237e4e65460db697c580d8f83c0c573bb340e6846a7e8d46cb8bf",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178923,
-        "tag": "11.0-resolute-chiseled-extra-arm32v7"
+        "pushedAt": 1796178924,
+        "tag": "11.0"
       },
       {
-        "digest": "sha256:d65614f569196c51b093c6ca79cd15c05ca048ab3b7308add972d04b225500c8",
+        "digest": "sha256:462bfff2b14d45c7cefd6f6febcbee1d38af48aca655632e2598fc4984c0184c",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178924,
+        "tag": "11.0-resolute-chiseled-composite-extra-arm32v7"
+      },
+      {
+        "digest": "sha256:462bfff2b14d45c7cefd6f6febcbee1d38af48aca655632e2598fc4984c0184c",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178924,
+        "tag": "11.0.0-resolute-chiseled-composite-extra-arm32v7"
+      },
+      {
+        "digest": "sha256:f21471603f9f0bc1154b5ba2c0452ecb990e3aa64922be9570526cc156e947f4",
         "firstSeen": 1796181070,
         "pushedAt": 1796178923,
-        "tag": "11.0.0-resolute-chiseled"
+        "tag": "11.0.0-resolute-chiseled-composite-arm32v7"
       },
       {
         "digest": "sha256:7f60a757f2e3054b616290bca4a50cb2f298f6b8a70b351e1740d623ff4b8edd",
@@ -10044,202 +10242,46 @@
         "tag": "11.0.0-resolute-chiseled-extra-amd64"
       },
       {
-        "digest": "sha256:f58f72df067c95dea46da47d792a97ad1378e8e59c3384d2cc017c9278408869",
+        "digest": "sha256:fcbc9346323c2c23652fe03597da029456d4cf4843f33bf6029bd7277d940e4a",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178923,
-        "tag": "11.0.0-resolute-chiseled-extra-arm32v7"
+        "pushedAt": 1796178922,
+        "tag": "10.0.15-resolute-chiseled-extra"
       },
       {
         "digest": "sha256:25a199ca3990e0ac31c0fe5d19621d6ada23ce10fd8b68dcd01eef32439b4cb4",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178922,
-        "tag": "10.0-noble-chiseled-arm32v7"
-      },
-      {
-        "digest": "sha256:c68230e8be4da5ff004a263010bd17337003f1905e8b5f039b62b0a777521f8c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178922,
-        "tag": "10.0-noble-chiseled-composite-amd64"
-      },
-      {
-        "digest": "sha256:ab7e022eb28ec35ab3205c79a4e2549f327155fbf5978353f9375f8be99dac75",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178922,
-        "tag": "10.0-resolute-chiseled-arm64v8"
-      },
-      {
-        "digest": "sha256:25a199ca3990e0ac31c0fe5d19621d6ada23ce10fd8b68dcd01eef32439b4cb4",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178922,
+        "pushedAt": 1796178921,
         "tag": "10.0.15-noble-chiseled-arm32v7"
       },
       {
         "digest": "sha256:c68230e8be4da5ff004a263010bd17337003f1905e8b5f039b62b0a777521f8c",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178922,
+        "pushedAt": 1796178921,
         "tag": "10.0.15-noble-chiseled-composite-amd64"
+      },
+      {
+        "digest": "sha256:8caf3970b218fb9493e4be79399cb7ce2689576ea93877a28f3079d9ffb644af",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178920,
+        "tag": "10.0-noble-chiseled-composite-extra-arm64v8"
+      },
+      {
+        "digest": "sha256:5ecd4ba1d7bf29be0ede0efa7056e46f41d79d0e3db0ad6182fbb4b4cf8aaf5a",
+        "firstSeen": 1796181070,
+        "pushedAt": 1796178920,
+        "tag": "10.0-resolute-arm64v8"
       },
       {
         "digest": "sha256:ab7e022eb28ec35ab3205c79a4e2549f327155fbf5978353f9375f8be99dac75",
         "firstSeen": 1796181070,
-        "pushedAt": 1796178922,
-        "tag": "10.0.15-resolute-chiseled-arm64v8"
-      },
-      {
-        "digest": "sha256:c91ba12e2a2bb88cdf0017c20c1001e80f1b8f160b920ddf4a991e2257ab8926",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178922,
-        "tag": "11.0-resolute-chiseled-extra-arm64v8"
-      },
-      {
-        "digest": "sha256:c91ba12e2a2bb88cdf0017c20c1001e80f1b8f160b920ddf4a991e2257ab8926",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178922,
-        "tag": "11.0.0-resolute-chiseled-extra-arm64v8"
-      },
-      {
-        "digest": "sha256:8f53668f73aeeaa7a97b2306c11c982889bbb9e2f30f2054e791ebc42658aa1c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178921,
-        "tag": "10.0"
-      },
-      {
-        "digest": "sha256:8f53668f73aeeaa7a97b2306c11c982889bbb9e2f30f2054e791ebc42658aa1c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178921,
-        "tag": "10.0-noble"
-      },
-      {
-        "digest": "sha256:4813baf73233e93b02b7c1c03968495afcbedff898caa422bdd5163ac479259c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178921,
-        "tag": "10.0-noble-amd64"
-      },
-      {
-        "digest": "sha256:e439ccdf5d589c019ef786162229667f8ee88105939b77e4e0e547afbed9c739",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178921,
-        "tag": "10.0-noble-arm64v8"
-      },
-      {
-        "digest": "sha256:5ecd4ba1d7bf29be0ede0efa7056e46f41d79d0e3db0ad6182fbb4b4cf8aaf5a",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178921,
-        "tag": "10.0-resolute-arm64v8"
-      },
-      {
-        "digest": "sha256:8f53668f73aeeaa7a97b2306c11c982889bbb9e2f30f2054e791ebc42658aa1c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178921,
-        "tag": "10.0.15"
-      },
-      {
-        "digest": "sha256:8f53668f73aeeaa7a97b2306c11c982889bbb9e2f30f2054e791ebc42658aa1c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178921,
-        "tag": "10.0.15-noble"
-      },
-      {
-        "digest": "sha256:4813baf73233e93b02b7c1c03968495afcbedff898caa422bdd5163ac479259c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178921,
-        "tag": "10.0.15-noble-amd64"
-      },
-      {
-        "digest": "sha256:e439ccdf5d589c019ef786162229667f8ee88105939b77e4e0e547afbed9c739",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178921,
-        "tag": "10.0.15-noble-arm64v8"
-      },
-      {
-        "digest": "sha256:5ecd4ba1d7bf29be0ede0efa7056e46f41d79d0e3db0ad6182fbb4b4cf8aaf5a",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178921,
-        "tag": "10.0.15-resolute-arm64v8"
-      },
-      {
-        "digest": "sha256:d6fe64f0b8c63c2d19630fc6d38dae0aba3f1fefbb5cb462b8fcabb3dbd43511",
-        "firstSeen": 1796181070,
         "pushedAt": 1796178920,
-        "tag": "10.0-resolute-chiseled-extra-arm64v8"
+        "tag": "10.0-resolute-chiseled-arm64v8"
       },
       {
         "digest": "sha256:d6fe64f0b8c63c2d19630fc6d38dae0aba3f1fefbb5cb462b8fcabb3dbd43511",
         "firstSeen": 1796181070,
         "pushedAt": 1796178920,
         "tag": "10.0.15-resolute-chiseled-extra-arm64v8"
-      },
-      {
-        "digest": "sha256:7a4d337b5351dea2df8bfbae4c784f94ee74b29fd2cc142605b8303a5b203a4a",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178920,
-        "tag": "11.0-resolute-chiseled-amd64"
-      },
-      {
-        "digest": "sha256:b647af5e6e60681433bb28ad403dfc1033d129e04e23faa4574864b2d922ce23",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178920,
-        "tag": "11.0-resolute-chiseled-arm64v8"
-      },
-      {
-        "digest": "sha256:462bfff2b14d45c7cefd6f6febcbee1d38af48aca655632e2598fc4984c0184c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178920,
-        "tag": "11.0-resolute-chiseled-composite-extra-arm32v7"
-      },
-      {
-        "digest": "sha256:7a4d337b5351dea2df8bfbae4c784f94ee74b29fd2cc142605b8303a5b203a4a",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178920,
-        "tag": "11.0.0-resolute-chiseled-amd64"
-      },
-      {
-        "digest": "sha256:b647af5e6e60681433bb28ad403dfc1033d129e04e23faa4574864b2d922ce23",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178920,
-        "tag": "11.0.0-resolute-chiseled-arm64v8"
-      },
-      {
-        "digest": "sha256:462bfff2b14d45c7cefd6f6febcbee1d38af48aca655632e2598fc4984c0184c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178920,
-        "tag": "11.0.0-resolute-chiseled-composite-extra-arm32v7"
-      },
-      {
-        "digest": "sha256:c0e11039147e8bede040b19b7e0d5186673a0098f472ee5a6d856e840bf8e9ae",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178919,
-        "tag": "10.0-noble-chiseled-amd64"
-      },
-      {
-        "digest": "sha256:9a3539fc9df2027ed478fd1c5b751fcb3e10dd790205e9d825beb077827f2357",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178919,
-        "tag": "10.0-noble-chiseled-composite-extra-arm32v7"
-      },
-      {
-        "digest": "sha256:8caf3970b218fb9493e4be79399cb7ce2689576ea93877a28f3079d9ffb644af",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178919,
-        "tag": "10.0-noble-chiseled-composite-extra-arm64v8"
-      },
-      {
-        "digest": "sha256:0a3a6fe2231af13e33486b83fea28e1b4ea33401637abc2124aec6bcf1b07f1e",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178919,
-        "tag": "10.0-noble-chiseled-extra-amd64"
-      },
-      {
-        "digest": "sha256:6b0000ef3dd7ec7a763bb0b67983a1d5bca7542676d8fcfed68578522bb7e306",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178919,
-        "tag": "10.0-noble-chiseled-extra-arm64v8"
-      },
-      {
-        "digest": "sha256:b948c1254dc67e04e167deb8f596ed60680985e91d07c125c875cacd069c06a5",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178919,
-        "tag": "10.0-resolute-chiseled-extra-amd64"
       },
       {
         "digest": "sha256:c0e11039147e8bede040b19b7e0d5186673a0098f472ee5a6d856e840bf8e9ae",
@@ -10254,52 +10296,22 @@
         "tag": "10.0.15-noble-chiseled-composite-extra-arm32v7"
       },
       {
-        "digest": "sha256:8caf3970b218fb9493e4be79399cb7ce2689576ea93877a28f3079d9ffb644af",
+        "digest": "sha256:7e7e586865ca050d9dc6e01f1acd5aa045fb8c5eb9202c731f7ab993e6f95408",
         "firstSeen": 1796181070,
         "pushedAt": 1796178919,
-        "tag": "10.0.15-noble-chiseled-composite-extra-arm64v8"
+        "tag": "11.0-resolute-arm64v8"
       },
       {
-        "digest": "sha256:0a3a6fe2231af13e33486b83fea28e1b4ea33401637abc2124aec6bcf1b07f1e",
+        "digest": "sha256:7e7e586865ca050d9dc6e01f1acd5aa045fb8c5eb9202c731f7ab993e6f95408",
         "firstSeen": 1796181070,
         "pushedAt": 1796178919,
-        "tag": "10.0.15-noble-chiseled-extra-amd64"
-      },
-      {
-        "digest": "sha256:6b0000ef3dd7ec7a763bb0b67983a1d5bca7542676d8fcfed68578522bb7e306",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178919,
-        "tag": "10.0.15-noble-chiseled-extra-arm64v8"
-      },
-      {
-        "digest": "sha256:b948c1254dc67e04e167deb8f596ed60680985e91d07c125c875cacd069c06a5",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178919,
-        "tag": "10.0.15-resolute-chiseled-extra-amd64"
-      },
-      {
-        "digest": "sha256:34effe1dcde0312696c4d45bcb8782f8b3f8dbc7b05510e4c80b3d7ba23252b6",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178918,
-        "tag": "10.0-noble-chiseled-extra"
+        "tag": "11.0.0-resolute-arm64v8"
       },
       {
         "digest": "sha256:34effe1dcde0312696c4d45bcb8782f8b3f8dbc7b05510e4c80b3d7ba23252b6",
         "firstSeen": 1796181070,
         "pushedAt": 1796178918,
         "tag": "10.0.15-noble-chiseled-extra"
-      },
-      {
-        "digest": "sha256:7e7e586865ca050d9dc6e01f1acd5aa045fb8c5eb9202c731f7ab993e6f95408",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178918,
-        "tag": "11.0-resolute-arm64v8"
-      },
-      {
-        "digest": "sha256:7e7e586865ca050d9dc6e01f1acd5aa045fb8c5eb9202c731f7ab993e6f95408",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178918,
-        "tag": "11.0.0-resolute-arm64v8"
       },
       {
         "digest": "sha256:65bfa42c6bf466fc7c77f8227b376dbf70e4b5a056552edad5e7112244f09e8e",
@@ -10311,73 +10323,13 @@
         "digest": "sha256:ba0528bc67771d70ff8984621eb270c353eb095df7244e65abbff86e1a4a1748",
         "firstSeen": 1796181070,
         "pushedAt": 1796178917,
-        "tag": "10.0-resolute-chiseled-composite-extra-amd64"
-      },
-      {
-        "digest": "sha256:65bfa42c6bf466fc7c77f8227b376dbf70e4b5a056552edad5e7112244f09e8e",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178917,
-        "tag": "10.0.15-noble-chiseled-composite-extra-amd64"
-      },
-      {
-        "digest": "sha256:ba0528bc67771d70ff8984621eb270c353eb095df7244e65abbff86e1a4a1748",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178917,
         "tag": "10.0.15-resolute-chiseled-composite-extra-amd64"
-      },
-      {
-        "digest": "sha256:91e6f4914c5768cab3c80ae41f0016f6d0cffd703830b11ee8ca40e9889765d7",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178916,
-        "tag": "11.0-resolute-arm32v7"
-      },
-      {
-        "digest": "sha256:91e6f4914c5768cab3c80ae41f0016f6d0cffd703830b11ee8ca40e9889765d7",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178916,
-        "tag": "11.0.0-resolute-arm32v7"
-      },
-      {
-        "digest": "sha256:76d45cf0b74e298e05300e9aea75b72d0fd61f663b4425000d010409596365a4",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178915,
-        "tag": "10.0-noble-chiseled-extra-arm32v7"
-      },
-      {
-        "digest": "sha256:b14bbb129d21386375af687048ca976acbf4fd5cc47edc292684c9969a817d4c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178915,
-        "tag": "10.0-resolute-chiseled-extra-arm32v7"
-      },
-      {
-        "digest": "sha256:76d45cf0b74e298e05300e9aea75b72d0fd61f663b4425000d010409596365a4",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178915,
-        "tag": "10.0.15-noble-chiseled-extra-arm32v7"
       },
       {
         "digest": "sha256:b14bbb129d21386375af687048ca976acbf4fd5cc47edc292684c9969a817d4c",
         "firstSeen": 1796181070,
         "pushedAt": 1796178915,
         "tag": "10.0.15-resolute-chiseled-extra-arm32v7"
-      },
-      {
-        "digest": "sha256:079aa822427002f56a79b97a85a9d07a48fd416e093d9812a40f7cb8655fa334",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178913,
-        "tag": "10.0-resolute-chiseled-composite-arm64v8"
-      },
-      {
-        "digest": "sha256:079aa822427002f56a79b97a85a9d07a48fd416e093d9812a40f7cb8655fa334",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178913,
-        "tag": "10.0.15-resolute-chiseled-composite-arm64v8"
-      },
-      {
-        "digest": "sha256:26b270d42cc945c009a3d34239ad454a6a07d0b2ae573d08fd049bbca712808c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178912,
-        "tag": "10.0-resolute-chiseled-composite-amd64"
       },
       {
         "digest": "sha256:26b270d42cc945c009a3d34239ad454a6a07d0b2ae573d08fd049bbca712808c",
@@ -10746,78 +10698,6 @@
         "tag": "10.0-azurelinux4.0-distroless-composite-extra"
       },
       {
-        "digest": "sha256:89570e7bfd580a74dd99b72498f01fc1a7a56f815b51eba57f2444a0e3b7d9fc",
-        "firstSeen": 1795420654,
-        "pushedAt": 1795382901,
-        "tag": "10.0-azurelinux3.0"
-      },
-      {
-        "digest": "sha256:8c2588a7c37d8b63ce628943266d70e689d7c69cbcaa4eb6c30b10cfec163f81",
-        "firstSeen": 1795420654,
-        "pushedAt": 1795382862,
-        "tag": "10.0.15-azurelinux3.0-amd64"
-      },
-      {
-        "digest": "sha256:e21b888937056f9a4b9b74b079f03704ab01337a153f67b0327ccf8ca871a283",
-        "firstSeen": 1795420654,
-        "pushedAt": 1795382862,
-        "tag": "10.0.15-azurelinux3.0-arm64v8"
-      },
-      {
-        "digest": "sha256:66fc63469f6ff3b676ce23968c57be16b3a79514889de398d5c874f109ef1469",
-        "firstSeen": 1795420654,
-        "pushedAt": 1795382862,
-        "tag": "11.0-azurelinux3.0-amd64"
-      },
-      {
-        "digest": "sha256:8d511c14f6d0857db857ab57af2a2b37b92889c859575853d4e6321777f99254",
-        "firstSeen": 1795420654,
-        "pushedAt": 1795382862,
-        "tag": "11.0.0-azurelinux3.0"
-      },
-      {
-        "digest": "sha256:66fc63469f6ff3b676ce23968c57be16b3a79514889de398d5c874f109ef1469",
-        "firstSeen": 1795420654,
-        "pushedAt": 1795382862,
-        "tag": "11.0.0-azurelinux3.0-amd64"
-      },
-      {
-        "digest": "sha256:6441e1184e79520a67769542b5414b842ba71cc0b7db2d9c0a846b634e493642",
-        "firstSeen": 1795420654,
-        "pushedAt": 1795382861,
-        "tag": "11.0-azurelinux3.0-arm64v8"
-      },
-      {
-        "digest": "sha256:6441e1184e79520a67769542b5414b842ba71cc0b7db2d9c0a846b634e493642",
-        "firstSeen": 1795420654,
-        "pushedAt": 1795382861,
-        "tag": "11.0.0-azurelinux3.0-arm64v8"
-      },
-      {
-        "digest": "sha256:e21b888937056f9a4b9b74b079f03704ab01337a153f67b0327ccf8ca871a283",
-        "firstSeen": 1795420654,
-        "pushedAt": 1795382851,
-        "tag": "10.0-azurelinux3.0-arm64v8"
-      },
-      {
-        "digest": "sha256:8c2588a7c37d8b63ce628943266d70e689d7c69cbcaa4eb6c30b10cfec163f81",
-        "firstSeen": 1795420654,
-        "pushedAt": 1795382803,
-        "tag": "10.0-azurelinux3.0-amd64"
-      },
-      {
-        "digest": "sha256:89570e7bfd580a74dd99b72498f01fc1a7a56f815b51eba57f2444a0e3b7d9fc",
-        "firstSeen": 1795420654,
-        "pushedAt": 1795382803,
-        "tag": "10.0.15-azurelinux3.0"
-      },
-      {
-        "digest": "sha256:8d511c14f6d0857db857ab57af2a2b37b92889c859575853d4e6321777f99254",
-        "firstSeen": 1795420654,
-        "pushedAt": 1795382802,
-        "tag": "11.0-azurelinux3.0"
-      },
-      {
         "digest": "sha256:ae89786bf933d6c642a0185f7bd40fe46e52a83f580d03caea511413a93f1ea8",
         "firstSeen": 1795034824,
         "pushedAt": 1795023852,
@@ -11044,6 +10924,78 @@
         "firstSeen": 1796181070,
         "pushedAt": 1794895213,
         "tag": "11.0.0-azurelinux3.0-distroless-extra-amd64"
+      },
+      {
+        "digest": "sha256:43c98e2f9bd90d8668026fc094ea04ddbd9c5450d8dc433b682709de01d882cc",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794895212,
+        "tag": "11.0-azurelinux3.0-distroless-extra-arm64v8"
+      },
+      {
+        "digest": "sha256:b6dbf7ea30a494c53fdfc000e0435db1cf1d6f74245e67b9e28ae097f9ab99d9",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794895211,
+        "tag": "11.0.0-azurelinux3.0-distroless"
+      },
+      {
+        "digest": "sha256:eb9c8b095e9389220e8d9405d1b2a054d9c4139cccf0297d059a102d27b46f49",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794895202,
+        "tag": "10.0-azurelinux3.0-distroless-composite-extra"
+      },
+      {
+        "digest": "sha256:ead3a03f8ab1ca9417c310a8771129c12f21a3cda430421710841ef7d6581cbb",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794895181,
+        "tag": "11.0-azurelinux3.0-distroless-amd64"
+      },
+      {
+        "digest": "sha256:7fd97939f13697623c28bbbc64c50f5978bfc3fdf1409336f246aec940ed343a",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794895178,
+        "tag": "11.0.0-azurelinux3.0-distroless-composite-extra-arm64v8"
+      },
+      {
+        "digest": "sha256:7fd97939f13697623c28bbbc64c50f5978bfc3fdf1409336f246aec940ed343a",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794895177,
+        "tag": "11.0-azurelinux3.0-distroless-composite-extra-arm64v8"
+      },
+      {
+        "digest": "sha256:27628cb79388540fcbdaaf1bd58ed7a6058794fbf14563f4b68c36ad2910546d",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794895175,
+        "tag": "11.0.0-azurelinux3.0-distroless-composite-arm64v8"
+      },
+      {
+        "digest": "sha256:b6dbf7ea30a494c53fdfc000e0435db1cf1d6f74245e67b9e28ae097f9ab99d9",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794895172,
+        "tag": "11.0-azurelinux3.0-distroless"
+      },
+      {
+        "digest": "sha256:74beeeaa6c913d19fde119911ba2fc0ffb183752cea28bf3b106d53de8c91ade",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794895169,
+        "tag": "10.0-azurelinux3.0-distroless"
+      },
+      {
+        "digest": "sha256:12330ac325425aa4f64d60527c7c87efcb537e92bdb1f079bf041c0c2fc32042",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794895168,
+        "tag": "10.0-azurelinux3.0-distroless-arm64v8"
+      },
+      {
+        "digest": "sha256:1ca584d7c7140ee1380555374eb8cd47b4ca7170affa07eb873111a4a10ce325",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794895160,
+        "tag": "10.0-azurelinux3.0-distroless-composite-extra-amd64"
+      },
+      {
+        "digest": "sha256:82916d61d8449694c4d58cb9efa69007d14933af8782c24f5b2306aee0764956",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794895160,
+        "tag": "10.0-azurelinux3.0-distroless-composite-extra-arm64v8"
       },
       {
         "digest": "sha256:d71357e76fc64ab5bd62a9d98ba335f746402e08004acad6561fd337ff83c0a4",
@@ -11348,28 +11300,268 @@
     ],
     "mcr.microsoft.com/dotnet/sdk": [
       {
+        "digest": "sha256:017173f77e5ea97d2863efb849da884f2040ba70c19386141ac6dc32ae3b9bdd",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260522,
+        "tag": "10.0-noble-arm64v8"
+      },
+      {
+        "digest": "sha256:a66e73c06914782e559917183d2533bbd4dc150bfb143aad4a10bf10099aef2b",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260521,
+        "tag": "10.0-noble-aot-arm64v8"
+      },
+      {
+        "digest": "sha256:8c5c047c14531b2b690a4a1d2a66a621fa506bc50e1743071bbf4d21af713302",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260520,
+        "tag": "10.0-noble-arm32v7"
+      },
+      {
+        "digest": "sha256:ff4cfb62e462e1799984ddf29592e9ace7594fe66e1608367d358827653a5c54",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260520,
+        "tag": "10.0.404-noble-amd64"
+      },
+      {
+        "digest": "sha256:8c5c047c14531b2b690a4a1d2a66a621fa506bc50e1743071bbf4d21af713302",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260520,
+        "tag": "10.0.404-noble-arm32v7"
+      },
+      {
+        "digest": "sha256:ff4cfb62e462e1799984ddf29592e9ace7594fe66e1608367d358827653a5c54",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260519,
+        "tag": "10.0-noble-amd64"
+      },
+      {
+        "digest": "sha256:600e199386522537c44fc696a23987d319f038d1092ed97de986bbb36df7e53c",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260519,
+        "tag": "10.0.404-noble-aot-amd64"
+      },
+      {
+        "digest": "sha256:017173f77e5ea97d2863efb849da884f2040ba70c19386141ac6dc32ae3b9bdd",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260519,
+        "tag": "10.0.404-noble-arm64v8"
+      },
+      {
+        "digest": "sha256:a66e73c06914782e559917183d2533bbd4dc150bfb143aad4a10bf10099aef2b",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260518,
+        "tag": "10.0.404-noble-aot-arm64v8"
+      },
+      {
+        "digest": "sha256:cf3f65c82e25016f002204a1940137934f5a368b4fa7084b6b744b08a4832eff",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260494,
+        "tag": "10.0"
+      },
+      {
+        "digest": "sha256:84396789b35a1720bd8868e1061cdc7e6764808a1fa22f79fa8aa30d581a0dbe",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260491,
+        "tag": "10.0-aot"
+      },
+      {
+        "digest": "sha256:cf3f65c82e25016f002204a1940137934f5a368b4fa7084b6b744b08a4832eff",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260490,
+        "tag": "10.0-noble"
+      },
+      {
+        "digest": "sha256:cf3f65c82e25016f002204a1940137934f5a368b4fa7084b6b744b08a4832eff",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260490,
+        "tag": "10.0.404"
+      },
+      {
+        "digest": "sha256:cf3f65c82e25016f002204a1940137934f5a368b4fa7084b6b744b08a4832eff",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260490,
+        "tag": "10.0.404-noble"
+      },
+      {
+        "digest": "sha256:84396789b35a1720bd8868e1061cdc7e6764808a1fa22f79fa8aa30d581a0dbe",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260489,
+        "tag": "10.0.404-noble-aot"
+      },
+      {
+        "digest": "sha256:84396789b35a1720bd8868e1061cdc7e6764808a1fa22f79fa8aa30d581a0dbe",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260488,
+        "tag": "10.0.404-aot"
+      },
+      {
+        "digest": "sha256:84396789b35a1720bd8868e1061cdc7e6764808a1fa22f79fa8aa30d581a0dbe",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260486,
+        "tag": "10.0-noble-aot"
+      },
+      {
+        "digest": "sha256:600e199386522537c44fc696a23987d319f038d1092ed97de986bbb36df7e53c",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796260462,
+        "tag": "10.0-noble-aot-amd64"
+      },
+      {
+        "digest": "sha256:9aa2d237e8b1256adb8798fe3c16a1421c6a84fd4db1644c1cc4f164aac361af",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232401,
+        "tag": "10.0.404-azurelinux3.0-aot-amd64"
+      },
+      {
+        "digest": "sha256:0aaca81db67971d15e53260fcc31c28d83771c549b4bbeabe7dcb568ac7b41aa",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232401,
+        "tag": "10.0.404-azurelinux3.0-arm64v8"
+      },
+      {
+        "digest": "sha256:a2d4f1942bbc89593b5c436b993bd320648875f2cc2acf22753b7edf35ec0afc",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232401,
+        "tag": "11.0-azurelinux3.0-amd64"
+      },
+      {
+        "digest": "sha256:0aaca81db67971d15e53260fcc31c28d83771c549b4bbeabe7dcb568ac7b41aa",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232400,
+        "tag": "10.0-azurelinux3.0-arm64v8"
+      },
+      {
+        "digest": "sha256:238de14e54685015b91eae7ddba27356fb29aff4ad319bffc8012edc0fd04fd1",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232400,
+        "tag": "10.0.404-azurelinux3.0-amd64"
+      },
+      {
+        "digest": "sha256:a2d4f1942bbc89593b5c436b993bd320648875f2cc2acf22753b7edf35ec0afc",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232400,
+        "tag": "11.0.100-azurelinux3.0-amd64"
+      },
+      {
+        "digest": "sha256:fd3e2a23819d514936230b88f8c54e279f98acc21f88972a9247190ff6aa70eb",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232400,
+        "tag": "11.0.100-azurelinux3.0-aot-arm64v8"
+      },
+      {
+        "digest": "sha256:9aa2d237e8b1256adb8798fe3c16a1421c6a84fd4db1644c1cc4f164aac361af",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232399,
+        "tag": "10.0-azurelinux3.0-aot-amd64"
+      },
+      {
+        "digest": "sha256:3ed30162decc4c002f5a97c6d743b96775e6a9c2b9afefa3255a9c31cf255be2",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232399,
+        "tag": "11.0-azurelinux3.0-arm64v8"
+      },
+      {
+        "digest": "sha256:00ac1b06185d237b62250e06e4ed0d06d06d539b4fcfa0830582f55f1c930b9a",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232397,
+        "tag": "11.0-azurelinux3.0-aot-amd64"
+      },
+      {
+        "digest": "sha256:00ac1b06185d237b62250e06e4ed0d06d06d539b4fcfa0830582f55f1c930b9a",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232390,
+        "tag": "11.0.100-azurelinux3.0-aot-amd64"
+      },
+      {
+        "digest": "sha256:94d7f7d8eb45cb53a077681f4445c275765a5bb87b6b1645f5df57dfb5f1db68",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232389,
+        "tag": "10.0-azurelinux3.0-aot-arm64v8"
+      },
+      {
+        "digest": "sha256:3ed30162decc4c002f5a97c6d743b96775e6a9c2b9afefa3255a9c31cf255be2",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232380,
+        "tag": "11.0.100-azurelinux3.0-arm64v8"
+      },
+      {
+        "digest": "sha256:fd3e2a23819d514936230b88f8c54e279f98acc21f88972a9247190ff6aa70eb",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232378,
+        "tag": "11.0-azurelinux3.0-aot-arm64v8"
+      },
+      {
+        "digest": "sha256:577d01f70234ffe041751559dde3fdaffb5b8859d70d97a3d7863f77875f4c13",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232371,
+        "tag": "10.0-azurelinux3.0"
+      },
+      {
+        "digest": "sha256:577d01f70234ffe041751559dde3fdaffb5b8859d70d97a3d7863f77875f4c13",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232370,
+        "tag": "10.0.404-azurelinux3.0"
+      },
+      {
+        "digest": "sha256:0bee7a94ec94a7c7114d1e549aba5f59b80610a7abfa4bbd92252c12b36850ab",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232370,
+        "tag": "11.0.100-azurelinux3.0-aot"
+      },
+      {
+        "digest": "sha256:7ec63c3075073439e939ac140fc299b2c7bf45af50708b2320308efa5e5d0525",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232369,
+        "tag": "10.0-azurelinux3.0-aot"
+      },
+      {
+        "digest": "sha256:7ec63c3075073439e939ac140fc299b2c7bf45af50708b2320308efa5e5d0525",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232369,
+        "tag": "10.0.404-azurelinux3.0-aot"
+      },
+      {
+        "digest": "sha256:c181b048c694ea88e5e08fdc3845cb40c08c02c4a5de3672d7526dd80a104cf5",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232368,
+        "tag": "11.0-azurelinux3.0"
+      },
+      {
+        "digest": "sha256:c181b048c694ea88e5e08fdc3845cb40c08c02c4a5de3672d7526dd80a104cf5",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232367,
+        "tag": "11.0.100-azurelinux3.0"
+      },
+      {
+        "digest": "sha256:0bee7a94ec94a7c7114d1e549aba5f59b80610a7abfa4bbd92252c12b36850ab",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232366,
+        "tag": "11.0-azurelinux3.0-aot"
+      },
+      {
+        "digest": "sha256:94d7f7d8eb45cb53a077681f4445c275765a5bb87b6b1645f5df57dfb5f1db68",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232357,
+        "tag": "10.0.404-azurelinux3.0-aot-arm64v8"
+      },
+      {
+        "digest": "sha256:238de14e54685015b91eae7ddba27356fb29aff4ad319bffc8012edc0fd04fd1",
+        "firstSeen": 1796284557,
+        "pushedAt": 1796232342,
+        "tag": "10.0-azurelinux3.0-amd64"
+      },
+      {
         "digest": "sha256:3ef61181bedfffc5bbf47d015df0c754b58192d4e893fdda311172f596236d14",
         "firstSeen": 1796181070,
         "pushedAt": 1796179046,
         "tag": "11.0-aot"
       },
       {
-        "digest": "sha256:63fe09fc2ee086697f6dcce56f02e025fc5230fecddb71b35ae8a472dece3f94",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796179005,
-        "tag": "10.0.404-noble-amd64"
-      },
-      {
         "digest": "sha256:63c88d09c3b7132b39086ee958b53d3b541e1f5171363272560988e6b8792211",
         "firstSeen": 1796181070,
         "pushedAt": 1796179004,
         "tag": "10.0-resolute-amd64"
-      },
-      {
-        "digest": "sha256:54629b6eab1c29f364d2fa2608848f132c4794408cffd3a89938242049f290de",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796179004,
-        "tag": "10.0.404-noble-aot-amd64"
       },
       {
         "digest": "sha256:2445e15e8fbcd4a98a3f26fbf472fa1cde71cb16c18859e7d86b362ca9af457f",
@@ -11402,34 +11594,10 @@
         "tag": "10.0-resolute-arm32v7"
       },
       {
-        "digest": "sha256:2e2f1a251cc9bcfdf47e03faebf62c71f68a6005ff5dc9a382c3f6b283d37695",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796179002,
-        "tag": "10.0.404-aot"
-      },
-      {
-        "digest": "sha256:158055a368809b55172bf71d586cf75dee73ab26b08dea27a552e029f64bafb1",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796179002,
-        "tag": "10.0.404-noble-aot-arm64v8"
-      },
-      {
         "digest": "sha256:df45bb838cf806ad4436aac1bf2246187824dd6b87c7c6d08b35238a33a57112",
         "firstSeen": 1796181070,
         "pushedAt": 1796179002,
         "tag": "11.0-resolute"
-      },
-      {
-        "digest": "sha256:63fe09fc2ee086697f6dcce56f02e025fc5230fecddb71b35ae8a472dece3f94",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796179001,
-        "tag": "10.0-noble-amd64"
-      },
-      {
-        "digest": "sha256:2e2f1a251cc9bcfdf47e03faebf62c71f68a6005ff5dc9a382c3f6b283d37695",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796179001,
-        "tag": "10.0-noble-aot"
       },
       {
         "digest": "sha256:3ef61181bedfffc5bbf47d015df0c754b58192d4e893fdda311172f596236d14",
@@ -11438,28 +11606,10 @@
         "tag": "11.0.100-resolute-aot"
       },
       {
-        "digest": "sha256:54629b6eab1c29f364d2fa2608848f132c4794408cffd3a89938242049f290de",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796179000,
-        "tag": "10.0-noble-aot-amd64"
-      },
-      {
-        "digest": "sha256:eb36b9629d03ed5a6fa7d5e52239aa58cdbcf174b998f343fc1212ae690a9c8e",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178999,
-        "tag": "10.0-noble-arm64v8"
-      },
-      {
         "digest": "sha256:df45bb838cf806ad4436aac1bf2246187824dd6b87c7c6d08b35238a33a57112",
         "firstSeen": 1796181070,
         "pushedAt": 1796178999,
         "tag": "11.0.100-resolute"
-      },
-      {
-        "digest": "sha256:3d15e66b0786eae9d2fccc88a39277b1f2e4b20e9e6e9cc2cbfa3d64b261f3a1",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178998,
-        "tag": "10.0.404-noble-arm32v7"
       },
       {
         "digest": "sha256:63c88d09c3b7132b39086ee958b53d3b541e1f5171363272560988e6b8792211",
@@ -11478,12 +11628,6 @@
         "firstSeen": 1796181070,
         "pushedAt": 1796178998,
         "tag": "11.0.100-resolute-amd64"
-      },
-      {
-        "digest": "sha256:eb36b9629d03ed5a6fa7d5e52239aa58cdbcf174b998f343fc1212ae690a9c8e",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178997,
-        "tag": "10.0.404-noble-arm64v8"
       },
       {
         "digest": "sha256:caf9a7344f30658554e74f7b357862411616785dbeef0f88c8ada15eed528cb5",
@@ -11546,58 +11690,16 @@
         "tag": "11.0.100-aot"
       },
       {
-        "digest": "sha256:3d15e66b0786eae9d2fccc88a39277b1f2e4b20e9e6e9cc2cbfa3d64b261f3a1",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178982,
-        "tag": "10.0-noble-arm32v7"
-      },
-      {
-        "digest": "sha256:158055a368809b55172bf71d586cf75dee73ab26b08dea27a552e029f64bafb1",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178979,
-        "tag": "10.0-noble-aot-arm64v8"
-      },
-      {
-        "digest": "sha256:046c6df62a10abcd536338aeefa0aba0faa63d028f35250e50ef62feb2a034db",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178974,
-        "tag": "10.0.404-noble"
-      },
-      {
-        "digest": "sha256:046c6df62a10abcd536338aeefa0aba0faa63d028f35250e50ef62feb2a034db",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178973,
-        "tag": "10.0"
-      },
-      {
         "digest": "sha256:c1514ae4c6e8fbd1a19f6bd9f4be65e00dc6848eedf730447ee3bf0311bf6dbd",
         "firstSeen": 1796181070,
         "pushedAt": 1796178972,
         "tag": "11.0-resolute-aot-amd64"
       },
       {
-        "digest": "sha256:046c6df62a10abcd536338aeefa0aba0faa63d028f35250e50ef62feb2a034db",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178971,
-        "tag": "10.0.404"
-      },
-      {
         "digest": "sha256:01edcc82258a41ce69b03cb498559a234db793866abba620cdc4b7438f9ff73e",
         "firstSeen": 1796181070,
         "pushedAt": 1796178925,
         "tag": "10.0.404-resolute-arm32v7"
-      },
-      {
-        "digest": "sha256:2e2f1a251cc9bcfdf47e03faebf62c71f68a6005ff5dc9a382c3f6b283d37695",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178923,
-        "tag": "10.0-aot"
-      },
-      {
-        "digest": "sha256:046c6df62a10abcd536338aeefa0aba0faa63d028f35250e50ef62feb2a034db",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178922,
-        "tag": "10.0-noble"
       },
       {
         "digest": "sha256:c1514ae4c6e8fbd1a19f6bd9f4be65e00dc6848eedf730447ee3bf0311bf6dbd",
@@ -11634,12 +11736,6 @@
         "firstSeen": 1796181070,
         "pushedAt": 1796178917,
         "tag": "10.0.404-resolute-aot"
-      },
-      {
-        "digest": "sha256:2e2f1a251cc9bcfdf47e03faebf62c71f68a6005ff5dc9a382c3f6b283d37695",
-        "firstSeen": 1796181070,
-        "pushedAt": 1796178915,
-        "tag": "10.0.404-noble-aot"
       },
       {
         "digest": "sha256:529889fef6282dc5e8f91f4d4ae5b88d996b8df67d6b46fabf03473fa900a6b3",
@@ -11798,150 +11894,6 @@
         "tag": "10.0-azurelinux4.0"
       },
       {
-        "digest": "sha256:c2e91ecdf44b522d4c5306025427bd171bea1e9dec673e4a25deef756225b111",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382954,
-        "tag": "11.0-azurelinux3.0-aot"
-      },
-      {
-        "digest": "sha256:4b5f5dfbd79c914e0fc5eaa4a8429caa471de17513d9ca069daac89e3e61b514",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382925,
-        "tag": "10.0-azurelinux3.0-aot-amd64"
-      },
-      {
-        "digest": "sha256:686a136b132cc7d7c0d846057aec39673f90d30b6542e4f6733b25d14838e41b",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382925,
-        "tag": "10.0.404-azurelinux3.0-amd64"
-      },
-      {
-        "digest": "sha256:686a136b132cc7d7c0d846057aec39673f90d30b6542e4f6733b25d14838e41b",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382924,
-        "tag": "10.0-azurelinux3.0-amd64"
-      },
-      {
-        "digest": "sha256:c1c84b1de0bcbec378fe42a1cba2f30701114564d686f9f3078d1995f9d92d13",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382924,
-        "tag": "11.0-azurelinux3.0-aot-arm64v8"
-      },
-      {
-        "digest": "sha256:95dbe61b6bec74d66ff22ab2244ba79e164d4aaa50fabae80cedbaf76154713d",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382924,
-        "tag": "11.0-azurelinux3.0-arm64v8"
-      },
-      {
-        "digest": "sha256:b841760c8d9dd9923db099328734767da64603f8eb2460430d84674613af190c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382923,
-        "tag": "11.0.100-azurelinux3.0-amd64"
-      },
-      {
-        "digest": "sha256:b841760c8d9dd9923db099328734767da64603f8eb2460430d84674613af190c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382922,
-        "tag": "11.0-azurelinux3.0-amd64"
-      },
-      {
-        "digest": "sha256:97665e411ee5c5dfbac3c2558b1debefd057302ea4b2b6fe59e70959fbd24930",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382922,
-        "tag": "11.0-azurelinux3.0-aot-amd64"
-      },
-      {
-        "digest": "sha256:4b5f5dfbd79c914e0fc5eaa4a8429caa471de17513d9ca069daac89e3e61b514",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382921,
-        "tag": "10.0.404-azurelinux3.0-aot-amd64"
-      },
-      {
-        "digest": "sha256:97665e411ee5c5dfbac3c2558b1debefd057302ea4b2b6fe59e70959fbd24930",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382914,
-        "tag": "11.0.100-azurelinux3.0-aot-amd64"
-      },
-      {
-        "digest": "sha256:95dbe61b6bec74d66ff22ab2244ba79e164d4aaa50fabae80cedbaf76154713d",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382914,
-        "tag": "11.0.100-azurelinux3.0-arm64v8"
-      },
-      {
-        "digest": "sha256:cd28626aaf48965bfc5b843295eb6056bf20a4b6bfbf4921380142903731bcca",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382892,
-        "tag": "10.0-azurelinux3.0-aot"
-      },
-      {
-        "digest": "sha256:d0f789c18e40da35eca164426a4d2cbc121285be60e58b76f4b00f2415c18640",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382892,
-        "tag": "11.0-azurelinux3.0"
-      },
-      {
-        "digest": "sha256:c2e91ecdf44b522d4c5306025427bd171bea1e9dec673e4a25deef756225b111",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382892,
-        "tag": "11.0.100-azurelinux3.0-aot"
-      },
-      {
-        "digest": "sha256:cd28626aaf48965bfc5b843295eb6056bf20a4b6bfbf4921380142903731bcca",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382891,
-        "tag": "10.0.404-azurelinux3.0-aot"
-      },
-      {
-        "digest": "sha256:d0f789c18e40da35eca164426a4d2cbc121285be60e58b76f4b00f2415c18640",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382891,
-        "tag": "11.0.100-azurelinux3.0"
-      },
-      {
-        "digest": "sha256:cb33856da04320a799e89723630f368f62e9a5965d2b10d79c0b2bd5a3b95eca",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382889,
-        "tag": "10.0-azurelinux3.0"
-      },
-      {
-        "digest": "sha256:cb33856da04320a799e89723630f368f62e9a5965d2b10d79c0b2bd5a3b95eca",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382889,
-        "tag": "10.0.404-azurelinux3.0"
-      },
-      {
-        "digest": "sha256:c1c84b1de0bcbec378fe42a1cba2f30701114564d686f9f3078d1995f9d92d13",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382865,
-        "tag": "11.0.100-azurelinux3.0-aot-arm64v8"
-      },
-      {
-        "digest": "sha256:51be3c993676fbbbb441ba04200759508b3985a301a390b5cfe45e281a1bbc4c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382864,
-        "tag": "10.0-azurelinux3.0-aot-arm64v8"
-      },
-      {
-        "digest": "sha256:51be3c993676fbbbb441ba04200759508b3985a301a390b5cfe45e281a1bbc4c",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382863,
-        "tag": "10.0.404-azurelinux3.0-aot-arm64v8"
-      },
-      {
-        "digest": "sha256:424a1a9d875f43cad5290613d31cc54501806cb23fbd19ea2a4dd9f9957936b2",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382863,
-        "tag": "10.0.404-azurelinux3.0-arm64v8"
-      },
-      {
-        "digest": "sha256:424a1a9d875f43cad5290613d31cc54501806cb23fbd19ea2a4dd9f9957936b2",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795382862,
-        "tag": "10.0-azurelinux3.0-arm64v8"
-      },
-      {
         "digest": "sha256:108ecf02f0358afeede21b879b018d73c33ae5aab9962242e67d59e891351c42",
         "firstSeen": 1796181070,
         "pushedAt": 1795023847,
@@ -12098,10 +12050,148 @@
         "tag": "9.0-nanoserver-ltsc2022"
       },
       {
+        "digest": "sha256:92e46706e5d38ea0b9b5130bfed33370a7bdc37eefc7d52663b61b28526faecb",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794361658,
+        "tag": "9.0-windowsservercore-ltsc2022"
+      },
+      {
+        "digest": "sha256:ac992d27214616d3831b17fec3382ed49e1958af0a82bbd01384c657c5efa3fd",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794361658,
+        "tag": "9.0-windowsservercore-ltsc2025"
+      },
+      {
+        "digest": "sha256:3c8ddd59fe87cf0cfb6f06037dbd66afaa4c4e7aadbd77663420a3c80e001e7c",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794361657,
+        "tag": "8.0-nanoserver-ltsc2022"
+      },
+      {
+        "digest": "sha256:40a86b7ae0995079d901dddd3162928e66eb07601c58d3025ab30ea69b10100f",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794361655,
+        "tag": "8.0-windowsservercore-ltsc2025"
+      },
+      {
+        "digest": "sha256:61f3b251771144a8ce1c0def4fff0e4d71348fbf973f575701a848ecc0b05208",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794361654,
+        "tag": "9.0.321-windowsservercore-ltsc2019"
+      },
+      {
+        "digest": "sha256:1adc28f53f010ab4bd2fbba74b16d96a8f2faa689c8ead970e23771348750ee5",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794361652,
+        "tag": "8.0-windowsservercore-ltsc2019"
+      },
+      {
+        "digest": "sha256:61f3b251771144a8ce1c0def4fff0e4d71348fbf973f575701a848ecc0b05208",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794361616,
+        "tag": "9.0-windowsservercore-ltsc2019"
+      },
+      {
+        "digest": "sha256:ac992d27214616d3831b17fec3382ed49e1958af0a82bbd01384c657c5efa3fd",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794361614,
+        "tag": "9.0.321-windowsservercore-ltsc2025"
+      },
+      {
+        "digest": "sha256:1adc28f53f010ab4bd2fbba74b16d96a8f2faa689c8ead970e23771348750ee5",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794361604,
+        "tag": "8.0.428-windowsservercore-ltsc2019"
+      },
+      {
+        "digest": "sha256:40a86b7ae0995079d901dddd3162928e66eb07601c58d3025ab30ea69b10100f",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794361603,
+        "tag": "8.0.428-windowsservercore-ltsc2025"
+      },
+      {
+        "digest": "sha256:a6a89666d050f5d4806aa03edbc677291c7fb92191b5b2a8f3bccdec869ab87a",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794336447,
+        "tag": "11.0.100-alpine3.24-aot"
+      },
+      {
+        "digest": "sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794336382,
+        "tag": "8.0"
+      },
+      {
+        "digest": "sha256:4f4992f8f302150e4adb5e78c324731e968493a30c0638985ba29cb42a858cd6",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794336379,
+        "tag": "8.0-alpine"
+      },
+      {
+        "digest": "sha256:5ed7382e3590cc1d320860f6230961b9c4d654eb7b9392f5b82038b3fd8aa780",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794336374,
+        "tag": "8.0.428-jammy"
+      },
+      {
+        "digest": "sha256:7bfcc502abdb2483b9b8d0ada3ac2b77fb888aa1824ffe0bb2ad400bc6a9b339",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794336370,
+        "tag": "9.0-alpine3.24"
+      },
+      {
+        "digest": "sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794336368,
+        "tag": "8.0-bookworm-slim"
+      },
+      {
+        "digest": "sha256:4f4992f8f302150e4adb5e78c324731e968493a30c0638985ba29cb42a858cd6",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794336365,
+        "tag": "8.0.428-alpine3.24"
+      },
+      {
+        "digest": "sha256:0294f285d062afacc8b5f6d7febb0cd4ee879320e5585fa15f2f4ebf1feb9ba7",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794336359,
+        "tag": "10.0.404-alpine3.24"
+      },
+      {
+        "digest": "sha256:c785479263b326cbb43a64940eb16dc0e07f3adf67e2508500242b80d64a17f7",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794336359,
+        "tag": "9.0.321-azurelinux3.0"
+      },
+      {
         "digest": "sha256:eeaa543fc683baaae7389e83786f749add545f68cd2fecff19212f23a3bec58f",
         "firstSeen": 1794340523,
         "pushedAt": 1794336358,
         "tag": "9.0.321-noble"
+      },
+      {
+        "digest": "sha256:1dfdb27e9c2c345cb598925ccf6b13719ecfebea8467bd4745c23a3c108cdf84",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794336354,
+        "tag": "9.0-bookworm-slim"
+      },
+      {
+        "digest": "sha256:4f4992f8f302150e4adb5e78c324731e968493a30c0638985ba29cb42a858cd6",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794336353,
+        "tag": "8.0-alpine3.24"
+      },
+      {
+        "digest": "sha256:d925a0008079bdde6e19a8d73c0b91d77654b1df20a2eabb3d72ccc6fa36a56e",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794336353,
+        "tag": "8.0-azurelinux3.0"
+      },
+      {
+        "digest": "sha256:85991a5d9f61414223b52fa0e343fd4418acd2d71fe00b99253cf974b8a2e117",
+        "firstSeen": 1796284557,
+        "pushedAt": 1794336342,
+        "tag": "10.0-alpine3.24-aot"
       },
       {
         "digest": "sha256:3d5cad4bb76fd0130aefd6c629f7267c4aad40cccc86f7fbd1c81e277b58493b",
