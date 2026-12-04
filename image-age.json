@@ -3,7 +3,7 @@
   "packageRules": [
     {
       "allowedVersions": "/^(130048d94000cec18d16cc44cc561e1e81052304|53ddfa6bdb968a812ee0dcac5d92c79fb385dc04|a6bbb69247f530d1151cbf5c5a6878a15521abe6|d80a5ba65a6abbacd7f441962bdba2ab57e81379|latest|debug|debug-130048d94000cec18d16cc44cc561e1e81052304|debug-53ddfa6bdb968a812ee0dcac5d92c79fb385dc04|debug-a6bbb69247f530d1151cbf5c5a6878a15521abe6|debug-d80a5ba65a6abbacd7f441962bdba2ab57e81379|latest-riscv64|riscv64-130048d94000cec18d16cc44cc561e1e81052304|riscv64-53ddfa6bdb968a812ee0dcac5d92c79fb385dc04|riscv64-a6bbb69247f530d1151cbf5c5a6878a15521abe6|riscv64-d80a5ba65a6abbacd7f441962bdba2ab57e81379|debug-nonroot|debug-nonroot-130048d94000cec18d16cc44cc561e1e81052304|debug-nonroot-53ddfa6bdb968a812ee0dcac5d92c79fb385dc04|debug-nonroot-a6bbb69247f530d1151cbf5c5a6878a15521abe6|debug-nonroot-d80a5ba65a6abbacd7f441962bdba2ab57e81379|debug-riscv64|debug-riscv64-130048d94000cec18d16cc44cc561e1e81052304|debug-riscv64-53ddfa6bdb968a812ee0dcac5d92c79fb385dc04|debug-riscv64-a6bbb69247f530d1151cbf5c5a6878a15521abe6|debug-riscv64-d80a5ba65a6abbacd7f441962bdba2ab57e81379|nonroot|nonroot-130048d94000cec18d16cc44cc561e1e81052304|nonroot-53ddfa6bdb968a812ee0dcac5d92c79fb385dc04|nonroot-a6bbb69247f530d1151cbf5c5a6878a15521abe6|nonroot-d80a5ba65a6abbacd7f441962bdba2ab57e81379|debug-nonroot-ppc64le|debug-nonroot-ppc64le-130048d94000cec18d16cc44cc561e1e81052304|debug-nonroot-ppc64le-53ddfa6bdb968a812ee0dcac5d92c79fb385dc04|debug-nonroot-ppc64le-a6bbb69247f530d1151cbf5c5a6878a15521abe6|debug-nonroot-ppc64le-d80a5ba65a6abbacd7f441962bdba2ab57e81379|latest-ppc64le|ppc64le-130048d94000cec18d16cc44cc561e1e81052304|ppc64le-53ddfa6bdb968a812ee0dcac5d92c79fb385dc04|ppc64le-a6bbb69247f530d1151cbf5c5a6878a15521abe6|ppc64le-d80a5ba65a6abbacd7f441962bdba2ab57e81379|nonroot-ppc64le|nonroot-ppc64le-130048d94000cec18d16cc44cc561e1e81052304)$/",
-      "description": "image-age: gcr.io/distroless/static tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: gcr.io/distroless/static tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -12,7 +12,7 @@
       ]
     },
     {
-      "description": "image-age: gcr.io/distroless/static rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: gcr.io/distroless/static rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -32,7 +32,7 @@
     },
     {
       "allowedVersions": "/^(v1\\.108\\.19-lts|1\\.108\\.19-lts|1\\.108\\.19|v1\\.108\\.19|v1\\.108\\.18-lts|1\\.108\\.18-lts|1\\.108\\.18|v1\\.108\\.18|1\\.109\\.5|v1\\.109\\.5|1\\.110\\.4|v1\\.110\\.4|latest|main-stable|v1\\.108\\.17-lts|1\\.108\\.17-lts|1\\.108\\.17|v1\\.108\\.17|1\\.109\\.4|v1\\.109\\.4|1\\.110\\.3|v1\\.110\\.3|v1\\.108\\.16-lts|1\\.108\\.16-lts|1\\.108\\.16|v1\\.108\\.16|v1\\.108\\.15-lts|1\\.108\\.15-lts|1\\.108\\.15|v1\\.108\\.15|v1\\.108\\.14-lts|1\\.108\\.14-lts|1\\.108\\.14|v1\\.108\\.14|1\\.106\\.12|v1\\.106\\.12|1\\.110\\.2|v1\\.110\\.2|v1\\.108\\.13-lts|1\\.108\\.13-lts|1\\.108\\.13|v1\\.108\\.13|1\\.109\\.3|v1\\.109\\.3|v1\\.108\\.12-lts|1\\.108\\.12-lts|1\\.108\\.12|v1\\.108\\.12|1\\.106\\.11|v1\\.106\\.11|1\\.110\\.1|v1\\.110\\.1|1\\.109\\.2|v1\\.109\\.2|1\\.110\\.0|v1\\.110\\.0|1\\.108\\.11|v1\\.108\\.11)$/",
-      "description": "image-age: ghcr.io/berriai/litellm-non_root tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/berriai/litellm-non_root tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/berriai/litellm-non_root rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/berriai/litellm-non_root rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -61,7 +61,7 @@
     },
     {
       "allowedVersions": "/^(5\\.3\\.0|5\\.2\\.1|5\\.2\\.0|5\\.1\\.0|5\\.0\\.1|5\\.0\\.0|4\\.6\\.2|4\\.6\\.1|4\\.6\\.0|4\\.5\\.0|4\\.4\\.0|4\\.3\\.0|4\\.2\\.0|4\\.1\\.2|4\\.1\\.1|4\\.1\\.0|4\\.0\\.1|4\\.0\\.0|3\\.7\\.3)$/",
-      "description": "image-age: ghcr.io/bjw-s-labs/helm/app-template tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/bjw-s-labs/helm/app-template tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/bjw-s-labs/helm/app-template rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/bjw-s-labs/helm/app-template rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -90,7 +90,7 @@
     },
     {
       "allowedVersions": "/^(18\\.7-202611230809-system-trixie|15\\.20-202611230809-system-trixie|18\\.7-202611230809-system-bookworm|15\\.20-202611230809-system-bookworm|18\\.7-202611230809-standard-trixie|15\\.20-202611230809-standard-trixie|15\\.20-202611230809-standard-bookworm|18\\.7-202611230809-standard-bookworm|15\\.20-202611230809-minimal-trixie|18\\.7-202611230809-minimal-trixie|15\\.20-202611230809-minimal-bookworm|18\\.7-202611230809-minimal-bookworm|17\\.12-202611230809-system-trixie|17\\.12-202611230809-system-bookworm|19\\.0-202611230809-system-trixie|16\\.16-202611230809-system-trixie|17\\.12-202611230809-standard-trixie|19\\.0-202611230809-system-bookworm|16\\.16-202611230809-system-bookworm|17\\.12-202611230809-standard-bookworm|16\\.16-202611230809-standard-trixie|19\\.0-202611230809-standard-trixie|17\\.12-202611230809-minimal-trixie|16\\.16-202611230809-standard-bookworm|17\\.12-202611230809-minimal-bookworm|19\\.0-202611230809-standard-bookworm|16\\.16-202611230809-minimal-trixie|19\\.0-202611230809-minimal-trixie|16\\.16-202611230809-minimal-bookworm|19\\.0-202611230809-minimal-bookworm|18\\.7-202611201711-system-trixie|19\\.0-202611201710-system-trixie|18\\.7-202611201711-system-bookworm|19\\.0-202611201710-system-bookworm|18\\.7-202611201711-standard-trixie|19\\.0-202611201710-standard-trixie|16\\.16-202611201711-system-trixie|19\\.0-202611201710-standard-bookworm|18\\.7-202611201711-standard-bookworm|16\\.16-202611201711-system-bookworm|15\\.20-202611201710-system-trixie|19\\.0-202611201710-minimal-trixie|18\\.7-202611201711-minimal-trixie|16\\.16-202611201711-standard-trixie|19\\.0-202611201710-minimal-bookworm|15\\.20-202611201710-system-bookworm|17\\.12-202611201711-system-trixie|16\\.16-202611201711-standard-bookworm|18\\.7-202611201711-minimal-bookworm|15\\.20-202611201710-standard-trixie|17|18)$/",
-      "description": "image-age: ghcr.io/cloudnative-pg/postgresql tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/cloudnative-pg/postgresql tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -99,7 +99,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/cloudnative-pg/postgresql rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/cloudnative-pg/postgresql rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -119,7 +119,7 @@
     },
     {
       "allowedVersions": "/^(1\\.3\\.0|latest|1\\.2\\.0|1\\.1\\.0|1\\.0\\.6|1\\.0\\.5|1\\.0\\.4|1\\.0\\.3|1\\.0\\.2|1\\.0\\.0-dev-0ec371f|1\\.0\\.0-rc\\.7|1\\.0\\.0-rc\\.6|1\\.0\\.0-rc\\.5|1\\.0\\.0-rc\\.1|1\\.0\\.0-rc\\.0|0\\.2\\.9|0\\.2\\.8|0\\.2\\.7|0\\.2\\.6|0\\.2\\.5|0\\.2\\.4|0\\.2\\.3|0\\.2\\.2|0\\.2\\.1|0\\.2\\.0|0\\.1\\.6|0\\.1\\.5|0\\.1\\.4|0\\.1\\.3|0\\.1\\.2|0\\.1\\.1|0\\.1\\.0|0\\.0\\.10|0\\.0\\.9|0\\.0\\.8|0\\.0\\.7|0\\.0\\.6|0\\.0\\.5|0\\.0\\.4|0\\.0\\.3|0\\.0\\.2|0\\.0\\.1)$/",
-      "description": "image-age: ghcr.io/coder/envbuilder tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/coder/envbuilder tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/coder/envbuilder rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/coder/envbuilder rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -148,7 +148,7 @@
     },
     {
       "allowedVersions": "/^(0\\.64\\.0|0\\.63\\.1|0\\.63\\.0|0\\.62\\.1|0\\.62\\.0|0\\.61\\.0|0\\.60\\.0|0\\.59\\.0|0\\.58\\.1|0\\.58\\.0|0\\.57\\.0|0\\.56\\.0|0\\.55\\.0|0\\.54\\.1|0\\.54\\.0|0\\.53\\.0|0\\.52\\.0|0\\.51\\.0|0\\.50\\.0|0\\.49\\.0|0\\.48\\.0|0\\.47\\.0|0\\.46\\.0|0\\.45\\.1|0\\.45\\.0|0\\.44\\.0|0\\.43\\.0|0\\.42\\.1|0\\.41\\.1|0\\.41\\.0|0\\.40\\.0|0\\.39\\.0|0\\.38\\.1|0\\.37\\.1|0\\.37\\.0|0\\.36\\.0|0\\.35\\.0|0\\.34\\.0|0\\.33\\.0|0\\.32\\.0|0\\.31\\.0|0\\.30\\.0|0\\.29\\.0|0\\.28\\.0|0\\.27\\.0|0\\.26\\.0|0\\.25\\.0|0\\.24\\.1|0\\.24\\.0|0\\.23\\.0)$/",
-      "description": "image-age: ghcr.io/controlplaneio-fluxcd/charts/flux-instance tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/controlplaneio-fluxcd/charts/flux-instance tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/controlplaneio-fluxcd/charts/flux-instance rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/controlplaneio-fluxcd/charts/flux-instance rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -177,7 +177,7 @@
     },
     {
       "allowedVersions": "/^(0\\.64\\.0|0\\.63\\.1|0\\.63\\.0|0\\.62\\.1|0\\.62\\.0|0\\.61\\.0|0\\.60\\.0|0\\.59\\.0|0\\.58\\.1|0\\.58\\.0|0\\.57\\.0|0\\.56\\.0|0\\.55\\.0|0\\.54\\.1|0\\.54\\.0|0\\.53\\.0|0\\.52\\.0|0\\.51\\.0|0\\.50\\.0|0\\.49\\.0|0\\.48\\.0|0\\.47\\.0|0\\.46\\.0|0\\.45\\.1|0\\.45\\.0|0\\.44\\.0|0\\.43\\.0|0\\.42\\.1|0\\.41\\.1|0\\.41\\.0|0\\.40\\.0|0\\.39\\.0|0\\.38\\.1|0\\.37\\.1|0\\.37\\.0|0\\.36\\.0|0\\.35\\.0|0\\.34\\.0|0\\.33\\.0|0\\.32\\.0|0\\.31\\.0|0\\.30\\.0|0\\.29\\.0|0\\.28\\.0|0\\.27\\.0|0\\.26\\.0|0\\.25\\.0|0\\.24\\.1|0\\.24\\.0|0\\.23\\.0)$/",
-      "description": "image-age: ghcr.io/controlplaneio-fluxcd/charts/flux-operator tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/controlplaneio-fluxcd/charts/flux-operator tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -186,7 +186,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/controlplaneio-fluxcd/charts/flux-operator rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/controlplaneio-fluxcd/charts/flux-operator rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -206,7 +206,7 @@
     },
     {
       "allowedVersions": "/^(v0\\.64\\.0|v0\\.63\\.1-1795688053|v0\\.63\\.1-1795616356|v0\\.63\\.1-1795420506|v0\\.63\\.1|v0\\.63\\.0|v0\\.62\\.1-1794921386|v0\\.62\\.1-1794828060|v0\\.62\\.1-1794482301|v0\\.62\\.1-1794242023|v0\\.62\\.1-1793747831|v0\\.62\\.1-1793179494|v0\\.62\\.1|v0\\.62\\.0-1793097368|v0\\.62\\.0|v0\\.61\\.0-1792591340|v0\\.61\\.0-1792414906|v0\\.61\\.0-1791586354|v0\\.61\\.0-1791575382|v0\\.61\\.0-1790936637|v0\\.61\\.0|v0\\.60\\.0-1790584741|v0\\.60\\.0-1790325387|v0\\.60\\.0-1789738688|v0\\.60\\.0|v0\\.59\\.0-1789045935|v0\\.59\\.0-1788955520|v0\\.59\\.0-1788356211|v0\\.59\\.0-1788263746|v0\\.59\\.0|v0\\.58\\.1-1787836381|v0\\.58\\.1|v0\\.58\\.0-1786708211|v0\\.58\\.0-1786442856|v0\\.58\\.0|v0\\.57\\.0-1785925959|v0\\.57\\.0-1785256599|v0\\.57\\.0|v0\\.56\\.0-1785163529|v0\\.56\\.0|v0\\.55\\.0-1784734330|v0\\.55\\.0|v0\\.54\\.1-1783691352|v0\\.54\\.1|v0\\.54\\.0|v0\\.53\\.0-1782987615|v0\\.53\\.0-1782902908|v0\\.53\\.0|v0\\.52\\.0-1782809225|v0\\.52\\.0-1782475681)$/",
-      "description": "image-age: ghcr.io/controlplaneio-fluxcd/flux-operator-manifests tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/controlplaneio-fluxcd/flux-operator-manifests tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -215,7 +215,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/controlplaneio-fluxcd/flux-operator-manifests rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/controlplaneio-fluxcd/flux-operator-manifests rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -235,7 +235,7 @@
     },
     {
       "allowedVersions": "/^(1\\.50\\.7|1\\.50\\.6|1\\.50\\.5|1\\.50\\.4|1\\.50\\.3|1\\.50\\.2|1\\.50\\.1|1\\.50\\.0|1\\.49\\.0|1\\.48\\.2|1\\.48\\.1|1\\.48\\.0|1\\.47\\.1|1\\.47\\.0|1\\.46\\.2|1\\.46\\.1|1\\.46\\.0|1\\.45\\.2|1\\.45\\.1|1\\.45\\.0|1\\.44\\.3|1\\.43\\.3|1\\.43\\.2|1\\.43\\.1|1\\.43\\.0|1\\.42\\.4|1\\.42\\.3|1\\.42\\.2|1\\.42\\.1|1\\.42\\.0|1\\.41\\.0|1\\.40\\.0|1\\.39\\.2|1\\.39\\.1|1\\.39\\.0|1\\.38\\.1)$/",
-      "description": "image-age: ghcr.io/coredns/charts/coredns tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/coredns/charts/coredns tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -244,7 +244,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/coredns/charts/coredns rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/coredns/charts/coredns rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -263,8 +263,8 @@
       ]
     },
     {
-      "allowedVersions": "/^(2\\.104\\.0|sha-cad5283|sha-a816db8|2\\.103\\.2|2\\.103|sha-c0400c1|2\\.103\\.1|2\\.103\\.0|sha-54744be|sha-ccede0b|2\\.102|2\\.102\\.0|sha-7a66ee6|sha-7bc0c1c|2\\.101\\.4|2\\.101|2\\.101\\.3|sha-8f24e47|sha-d037a67|2\\.101\\.2|sha-6fcb580|2\\.101\\.1|sha-be784b5|sha-cb2f48d|sha-1c755c5|sha-86b993e|2\\.101\\.0|2\\.100|2\\.100\\.0|sha-72d5dd8|sha-f7a4546|2\\.99\\.2|2\\.99|sha-09611fd|sha-fc6a6e9|2\\.99\\.1|2\\.99\\.0|sha-9f563df|2\\.98\\.1|2\\.98|sha-7927019|sha-74fe603|2\\.98\\.0|2\\.97|2\\.97\\.0|sha-5578f73|sha-ef2463f|2\\.96\\.2|2\\.96|sha-a49bd8f|2\\.96\\.1)$/",
-      "description": "image-age: ghcr.io/czlonkowski/n8n-mcp tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "allowedVersions": "/^(2\\.104\\.0|sha-cad5283|sha-a816db8|2\\.103\\.2|2\\.103|sha-c0400c1|2\\.103\\.1|2\\.103\\.0|sha-54744be|sha-ccede0b|2\\.102|2\\.102\\.0|sha-7a66ee6|sha-7bc0c1c|2\\.101\\.4|2\\.101|2\\.101\\.3|sha-8f24e47|sha-d037a67|2\\.101\\.2|sha-6fcb580|2\\.101\\.1|sha-be784b5|sha-cb2f48d|sha-1c755c5|sha-86b993e|2\\.101\\.0|2\\.100|2\\.100\\.0|sha-72d5dd8|sha-f7a4546|2\\.99\\.2|2\\.99|sha-09611fd|sha-fc6a6e9|2\\.99\\.1|2\\.99\\.0|sha-9f563df|2\\.98\\.1|2\\.98|sha-7927019|sha-74fe603|2\\.98\\.0|2\\.97|2\\.97\\.0|sha-5578f73)$/",
+      "description": "image-age: ghcr.io/czlonkowski/n8n-mcp tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -273,13 +273,13 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/czlonkowski/n8n-mcp rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/czlonkowski/n8n-mcp rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
       ],
       "matchJsonata": [
-        "($m := {\"2.100\":\"sha256:5b2d9bb622142df7b2156b12bf43ee4d65fe283da31fa352a393e2a85835846d\",\"2.100.0\":\"sha256:5b2d9bb622142df7b2156b12bf43ee4d65fe283da31fa352a393e2a85835846d\",\"2.101\":\"sha256:7f788e5f189d2db674206d2dc1e87b07475a4b962c4f73a5b53680a568d250ac\",\"2.101.0\":\"sha256:0803ecd2a9df1863f805d4ceca84ca69e1337eb775b55eb30aef518a110c8928\",\"2.101.1\":\"sha256:b623723ab84d96c07dfb78629ba5f302f29eb59e2b3ace0a84f376e897d235ce\",\"2.101.2\":\"sha256:6afd13c57aa4270f589dc62d24f9ab17a633d215da5638cdae11be1f413f826a\",\"2.101.3\":\"sha256:7014fc5fd3c8bf12a135174f2cd970c7a7addfbbd172bd5002b946190d847b5b\",\"2.101.4\":\"sha256:7f788e5f189d2db674206d2dc1e87b07475a4b962c4f73a5b53680a568d250ac\",\"2.102\":\"sha256:48e0f38c4e7622ee029c61c66660b5d75f12d869fe8311c6711073af0d0cd4aa\",\"2.102.0\":\"sha256:48e0f38c4e7622ee029c61c66660b5d75f12d869fe8311c6711073af0d0cd4aa\",\"2.103\":\"sha256:e7e8377e8bcb683abbe56e6ced70d142bbd4c607cf0fbea438a9365de14ddef1\",\"2.103.0\":\"sha256:e2b682b23cbc82c5ffd187d8d8554858a8a66105856ca7547b4a1de08ec2b0b5\",\"2.103.1\":\"sha256:5e110b9e880d5cb795ff0bc8bf8613315043bcfecfd041c0dba8fb1cc98e469e\",\"2.103.2\":\"sha256:e7e8377e8bcb683abbe56e6ced70d142bbd4c607cf0fbea438a9365de14ddef1\",\"2.104.0\":\"sha256:89048e350b8fc7cf205981d6d6266b2009721d1658848c14b877cfc0750dd964\",\"2.96\":\"sha256:2a521b271a3e21df9bcdac6ca91d40b058d92ca79b7ad723935b7a2e047db594\",\"2.96.1\":\"sha256:ea1d2fdb9e1ea6fa90809787498838654a1cac5ba7fcc4caaafbd5853218ae6e\",\"2.96.2\":\"sha256:2a521b271a3e21df9bcdac6ca91d40b058d92ca79b7ad723935b7a2e047db594\",\"2.97\":\"sha256:4550f996de70e04b23fbb9041b8edb9b5236fb0ae87723047141fdbc553e7953\",\"2.97.0\":\"sha256:4550f996de70e04b23fbb9041b8edb9b5236fb0ae87723047141fdbc553e7953\",\"2.98\":\"sha256:6a40f50fd891261500709de63ac28e9fbbd6bf7682634c56b5b74b015972d889\",\"2.98.0\":\"sha256:cb72dcfbd7d8593316c30abeb480b5fc1198d7a5cce9521d48e27e4dab5701a4\",\"2.98.1\":\"sha256:6a40f50fd891261500709de63ac28e9fbbd6bf7682634c56b5b74b015972d889\",\"2.99\":\"sha256:54cf5e9e12b25c781ff448b2e53c172d4819182a1c4aeb15d48a3961c575ad9c\",\"2.99.0\":\"sha256:070b9e206cee6d3f187405bff26e44501f80dc3efb5e6a2ef247a8ee4de7e89b\",\"2.99.1\":\"sha256:9aacae5d43fbfdc7308c91bc3e8891f798b97ecaa4bace72d5cd6797773f93e4\",\"2.99.2\":\"sha256:54cf5e9e12b25c781ff448b2e53c172d4819182a1c4aeb15d48a3961c575ad9c\",\"sha-09611fd\":\"sha256:802478cb64ff40d14ce036e6d50531ea2c877426fb8355c8e3595d2fcd385a51\",\"sha-1c755c5\":\"sha256:b37b9b27032cce272edb012b957be3327c0654f0c8d54c3edaf7955ea81ae4b2\",\"sha-54744be\":\"sha256:576a22f95f679b65eb1227d30e7d9fa3d10b4a5cee8a41f7583a7947d6904fa6\",\"sha-5578f73\":\"sha256:4f0f6aa3baab11c27ab0812e08c0e4a360224d104c3e0489973894aae425aac5\",\"sha-6fcb580\":\"sha256:1baf294220cbc147d428fd3b11307003496fe81ce79a125d2bd678a93616878e\",\"sha-72d5dd8\":\"sha256:8fee76022cda14d6d7332af22477294d9f098ec38360d98bcf2514aea3a10de3\",\"sha-74fe603\":\"sha256:3067f7cd9a3829f76838746e0f728edeab45586c0b5ce3e53ccd3deb2a3d968d\",\"sha-7927019\":\"sha256:47336a38e1052ec6fa71b68fa7794d72bba774b54c8b91a47eeb9b6e31713f68\",\"sha-7a66ee6\":\"sha256:0cef43372f8e9f8fcbea8dfd1a05245a0e804c3e08e481282089f57132910264\",\"sha-7bc0c1c\":\"sha256:0330999f924dbb7790aed63d568a47e40f60c636481285c2f7277225b2ff279c\",\"sha-86b993e\":\"sha256:2fc90270ed65525054ffa7570b65a3e641a3bd44586a285bfb51bcbb46c764d4\",\"sha-8f24e47\":\"sha256:447c9ee4d982689e8fecd0ac51b9cf2c7fea96105e314943bce8dd278d9f80e7\",\"sha-9f563df\":\"sha256:db3fa1a6daf5bc77c5db6014926072bfbb7fc22a94e3ee0c4c5be5069ef2cff6\",\"sha-a49bd8f\":\"sha256:0add0acd9e51f1774e876723fb872772ad7f7e02b1a68f7344da27ac640b57df\",\"sha-a816db8\":\"sha256:4e4ce914cd982dacfce330fe72f1479a9b6f444b7deb6bfa52c5dd33dff782e8\",\"sha-be784b5\":\"sha256:ed19d7d217028890131e0cc83634fac7b016c8ce0e6324eb94d7f840de5689ba\",\"sha-c0400c1\":\"sha256:034147666e79a0691f5cad7fff44ee6a4d40220141b2f0d343081aadd8fa20b2\",\"sha-cad5283\":\"sha256:e9f8225316cead4406009fe704e6f222c4ace7c52fec25ae7cd80be1babdcc59\",\"sha-cb2f48d\":\"sha256:5a6797dfe142db0eead041b486517ceacdf3c1a87dd73f9451d70c41f2562e19\",\"sha-ccede0b\":\"sha256:109b2c7d0d59485b57a2fc2578302bb15b3aa68a176a14cc0084ed208b1a1aa2\",\"sha-d037a67\":\"sha256:ef67cc490971de9544f7082c0f7b0d04c34a723e7bcfa4da24474c8b72f6ddaf\",\"sha-ef2463f\":\"sha256:0a83dec8670a645829034dc47a3697026f1693cd9edaf6149301b05240a14bc9\",\"sha-f7a4546\":\"sha256:4f417039f9c9e6941f3b22f9c276e321f4ddaec96cb38dd4ef71e9700cde0789\",\"sha-fc6a6e9\":\"sha256:2ee83df97638daf0d86f09b086c05030e1d9498ccc626475ce9f310234718f31\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
+        "($m := {\"2.100\":\"sha256:5b2d9bb622142df7b2156b12bf43ee4d65fe283da31fa352a393e2a85835846d\",\"2.100.0\":\"sha256:5b2d9bb622142df7b2156b12bf43ee4d65fe283da31fa352a393e2a85835846d\",\"2.101\":\"sha256:7f788e5f189d2db674206d2dc1e87b07475a4b962c4f73a5b53680a568d250ac\",\"2.101.0\":\"sha256:0803ecd2a9df1863f805d4ceca84ca69e1337eb775b55eb30aef518a110c8928\",\"2.101.1\":\"sha256:b623723ab84d96c07dfb78629ba5f302f29eb59e2b3ace0a84f376e897d235ce\",\"2.101.2\":\"sha256:6afd13c57aa4270f589dc62d24f9ab17a633d215da5638cdae11be1f413f826a\",\"2.101.3\":\"sha256:7014fc5fd3c8bf12a135174f2cd970c7a7addfbbd172bd5002b946190d847b5b\",\"2.101.4\":\"sha256:7f788e5f189d2db674206d2dc1e87b07475a4b962c4f73a5b53680a568d250ac\",\"2.102\":\"sha256:48e0f38c4e7622ee029c61c66660b5d75f12d869fe8311c6711073af0d0cd4aa\",\"2.102.0\":\"sha256:48e0f38c4e7622ee029c61c66660b5d75f12d869fe8311c6711073af0d0cd4aa\",\"2.103\":\"sha256:e7e8377e8bcb683abbe56e6ced70d142bbd4c607cf0fbea438a9365de14ddef1\",\"2.103.0\":\"sha256:e2b682b23cbc82c5ffd187d8d8554858a8a66105856ca7547b4a1de08ec2b0b5\",\"2.103.1\":\"sha256:5e110b9e880d5cb795ff0bc8bf8613315043bcfecfd041c0dba8fb1cc98e469e\",\"2.103.2\":\"sha256:e7e8377e8bcb683abbe56e6ced70d142bbd4c607cf0fbea438a9365de14ddef1\",\"2.104.0\":\"sha256:89048e350b8fc7cf205981d6d6266b2009721d1658848c14b877cfc0750dd964\",\"2.97\":\"sha256:4550f996de70e04b23fbb9041b8edb9b5236fb0ae87723047141fdbc553e7953\",\"2.97.0\":\"sha256:4550f996de70e04b23fbb9041b8edb9b5236fb0ae87723047141fdbc553e7953\",\"2.98\":\"sha256:6a40f50fd891261500709de63ac28e9fbbd6bf7682634c56b5b74b015972d889\",\"2.98.0\":\"sha256:cb72dcfbd7d8593316c30abeb480b5fc1198d7a5cce9521d48e27e4dab5701a4\",\"2.98.1\":\"sha256:6a40f50fd891261500709de63ac28e9fbbd6bf7682634c56b5b74b015972d889\",\"2.99\":\"sha256:54cf5e9e12b25c781ff448b2e53c172d4819182a1c4aeb15d48a3961c575ad9c\",\"2.99.0\":\"sha256:070b9e206cee6d3f187405bff26e44501f80dc3efb5e6a2ef247a8ee4de7e89b\",\"2.99.1\":\"sha256:9aacae5d43fbfdc7308c91bc3e8891f798b97ecaa4bace72d5cd6797773f93e4\",\"2.99.2\":\"sha256:54cf5e9e12b25c781ff448b2e53c172d4819182a1c4aeb15d48a3961c575ad9c\",\"sha-09611fd\":\"sha256:802478cb64ff40d14ce036e6d50531ea2c877426fb8355c8e3595d2fcd385a51\",\"sha-1c755c5\":\"sha256:b37b9b27032cce272edb012b957be3327c0654f0c8d54c3edaf7955ea81ae4b2\",\"sha-54744be\":\"sha256:576a22f95f679b65eb1227d30e7d9fa3d10b4a5cee8a41f7583a7947d6904fa6\",\"sha-5578f73\":\"sha256:4f0f6aa3baab11c27ab0812e08c0e4a360224d104c3e0489973894aae425aac5\",\"sha-6fcb580\":\"sha256:1baf294220cbc147d428fd3b11307003496fe81ce79a125d2bd678a93616878e\",\"sha-72d5dd8\":\"sha256:8fee76022cda14d6d7332af22477294d9f098ec38360d98bcf2514aea3a10de3\",\"sha-74fe603\":\"sha256:3067f7cd9a3829f76838746e0f728edeab45586c0b5ce3e53ccd3deb2a3d968d\",\"sha-7927019\":\"sha256:47336a38e1052ec6fa71b68fa7794d72bba774b54c8b91a47eeb9b6e31713f68\",\"sha-7a66ee6\":\"sha256:0cef43372f8e9f8fcbea8dfd1a05245a0e804c3e08e481282089f57132910264\",\"sha-7bc0c1c\":\"sha256:0330999f924dbb7790aed63d568a47e40f60c636481285c2f7277225b2ff279c\",\"sha-86b993e\":\"sha256:2fc90270ed65525054ffa7570b65a3e641a3bd44586a285bfb51bcbb46c764d4\",\"sha-8f24e47\":\"sha256:447c9ee4d982689e8fecd0ac51b9cf2c7fea96105e314943bce8dd278d9f80e7\",\"sha-9f563df\":\"sha256:db3fa1a6daf5bc77c5db6014926072bfbb7fc22a94e3ee0c4c5be5069ef2cff6\",\"sha-a816db8\":\"sha256:4e4ce914cd982dacfce330fe72f1479a9b6f444b7deb6bfa52c5dd33dff782e8\",\"sha-be784b5\":\"sha256:ed19d7d217028890131e0cc83634fac7b016c8ce0e6324eb94d7f840de5689ba\",\"sha-c0400c1\":\"sha256:034147666e79a0691f5cad7fff44ee6a4d40220141b2f0d343081aadd8fa20b2\",\"sha-cad5283\":\"sha256:e9f8225316cead4406009fe704e6f222c4ace7c52fec25ae7cd80be1babdcc59\",\"sha-cb2f48d\":\"sha256:5a6797dfe142db0eead041b486517ceacdf3c1a87dd73f9451d70c41f2562e19\",\"sha-ccede0b\":\"sha256:109b2c7d0d59485b57a2fc2578302bb15b3aa68a176a14cc0084ed208b1a1aa2\",\"sha-d037a67\":\"sha256:ef67cc490971de9544f7082c0f7b0d04c34a723e7bcfa4da24474c8b72f6ddaf\",\"sha-f7a4546\":\"sha256:4f417039f9c9e6941f3b22f9c276e321f4ddaec96cb38dd4ef71e9700cde0789\",\"sha-fc6a6e9\":\"sha256:2ee83df97638daf0d86f09b086c05030e1d9498ccc626475ce9f310234718f31\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
       ],
       "matchPackageNames": [
         "ghcr.io/czlonkowski/n8n-mcp"
@@ -293,7 +293,7 @@
     },
     {
       "allowedVersions": "/^(1\\.1\\.3|1\\.1|1|latest|1\\.1\\.2|1\\.1\\.1|1\\.1\\.0|1\\.0\\.15|1\\.0|1\\.0\\.14|1\\.0\\.13|1\\.0\\.12|1\\.0\\.11|1\\.0\\.10|1\\.0\\.9|1\\.0\\.8|1\\.0\\.7|1\\.0\\.6|1\\.0\\.5|1\\.0\\.4|1\\.0\\.3|1\\.0\\.2|1\\.0\\.1|1\\.0\\.0)$/",
-      "description": "image-age: ghcr.io/devcontainers/features/github-cli tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/devcontainers/features/github-cli tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -302,7 +302,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/devcontainers/features/github-cli rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/devcontainers/features/github-cli rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -322,7 +322,7 @@
     },
     {
       "allowedVersions": "/^(2\\.1\\.2|2\\.1|2|latest|2\\.1\\.1|2\\.1\\.0|2\\.0\\.0|2\\.0|1\\.7\\.1|1\\.7|1|1\\.7\\.0|1\\.6\\.4|1\\.6|1\\.6\\.3|1\\.6\\.2|1\\.6\\.1|1\\.6\\.0|1\\.5\\.0|1\\.5|1\\.4\\.1|1\\.4|1\\.4\\.0|1\\.3\\.1|1\\.3|1\\.3\\.0|1\\.2\\.1|1\\.2|1\\.2\\.0|1\\.1\\.5|1\\.1|1\\.1\\.4|1\\.1\\.3|1\\.1\\.2|1\\.1\\.1|1\\.1\\.0|1\\.0\\.8|1\\.0|1\\.0\\.7|1\\.0\\.6|1\\.0\\.5|1\\.0\\.4|1\\.0\\.3|1\\.0\\.2|1\\.0\\.1|1\\.0\\.0)$/",
-      "description": "image-age: ghcr.io/devcontainers/features/node tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/devcontainers/features/node tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -331,7 +331,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/devcontainers/features/node rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/devcontainers/features/node rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -351,7 +351,7 @@
     },
     {
       "allowedVersions": "/^(1\\.8\\.1|1\\.8|1|latest|1\\.8\\.0|1\\.7\\.1|1\\.7|1\\.7\\.0|1\\.6\\.5|1\\.6|1\\.6\\.4|1\\.6\\.3|1\\.6\\.2|1\\.6\\.1|1\\.6\\.0|1\\.5\\.0|1\\.5|1\\.4\\.2|1\\.4|1\\.4\\.1|1\\.4\\.0|1\\.3\\.2|1\\.3|1\\.3\\.1|1\\.3\\.0|1\\.2\\.1|1\\.2|1\\.2\\.0|1\\.1\\.0|1\\.1|1\\.0\\.22|1\\.0|1\\.0\\.21|1\\.0\\.20|1\\.0\\.19|1\\.0\\.18|1\\.0\\.17|1\\.0\\.16|1\\.0\\.15|1\\.0\\.14|1\\.0\\.13|1\\.0\\.12|1\\.0\\.11|1\\.0\\.10|1\\.0\\.9|1\\.0\\.8|1\\.0\\.7|1\\.0\\.6|1\\.0\\.5|1\\.0\\.4|1\\.0\\.3|1\\.0\\.2|1\\.0\\.1|1\\.0\\.0)$/",
-      "description": "image-age: ghcr.io/devcontainers/features/python tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/devcontainers/features/python tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -360,7 +360,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/devcontainers/features/python rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/devcontainers/features/python rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -380,7 +380,7 @@
     },
     {
       "allowedVersions": "/^(v0\\.170\\.1|v0\\.170\\.0|v0\\.169\\.0|v0\\.168\\.0|v0\\.167\\.0|v0\\.166\\.0|v0\\.165\\.0|v0\\.164\\.0|v0\\.163\\.3|v0\\.163\\.2|v0\\.163\\.1|v0\\.163\\.0|v0\\.162\\.1|v0\\.162\\.0|v0\\.161\\.1|v0\\.161\\.0|v0\\.160\\.1|v0\\.160\\.0|v0\\.159\\.2|v0\\.159\\.1|v0\\.159\\.0|v0\\.158\\.0|v0\\.157\\.0|v0\\.156\\.0|v0\\.155\\.3|v0\\.155\\.2|v0\\.155\\.1|v0\\.155\\.0|v0\\.154\\.5|v0\\.154\\.4|v0\\.154\\.3|v0\\.154\\.2|v0\\.154\\.1|v0\\.154\\.0|v0\\.153\\.5|v0\\.153\\.4|v0\\.153\\.3|v0\\.153\\.2|v0\\.153\\.1|v0\\.153\\.0|v0\\.152\\.2|v0\\.152\\.1|v0\\.152\\.0|v0\\.151\\.2|v0\\.151\\.1|v0\\.151\\.0|v0\\.150\\.1|v0\\.150\\.0|v0\\.149\\.1|v0\\.148\\.2)$/",
-      "description": "image-age: ghcr.io/gohugoio/hugo tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/gohugoio/hugo tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -389,7 +389,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/gohugoio/hugo rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/gohugoio/hugo rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -409,7 +409,7 @@
     },
     {
       "allowedVersions": "/^(0\\.3\\.6|0\\.3|latest|rolling|0\\.3\\.5|0\\.3\\.4|0\\.3\\.3|0\\.3\\.2|0\\.3\\.1|0\\.3\\.0|0\\.2\\.6|0\\.2|0\\.2\\.5|0\\.2\\.4|0\\.2\\.3|0\\.2\\.2|0\\.2\\.1|0\\.2\\.0|0\\.1\\.1|0\\.1|0\\.1\\.0)$/",
-      "description": "image-age: ghcr.io/home-operations/drm-exporter tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/home-operations/drm-exporter tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -418,7 +418,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/home-operations/drm-exporter rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/home-operations/drm-exporter rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -438,7 +438,7 @@
     },
     {
       "allowedVersions": "/^(1\\.9\\.5|1\\.9|rolling|1|sandbox|1\\.9\\.4)$/",
-      "description": "image-age: ghcr.io/home-operations/irqbalance tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/home-operations/irqbalance tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -447,7 +447,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/home-operations/irqbalance rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/home-operations/irqbalance rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -467,7 +467,7 @@
     },
     {
       "allowedVersions": "/^(3\\.10\\.0|3\\.10\\.0-rc\\.5|3\\.10\\.0-rc\\.4|3\\.10\\.0-rc\\.3|3\\.10\\.0-rc\\.2|3\\.10\\.0-rc\\.1|3\\.9\\.2|3\\.9\\.2-rc\\.5|3\\.9\\.1|3\\.9\\.0|3\\.9\\.0-rc\\.4|3\\.9\\.0-rc\\.3|3\\.9\\.0-rc\\.2|3\\.9\\.0-rc\\.1|3\\.8\\.2|3\\.8\\.2-rc\\.2|3\\.8\\.1|3\\.8\\.1-rc\\.2|3\\.8\\.1-rc\\.1|3\\.8\\.0|3\\.6\\.4|3\\.7\\.2|3\\.8\\.0-rc\\.1|3\\.6\\.4-rc\\.1|3\\.7\\.2-rc\\.1|3\\.6\\.3|3\\.7\\.1|3\\.7\\.1-rc\\.1|3\\.7\\.0|3\\.7\\.0-rc\\.3|3\\.7\\.0-rc\\.2|3\\.5\\.3|3\\.6\\.3-rc\\.1|3\\.5\\.3-rc\\.1|3\\.7\\.0-rc\\.1|3\\.6\\.2|3\\.6\\.1|3\\.6\\.1-rc\\.2|3\\.6\\.1-rc\\.1|3\\.6\\.0|3\\.4\\.6|3\\.6\\.0-rc\\.2|3\\.4\\.5|3\\.6\\.0-rc\\.1|3\\.5\\.2|3\\.5\\.2-rc\\.1|3\\.5\\.1|3\\.5\\.1-rc\\.3|3\\.5\\.1-rc\\.2|3\\.5\\.1-rc\\.1|3\\.5\\.0|3\\.4\\.4|3\\.4\\.3|3\\.4\\.2|3\\.3\\.9|3\\.4\\.1|3\\.3\\.8|3\\.4\\.0|3\\.3\\.7|3\\.3\\.6|3\\.3\\.5|3\\.3\\.4|3\\.3\\.3|3\\.2\\.8|3\\.3\\.2)$/",
-      "description": "image-age: ghcr.io/kyverno/charts/kyverno tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/kyverno/charts/kyverno tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -476,7 +476,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/kyverno/charts/kyverno rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/kyverno/charts/kyverno rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -495,7 +495,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/mcxboxbroadcast/standalone could not be dated, updates held back, 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/mcxboxbroadcast/standalone could not be dated, updates held back, 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -516,8 +516,8 @@
       ]
     },
     {
-      "allowedVersions": "/^(alpha|v10\\.2\\.0|v10|latest|v10\\.1\\.0|v10\\.0\\.0|v9\\.6\\.0|v9|v9\\.5\\.0|v9\\.4\\.0|v9\\.3\\.0|v9\\.2\\.0|v9\\.1\\.0|v9\\.0\\.1|v9\\.0\\.0|v8)$/",
-      "description": "image-age: ghcr.io/oxsecurity/megalinter-ci_light tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "allowedVersions": "/^(beta|alpha|v10\\.2\\.0|v10|latest|v10\\.1\\.0|v10\\.0\\.0|v9\\.6\\.0|v9|v9\\.5\\.0|v9\\.4\\.0|v9\\.3\\.0|v9\\.2\\.0|v9\\.1\\.0|v9\\.0\\.1|v9\\.0\\.0|v8)$/",
+      "description": "image-age: ghcr.io/oxsecurity/megalinter-ci_light tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -526,13 +526,13 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/oxsecurity/megalinter-ci_light rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/oxsecurity/megalinter-ci_light rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
       ],
       "matchJsonata": [
-        "($m := {\"alpha\":\"sha256:50cbe238b093b96898873c2882738931c4e2c069d0feb98773aad4d8b9aa25dd\",\"latest\":\"sha256:c8a03e7c1aa68460ae7cf5f943447f5ccb51410f400d394b96e085e8d49e7cb8\",\"v10\":\"sha256:c8a03e7c1aa68460ae7cf5f943447f5ccb51410f400d394b96e085e8d49e7cb8\",\"v10.0.0\":\"sha256:69153d2c6dbd62dc1c513a7312cf1eec506289c8f61ebab6258de315666ce43e\",\"v10.1.0\":\"sha256:e40b320afe3152cd0e856019ff9c74a827d179ed45512148e5790871c3d08259\",\"v10.2.0\":\"sha256:c8a03e7c1aa68460ae7cf5f943447f5ccb51410f400d394b96e085e8d49e7cb8\",\"v8\":\"sha256:64cad74b99a1065501bbcf983bc0da81086abcec9c08cb1d6603487f8732c687\",\"v9\":\"sha256:01a01fe2fb1935c998fb9a21a72d4978b5aaa9e4d1bae8d533f5265d010e691e\",\"v9.0.0\":\"sha256:64cad74b99a1065501bbcf983bc0da81086abcec9c08cb1d6603487f8732c687\",\"v9.0.1\":\"sha256:164f6074b168e6d01ae3d89266281fe7a81574d1c3a93dbd01631ef87571ce97\",\"v9.1.0\":\"sha256:7cabc443043de176a1300168c1664628743bb39a5ce9dd3b7f499ddb56688d6a\",\"v9.2.0\":\"sha256:13345038effc56d6eadf2168373b52ae3ac90279881894a6e0760a6ff27fa591\",\"v9.3.0\":\"sha256:a71e62c83e3b2d52316e7322b9168e1588e9bcf454dbf9b21fc71b0954786e5e\",\"v9.4.0\":\"sha256:54e221da51b3fb959dfd4fc5e21920e0a0fa339ba68e0e9162b894a01a52ed34\",\"v9.5.0\":\"sha256:0fdc4f4b0a235d23edaf8cca6049155e5f71c7a84e72aaa39fdb8a7fe1a734b6\",\"v9.6.0\":\"sha256:01a01fe2fb1935c998fb9a21a72d4978b5aaa9e4d1bae8d533f5265d010e691e\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
+        "($m := {\"alpha\":\"sha256:50cbe238b093b96898873c2882738931c4e2c069d0feb98773aad4d8b9aa25dd\",\"beta\":\"sha256:417e0a8636ae62b5e4dfa669ff29ccfa093c50f94605e92e8d66cac3e9c64f25\",\"latest\":\"sha256:c8a03e7c1aa68460ae7cf5f943447f5ccb51410f400d394b96e085e8d49e7cb8\",\"v10\":\"sha256:c8a03e7c1aa68460ae7cf5f943447f5ccb51410f400d394b96e085e8d49e7cb8\",\"v10.0.0\":\"sha256:69153d2c6dbd62dc1c513a7312cf1eec506289c8f61ebab6258de315666ce43e\",\"v10.1.0\":\"sha256:e40b320afe3152cd0e856019ff9c74a827d179ed45512148e5790871c3d08259\",\"v10.2.0\":\"sha256:c8a03e7c1aa68460ae7cf5f943447f5ccb51410f400d394b96e085e8d49e7cb8\",\"v8\":\"sha256:64cad74b99a1065501bbcf983bc0da81086abcec9c08cb1d6603487f8732c687\",\"v9\":\"sha256:01a01fe2fb1935c998fb9a21a72d4978b5aaa9e4d1bae8d533f5265d010e691e\",\"v9.0.0\":\"sha256:64cad74b99a1065501bbcf983bc0da81086abcec9c08cb1d6603487f8732c687\",\"v9.0.1\":\"sha256:164f6074b168e6d01ae3d89266281fe7a81574d1c3a93dbd01631ef87571ce97\",\"v9.1.0\":\"sha256:7cabc443043de176a1300168c1664628743bb39a5ce9dd3b7f499ddb56688d6a\",\"v9.2.0\":\"sha256:13345038effc56d6eadf2168373b52ae3ac90279881894a6e0760a6ff27fa591\",\"v9.3.0\":\"sha256:a71e62c83e3b2d52316e7322b9168e1588e9bcf454dbf9b21fc71b0954786e5e\",\"v9.4.0\":\"sha256:54e221da51b3fb959dfd4fc5e21920e0a0fa339ba68e0e9162b894a01a52ed34\",\"v9.5.0\":\"sha256:0fdc4f4b0a235d23edaf8cca6049155e5f71c7a84e72aaa39fdb8a7fe1a734b6\",\"v9.6.0\":\"sha256:01a01fe2fb1935c998fb9a21a72d4978b5aaa9e4d1bae8d533f5265d010e691e\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
       ],
       "matchPackageNames": [
         "ghcr.io/oxsecurity/megalinter-ci_light"
@@ -545,8 +545,8 @@
       ]
     },
     {
-      "allowedVersions": "/^(alpha|v10\\.2\\.0|v10|latest|v10\\.1\\.0|v10\\.0\\.0|v9\\.6\\.0|v9|v9\\.5\\.0|v9\\.4\\.0|v9\\.3\\.0|v9\\.2\\.0|v9\\.1\\.0|v9\\.0\\.1|v9\\.0\\.0|v8)$/",
-      "description": "image-age: ghcr.io/oxsecurity/megalinter-go tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "allowedVersions": "/^(beta|alpha|v10\\.2\\.0|v10|latest|v10\\.1\\.0|v10\\.0\\.0|v9\\.6\\.0|v9|v9\\.5\\.0|v9\\.4\\.0|v9\\.3\\.0|v9\\.2\\.0|v9\\.1\\.0|v9\\.0\\.1|v9\\.0\\.0|v8)$/",
+      "description": "image-age: ghcr.io/oxsecurity/megalinter-go tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -555,13 +555,13 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/oxsecurity/megalinter-go rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/oxsecurity/megalinter-go rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
       ],
       "matchJsonata": [
-        "($m := {\"alpha\":\"sha256:82044c7a150a20294d899ef0e1ef2e8314dbc97bd3eaf81a36814b9b47c45d5a\",\"latest\":\"sha256:e676b8e9dac00d148bf1abb6ab809f1df76f07e804d8061f78631975d0c90925\",\"v10\":\"sha256:e676b8e9dac00d148bf1abb6ab809f1df76f07e804d8061f78631975d0c90925\",\"v10.0.0\":\"sha256:260c1863aa0bed7c302c7e9b29192d932b05294bc22c488c6af317594b0c6308\",\"v10.1.0\":\"sha256:42e091a4bcbe9141fe420c2520ed7addf75ae60a0c9d42e3df1278eef1c90a88\",\"v10.2.0\":\"sha256:e676b8e9dac00d148bf1abb6ab809f1df76f07e804d8061f78631975d0c90925\",\"v8\":\"sha256:69b273d8254918232200cb8d16577446643a12884790e4eb297f09f42042fcba\",\"v9\":\"sha256:afca746c26a0f75834ccd06413948d8c73caec656d5af8049371b143afded759\",\"v9.0.0\":\"sha256:69b273d8254918232200cb8d16577446643a12884790e4eb297f09f42042fcba\",\"v9.0.1\":\"sha256:011c9b4701784f97e75f404d9ae2f295eb460a3c001ae1fd5fb8a97729c16411\",\"v9.1.0\":\"sha256:5c1f67dbc7ae51c249ee1b1eedc146f33f947a939c96f85be0f2d8ac8ae9694c\",\"v9.2.0\":\"sha256:89269b7d46939ae60ab44db807cb44360b8a5152e82f63983bad158d566ceb6d\",\"v9.3.0\":\"sha256:664e8e1af00d3c806197d5adfb354b644ed8729b25bf81cd5ff6e61dc998bbc7\",\"v9.4.0\":\"sha256:077e56d063df9c5721ce4d8614a9250c222bb1ef14f7469a61e9297c93d0fa97\",\"v9.5.0\":\"sha256:c4dc096b119b62d1731d4947babebac18b1e5b29afd571172f80db62f7745fc5\",\"v9.6.0\":\"sha256:afca746c26a0f75834ccd06413948d8c73caec656d5af8049371b143afded759\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
+        "($m := {\"alpha\":\"sha256:82044c7a150a20294d899ef0e1ef2e8314dbc97bd3eaf81a36814b9b47c45d5a\",\"beta\":\"sha256:6caaab9550b376d4bc6402aeb613d612a9865a726e77eb0ce5c5ec41d3fdae65\",\"latest\":\"sha256:e676b8e9dac00d148bf1abb6ab809f1df76f07e804d8061f78631975d0c90925\",\"v10\":\"sha256:e676b8e9dac00d148bf1abb6ab809f1df76f07e804d8061f78631975d0c90925\",\"v10.0.0\":\"sha256:260c1863aa0bed7c302c7e9b29192d932b05294bc22c488c6af317594b0c6308\",\"v10.1.0\":\"sha256:42e091a4bcbe9141fe420c2520ed7addf75ae60a0c9d42e3df1278eef1c90a88\",\"v10.2.0\":\"sha256:e676b8e9dac00d148bf1abb6ab809f1df76f07e804d8061f78631975d0c90925\",\"v8\":\"sha256:69b273d8254918232200cb8d16577446643a12884790e4eb297f09f42042fcba\",\"v9\":\"sha256:afca746c26a0f75834ccd06413948d8c73caec656d5af8049371b143afded759\",\"v9.0.0\":\"sha256:69b273d8254918232200cb8d16577446643a12884790e4eb297f09f42042fcba\",\"v9.0.1\":\"sha256:011c9b4701784f97e75f404d9ae2f295eb460a3c001ae1fd5fb8a97729c16411\",\"v9.1.0\":\"sha256:5c1f67dbc7ae51c249ee1b1eedc146f33f947a939c96f85be0f2d8ac8ae9694c\",\"v9.2.0\":\"sha256:89269b7d46939ae60ab44db807cb44360b8a5152e82f63983bad158d566ceb6d\",\"v9.3.0\":\"sha256:664e8e1af00d3c806197d5adfb354b644ed8729b25bf81cd5ff6e61dc998bbc7\",\"v9.4.0\":\"sha256:077e56d063df9c5721ce4d8614a9250c222bb1ef14f7469a61e9297c93d0fa97\",\"v9.5.0\":\"sha256:c4dc096b119b62d1731d4947babebac18b1e5b29afd571172f80db62f7745fc5\",\"v9.6.0\":\"sha256:afca746c26a0f75834ccd06413948d8c73caec656d5af8049371b143afded759\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
       ],
       "matchPackageNames": [
         "ghcr.io/oxsecurity/megalinter-go"
@@ -575,7 +575,7 @@
     },
     {
       "allowedVersions": "/^(1\\.21\\.3|1\\.21\\.2|v1\\.20\\.10|1\\.21\\.1|v1\\.20\\.9|v1\\.19\\.12|1\\.21\\.0|v1\\.20\\.8|1\\.21\\.0-beta-0|1\\.21\\.0-alpha-0|v1\\.20\\.7|v1\\.19\\.11|v1\\.20\\.6|v1\\.19\\.10|v1\\.19\\.9|v1\\.20\\.5|v1\\.20\\.4|v1\\.20\\.3|v1\\.19\\.8|v1\\.20\\.2|v1\\.20\\.1|v1\\.19\\.7|v1\\.20\\.0|v1\\.19\\.6|v1\\.18\\.11|v1\\.19\\.5|v1\\.20\\.0-beta-0|v1\\.20\\.0-alpha-0|v1\\.19\\.4|v1\\.19\\.3|v1\\.18\\.10|v1\\.19\\.2|v1\\.19\\.1|v1\\.19\\.0|v1\\.18\\.9|v1\\.19\\.0-beta-0|v1\\.19\\.0-alpha-0|v1\\.18\\.8|v1\\.18\\.7|v1\\.17\\.9|v1\\.18\\.6|v1\\.18\\.5|v1\\.18\\.4|v1\\.18\\.3|v1\\.18\\.2|v1\\.18\\.1|v1\\.18\\.0|v1\\.17\\.8|v1\\.16\\.9|v1\\.18\\.0-beta-0|v1\\.17\\.7|v1\\.17\\.6|v1\\.17\\.5|v1\\.16\\.8|v1\\.17\\.4|v1\\.17\\.3|v1\\.17\\.2)$/",
-      "description": "image-age: ghcr.io/rook/rook-ceph tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/rook/rook-ceph tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -584,7 +584,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/rook/rook-ceph rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/rook/rook-ceph rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -604,7 +604,7 @@
     },
     {
       "allowedVersions": "/^(1\\.21\\.3|1\\.21\\.2|v1\\.20\\.10|1\\.21\\.1|v1\\.20\\.9|v1\\.19\\.12|1\\.21\\.0|v1\\.20\\.8|1\\.21\\.0-beta-0|1\\.21\\.0-alpha-0|v1\\.20\\.7|v1\\.19\\.11|v1\\.20\\.6|v1\\.19\\.10|v1\\.19\\.9|v1\\.20\\.5|v1\\.20\\.4|v1\\.20\\.3|v1\\.19\\.8|v1\\.20\\.2|v1\\.20\\.1|v1\\.19\\.7|v1\\.20\\.0|v1\\.19\\.6|v1\\.18\\.11|v1\\.19\\.5|v1\\.20\\.0-beta-0|v1\\.20\\.0-alpha-0|v1\\.19\\.4|v1\\.19\\.3|v1\\.18\\.10|v1\\.19\\.2|v1\\.19\\.1|v1\\.19\\.0|v1\\.18\\.9|v1\\.19\\.0-beta-0|v1\\.19\\.0-alpha-0|v1\\.18\\.8|v1\\.18\\.7|v1\\.17\\.9|v1\\.18\\.6|v1\\.18\\.5|v1\\.18\\.4|v1\\.18\\.3|v1\\.18\\.2|v1\\.18\\.1|v1\\.18\\.0|v1\\.17\\.8|v1\\.16\\.9|v1\\.18\\.0-beta-0|v1\\.17\\.7|v1\\.17\\.6|v1\\.17\\.5|v1\\.16\\.8|v1\\.17\\.4|v1\\.17\\.3|v1\\.17\\.2)$/",
-      "description": "image-age: ghcr.io/rook/rook-ceph-cluster tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/rook/rook-ceph-cluster tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -613,7 +613,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/rook/rook-ceph-cluster rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/rook/rook-ceph-cluster rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -632,8 +632,8 @@
       ]
     },
     {
-      "allowedVersions": "/^(v1\\.37\\.3|v1\\.37\\.3-fat|v1\\.36\\.7|v1\\.36\\.7-fat|v1\\.35\\.11|v1\\.35\\.11-fat|v1\\.38\\.0-beta\\.0|v1\\.38\\.0-beta\\.0-fat|v1\\.38\\.0-alpha\\.3|v1\\.38\\.0-alpha\\.3-fat|v1\\.36\\.6|v1\\.36\\.6-fat|v1\\.37\\.2|v1\\.37\\.2-fat|v1\\.34\\.13|v1\\.34\\.13-fat|v1\\.35\\.10|v1\\.35\\.10-fat|v1\\.38\\.0-alpha\\.2|v1\\.38\\.0-alpha\\.2-fat|v1\\.38\\.0-alpha\\.1|v1\\.38\\.0-alpha\\.1-fat|v1\\.37\\.1|v1\\.37\\.1-fat|v1\\.36\\.5|v1\\.36\\.5-fat|v1\\.35\\.9|v1\\.35\\.9-fat|v1\\.34\\.12|v1\\.34\\.12-fat|v1\\.37\\.0|v1\\.37\\.0-fat|v1\\.34\\.11|v1\\.34\\.11-fat|v1\\.35\\.8|v1\\.35\\.8-fat|v1\\.36\\.4|v1\\.36\\.4-fat|v1\\.37\\.0-rc\\.1|v1\\.37\\.0-rc\\.1-fat|v1\\.37\\.0-rc\\.0|v1\\.37\\.0-rc\\.0-fat|v1\\.36\\.3|v1\\.36\\.3-fat|v1\\.35\\.7|v1\\.35\\.7-fat|v1\\.34\\.10|v1\\.34\\.10-fat|v1\\.37\\.0-beta\\.0|v1\\.37\\.0-beta\\.0-fat|v1\\.36\\.2|v1\\.35\\.6|v1\\.34\\.9)$/",
-      "description": "image-age: ghcr.io/siderolabs/kubelet tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "allowedVersions": "/^(v1\\.37\\.3|v1\\.37\\.3-fat|v1\\.36\\.7|v1\\.36\\.7-fat|v1\\.35\\.11|v1\\.35\\.11-fat|v1\\.38\\.0-beta\\.0|v1\\.38\\.0-beta\\.0-fat|v1\\.38\\.0-alpha\\.3|v1\\.38\\.0-alpha\\.3-fat|v1\\.36\\.6|v1\\.36\\.6-fat|v1\\.37\\.2|v1\\.37\\.2-fat|v1\\.34\\.13|v1\\.34\\.13-fat|v1\\.35\\.10|v1\\.35\\.10-fat|v1\\.38\\.0-alpha\\.2|v1\\.38\\.0-alpha\\.2-fat|v1\\.38\\.0-alpha\\.1|v1\\.38\\.0-alpha\\.1-fat|v1\\.37\\.1|v1\\.37\\.1-fat|v1\\.36\\.5|v1\\.36\\.5-fat|v1\\.35\\.9|v1\\.35\\.9-fat|v1\\.34\\.12|v1\\.34\\.12-fat|v1\\.37\\.0|v1\\.37\\.0-fat|v1\\.34\\.11|v1\\.34\\.11-fat|v1\\.35\\.8|v1\\.35\\.8-fat|v1\\.36\\.4|v1\\.36\\.4-fat|v1\\.37\\.0-rc\\.1|v1\\.37\\.0-rc\\.1-fat|v1\\.37\\.0-rc\\.0|v1\\.37\\.0-rc\\.0-fat|v1\\.36\\.3|v1\\.36\\.3-fat|v1\\.35\\.7|v1\\.35\\.7-fat|v1\\.34\\.10|v1\\.34\\.10-fat|v1\\.37\\.0-beta\\.0|v1\\.37\\.0-beta\\.0-fat|v1\\.36\\.2|v1\\.35\\.6)$/",
+      "description": "image-age: ghcr.io/siderolabs/kubelet tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -642,13 +642,13 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/siderolabs/kubelet rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/siderolabs/kubelet rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
       ],
       "matchJsonata": [
-        "($m := {\"v1.34.10\":\"sha256:82707da9ffa913ea9c7573080ea048a9090a1249e9e95ea7516ad20f4060b481\",\"v1.34.10-fat\":\"sha256:a0734966c8efd69437c738be460e27f380f68610e41bfee5786955d2ee09360f\",\"v1.34.11\":\"sha256:d30a104cc43649aff40f94b00a935b75c4f0a17ae2317f5fabf43974c7055616\",\"v1.34.11-fat\":\"sha256:4b0908a114fb5efac240ae8fb551048448e8f38db6e0499c63dfc291b053fb2a\",\"v1.34.12\":\"sha256:975b8681ecc89fc111c6de908bed691b3caaeefd255ed68c138b068fb0aece08\",\"v1.34.12-fat\":\"sha256:16ea9aaa0472b5bebc3dd8a3eab299f3de9a9c9e5723732637e7778f97933852\",\"v1.34.13\":\"sha256:46384b7fe28f4b9735cf164acf915a1bf1e2c72e14e32759c720bc93c9f48e1b\",\"v1.34.13-fat\":\"sha256:7398f0fbae4c66f9daf9c43100e34f77bc74a9011a7290dd65d395b1faac38b2\",\"v1.34.9\":\"sha256:9a921a1a075e7fb0a30ccf58f565ca5b46eea0c00d409706b05ea3743ba96500\",\"v1.35.10\":\"sha256:ce336b657733fa4575bfaf3f25301492fc2055bc5ef300aeb4d0ee3778693d1c\",\"v1.35.10-fat\":\"sha256:ab637fce1bbb774ecd0c236cae620502337cee62bbb8e0feba13c833cb264b33\",\"v1.35.11\":\"sha256:8467beb8edf10e5172a89e1c2d53264dca782fe62ccbcb6bf18614b103caea82\",\"v1.35.11-fat\":\"sha256:c4d6713a95ff3b1fd99be37f000fee9f3484c056a452a03a6a413e9b86a654f2\",\"v1.35.6\":\"sha256:e35862bd03e57c656bf2daec14086e1294e20eae0f5079163d04e977f8999173\",\"v1.35.7\":\"sha256:07fbb3afe3ddf2305bfd230bf3e61c25a3d81945b27521c2367499b7e9cd7d33\",\"v1.35.7-fat\":\"sha256:ac9975393cf07c5ab8c26f54f66f58e69f0c9740baf1168a9bba5e59b0b9cb35\",\"v1.35.8\":\"sha256:d221e3255840f40c2a40a7f993113c3b7537e97b1d996238a82aeb3d70477ffd\",\"v1.35.8-fat\":\"sha256:042d8adc75b46635416e901c4577f5aabf3bd19cf852079bdd19f8207297d2b9\",\"v1.35.9\":\"sha256:40c4200b8163a952bbde447febd9822cb986b70ec785f39c4cfcb8e377b05b55\",\"v1.35.9-fat\":\"sha256:668c2effff3e0587764a10ff312e91aaa2e03c20e23ac936887ae8c35ac0b870\",\"v1.36.2\":\"sha256:e594fcc880e6d2816b3334e4ddfd586b420ca8c3a4dd2b40e9de1571e69e559a\",\"v1.36.3\":\"sha256:ecc3184de027c8656c697e35aa889f625d525cc86c5e5a83c7ac6486535dd8bc\",\"v1.36.3-fat\":\"sha256:a2052f2320fa2e8912adb84c0fca134075ea138e0218592de98258d1e96c30cf\",\"v1.36.4\":\"sha256:fb1caca3bea28c83d733ebc25baa83cf8dc2fa3c89353c57dd666c23e1729829\",\"v1.36.4-fat\":\"sha256:006fa2e9188e55c28239432e1667e27812be5d5bf6085ee714b08d44db546897\",\"v1.36.5\":\"sha256:a9f890831730c3e62094ee58ca3539897cc026c3739acbf5dd5aef4d82ab237b\",\"v1.36.5-fat\":\"sha256:584e9dda0cc1a4928cc41581ab50fc9848d012a5a9b3576e78d6b973c5e3d2d5\",\"v1.36.6\":\"sha256:34efb378a17eb104cf624cfdcd33a8166a8ddbb336e5876bfb991715e71bdf87\",\"v1.36.6-fat\":\"sha256:5d9ecd9951110fe32b0f73458b62a22bd7c96a000273bf27ae96489a98975fe9\",\"v1.36.7\":\"sha256:c74fa6d375294e322905f092247c9f43fc4d99c49792fc96f04f25d1976138ff\",\"v1.36.7-fat\":\"sha256:a33569ce1b62db8cc4f8f372204efc4199e097348c86bd6a08f8de43a6df7668\",\"v1.37.0\":\"sha256:d87c090ff7d915c308bf71ad2fe7d63a21cbf8e2481066d2c4b41feea2ddc5c9\",\"v1.37.0-beta.0\":\"sha256:78e655d81c71b05b10e7479d70c53916723931cd7cc01caf098e9b4cb26eb246\",\"v1.37.0-beta.0-fat\":\"sha256:3eb79e061dfbe3782fd5c99a55dca056e9291eb918248d9adcbfe544cac5ef70\",\"v1.37.0-fat\":\"sha256:24c520791391c01919de357fad0fb8fbe64026adc67369d757228f92371fcec9\",\"v1.37.0-rc.0\":\"sha256:b6380e928abf2d3c731f2ed4bf1ebc62a72d09cf45056b8c2f73cb71f411f736\",\"v1.37.0-rc.0-fat\":\"sha256:eac9072b1afa0b3fa5821a54873407a3f00119ed49d6739d460ee8034001e576\",\"v1.37.0-rc.1\":\"sha256:01c1f6f689d1190b40f9eced04fc2b809717db567ed44e60ae9a48a2047daeb3\",\"v1.37.0-rc.1-fat\":\"sha256:2e91072c592c16562d1b3cd6ba3fd2ba74331c06dbff31d7fa5d3e5ea718e5cf\",\"v1.37.1\":\"sha256:3777bdaaa352e1f425dff9d8868a970923c66d0629bad16f935c41018a83d9d8\",\"v1.37.1-fat\":\"sha256:1f875c31f160cc9d377046a50b5559bbc296d4c21ff4ec61614a10e32548c171\",\"v1.37.2\":\"sha256:d80d3843530cfae376a0814f73bcc4ac70e32bc157de777b38a90f33b82d1111\",\"v1.37.2-fat\":\"sha256:2d0d085cd00f83985070225c210a14080c598cca33d16e59a324554018682684\",\"v1.37.3\":\"sha256:d837231da0e02845b07752a2d12d9bba5086afb8dc4850926862015dcdef8eea\",\"v1.37.3-fat\":\"sha256:38eefbf4f4f8fcb2c0f096094a1fd651a98656dec5da147870143df323c8c083\",\"v1.38.0-alpha.1\":\"sha256:cd65666c5f5556ed1749b97ffc25d81dcad66d92425ffe6a018559ab1e387b33\",\"v1.38.0-alpha.1-fat\":\"sha256:910303e27f69626b23d1d1528cc7dd391fc64e0f985088a27e1489bfe01ed8eb\",\"v1.38.0-alpha.2\":\"sha256:d8f3c2907f72fb9420a7f66fffc51567fdbdcfa0a7dbcffcc1a0de217ca16d5a\",\"v1.38.0-alpha.2-fat\":\"sha256:68ef4dbac98f724bb4d6a822116c28b21b4b9bffde06b11f532e502189d64699\",\"v1.38.0-alpha.3\":\"sha256:e106b1b19e784cab0cc1105bdd3005f1522d4d888888c22b29e812c45fa0c330\",\"v1.38.0-alpha.3-fat\":\"sha256:be907f17b39899cd00d0073308d39299a0df049590abb2d6aa9c4666c95d0eea\",\"v1.38.0-beta.0\":\"sha256:d23113e940e8997396b8ea73d1ff06a11c0fdb7ea0ab25b549f3f8386748002e\",\"v1.38.0-beta.0-fat\":\"sha256:55077a9fbaacdd9cf8993cd643660213a94b1d421963b480bfaab3a1b9d9bf9c\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
+        "($m := {\"v1.34.10\":\"sha256:82707da9ffa913ea9c7573080ea048a9090a1249e9e95ea7516ad20f4060b481\",\"v1.34.10-fat\":\"sha256:a0734966c8efd69437c738be460e27f380f68610e41bfee5786955d2ee09360f\",\"v1.34.11\":\"sha256:d30a104cc43649aff40f94b00a935b75c4f0a17ae2317f5fabf43974c7055616\",\"v1.34.11-fat\":\"sha256:4b0908a114fb5efac240ae8fb551048448e8f38db6e0499c63dfc291b053fb2a\",\"v1.34.12\":\"sha256:975b8681ecc89fc111c6de908bed691b3caaeefd255ed68c138b068fb0aece08\",\"v1.34.12-fat\":\"sha256:16ea9aaa0472b5bebc3dd8a3eab299f3de9a9c9e5723732637e7778f97933852\",\"v1.34.13\":\"sha256:46384b7fe28f4b9735cf164acf915a1bf1e2c72e14e32759c720bc93c9f48e1b\",\"v1.34.13-fat\":\"sha256:7398f0fbae4c66f9daf9c43100e34f77bc74a9011a7290dd65d395b1faac38b2\",\"v1.35.10\":\"sha256:ce336b657733fa4575bfaf3f25301492fc2055bc5ef300aeb4d0ee3778693d1c\",\"v1.35.10-fat\":\"sha256:ab637fce1bbb774ecd0c236cae620502337cee62bbb8e0feba13c833cb264b33\",\"v1.35.11\":\"sha256:8467beb8edf10e5172a89e1c2d53264dca782fe62ccbcb6bf18614b103caea82\",\"v1.35.11-fat\":\"sha256:c4d6713a95ff3b1fd99be37f000fee9f3484c056a452a03a6a413e9b86a654f2\",\"v1.35.6\":\"sha256:e35862bd03e57c656bf2daec14086e1294e20eae0f5079163d04e977f8999173\",\"v1.35.7\":\"sha256:07fbb3afe3ddf2305bfd230bf3e61c25a3d81945b27521c2367499b7e9cd7d33\",\"v1.35.7-fat\":\"sha256:ac9975393cf07c5ab8c26f54f66f58e69f0c9740baf1168a9bba5e59b0b9cb35\",\"v1.35.8\":\"sha256:d221e3255840f40c2a40a7f993113c3b7537e97b1d996238a82aeb3d70477ffd\",\"v1.35.8-fat\":\"sha256:042d8adc75b46635416e901c4577f5aabf3bd19cf852079bdd19f8207297d2b9\",\"v1.35.9\":\"sha256:40c4200b8163a952bbde447febd9822cb986b70ec785f39c4cfcb8e377b05b55\",\"v1.35.9-fat\":\"sha256:668c2effff3e0587764a10ff312e91aaa2e03c20e23ac936887ae8c35ac0b870\",\"v1.36.2\":\"sha256:e594fcc880e6d2816b3334e4ddfd586b420ca8c3a4dd2b40e9de1571e69e559a\",\"v1.36.3\":\"sha256:ecc3184de027c8656c697e35aa889f625d525cc86c5e5a83c7ac6486535dd8bc\",\"v1.36.3-fat\":\"sha256:a2052f2320fa2e8912adb84c0fca134075ea138e0218592de98258d1e96c30cf\",\"v1.36.4\":\"sha256:fb1caca3bea28c83d733ebc25baa83cf8dc2fa3c89353c57dd666c23e1729829\",\"v1.36.4-fat\":\"sha256:006fa2e9188e55c28239432e1667e27812be5d5bf6085ee714b08d44db546897\",\"v1.36.5\":\"sha256:a9f890831730c3e62094ee58ca3539897cc026c3739acbf5dd5aef4d82ab237b\",\"v1.36.5-fat\":\"sha256:584e9dda0cc1a4928cc41581ab50fc9848d012a5a9b3576e78d6b973c5e3d2d5\",\"v1.36.6\":\"sha256:34efb378a17eb104cf624cfdcd33a8166a8ddbb336e5876bfb991715e71bdf87\",\"v1.36.6-fat\":\"sha256:5d9ecd9951110fe32b0f73458b62a22bd7c96a000273bf27ae96489a98975fe9\",\"v1.36.7\":\"sha256:c74fa6d375294e322905f092247c9f43fc4d99c49792fc96f04f25d1976138ff\",\"v1.36.7-fat\":\"sha256:a33569ce1b62db8cc4f8f372204efc4199e097348c86bd6a08f8de43a6df7668\",\"v1.37.0\":\"sha256:d87c090ff7d915c308bf71ad2fe7d63a21cbf8e2481066d2c4b41feea2ddc5c9\",\"v1.37.0-beta.0\":\"sha256:78e655d81c71b05b10e7479d70c53916723931cd7cc01caf098e9b4cb26eb246\",\"v1.37.0-beta.0-fat\":\"sha256:3eb79e061dfbe3782fd5c99a55dca056e9291eb918248d9adcbfe544cac5ef70\",\"v1.37.0-fat\":\"sha256:24c520791391c01919de357fad0fb8fbe64026adc67369d757228f92371fcec9\",\"v1.37.0-rc.0\":\"sha256:b6380e928abf2d3c731f2ed4bf1ebc62a72d09cf45056b8c2f73cb71f411f736\",\"v1.37.0-rc.0-fat\":\"sha256:eac9072b1afa0b3fa5821a54873407a3f00119ed49d6739d460ee8034001e576\",\"v1.37.0-rc.1\":\"sha256:01c1f6f689d1190b40f9eced04fc2b809717db567ed44e60ae9a48a2047daeb3\",\"v1.37.0-rc.1-fat\":\"sha256:2e91072c592c16562d1b3cd6ba3fd2ba74331c06dbff31d7fa5d3e5ea718e5cf\",\"v1.37.1\":\"sha256:3777bdaaa352e1f425dff9d8868a970923c66d0629bad16f935c41018a83d9d8\",\"v1.37.1-fat\":\"sha256:1f875c31f160cc9d377046a50b5559bbc296d4c21ff4ec61614a10e32548c171\",\"v1.37.2\":\"sha256:d80d3843530cfae376a0814f73bcc4ac70e32bc157de777b38a90f33b82d1111\",\"v1.37.2-fat\":\"sha256:2d0d085cd00f83985070225c210a14080c598cca33d16e59a324554018682684\",\"v1.37.3\":\"sha256:d837231da0e02845b07752a2d12d9bba5086afb8dc4850926862015dcdef8eea\",\"v1.37.3-fat\":\"sha256:38eefbf4f4f8fcb2c0f096094a1fd651a98656dec5da147870143df323c8c083\",\"v1.38.0-alpha.1\":\"sha256:cd65666c5f5556ed1749b97ffc25d81dcad66d92425ffe6a018559ab1e387b33\",\"v1.38.0-alpha.1-fat\":\"sha256:910303e27f69626b23d1d1528cc7dd391fc64e0f985088a27e1489bfe01ed8eb\",\"v1.38.0-alpha.2\":\"sha256:d8f3c2907f72fb9420a7f66fffc51567fdbdcfa0a7dbcffcc1a0de217ca16d5a\",\"v1.38.0-alpha.2-fat\":\"sha256:68ef4dbac98f724bb4d6a822116c28b21b4b9bffde06b11f532e502189d64699\",\"v1.38.0-alpha.3\":\"sha256:e106b1b19e784cab0cc1105bdd3005f1522d4d888888c22b29e812c45fa0c330\",\"v1.38.0-alpha.3-fat\":\"sha256:be907f17b39899cd00d0073308d39299a0df049590abb2d6aa9c4666c95d0eea\",\"v1.38.0-beta.0\":\"sha256:d23113e940e8997396b8ea73d1ff06a11c0fdb7ea0ab25b549f3f8386748002e\",\"v1.38.0-beta.0-fat\":\"sha256:55077a9fbaacdd9cf8993cd643660213a94b1d421963b480bfaab3a1b9d9bf9c\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
       ],
       "matchPackageNames": [
         "ghcr.io/siderolabs/kubelet"
@@ -662,7 +662,7 @@
     },
     {
       "allowedVersions": "/^(sha-f676785|sha-4a717f8|sha-6e8bb77|sha-a3d3a07|sha-59f4483|sha-543013a|sha-dc64c78|sha-aeef305|sha-9d77a66|sha-fc6ce0d|sha-3b3329d|sha-093afa5|sha-8574a3e|sha-a901b0b|sha-afb3b01|sha-12ec460|0\\.50\\.3|sha-11354d5|sha-f82a110|sha-98964f8|sha-e665063|sha-4cce9c8|sha-705899b|sha-b448e16|sha-cf89c83|sha-0c36e96|sha-9165b4c|sha-28c211b|sha-63a8524|sha-3e9db9a|sha-d4986f6|sha-d89d2de|0\\.50\\.2|sha-dd9ce70|sha-c2fa2f1|sha-784d311|sha-0c195e4|sha-02bd2be|sha-d7ddbf8|sha-e17d253|0\\.50\\.1|sha-a8a37b4|sha-602bc6c|sha-f1bdcbe|sha-1e7098e|sha-5d802c3|sha-7cc2c98|sha-0bf1304|sha-c081736|sha-8284ab5|0\\.50\\.0)$/",
-      "description": "image-age: ghcr.io/sirkirby/unifi-network-mcp tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/sirkirby/unifi-network-mcp tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -671,7 +671,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/sirkirby/unifi-network-mcp rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/sirkirby/unifi-network-mcp rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -691,7 +691,7 @@
     },
     {
       "allowedVersions": "/^(0\\.8\\.2|0\\.8\\.1|0\\.8\\.0|0\\.8\\.0-rc\\.2|0\\.8\\.0-rc\\.1|0\\.7\\.4|0\\.7\\.3|0\\.7\\.2|0\\.7\\.1|0\\.7\\.0|0\\.6\\.0|0\\.5\\.1|0\\.5\\.0|0\\.4\\.0|0\\.3\\.0|0\\.2\\.0|0\\.1\\.1|0\\.1\\.0|v0\\.0\\.30|v0\\.0\\.29|v0\\.0\\.28|v0\\.0\\.27|v0\\.0\\.26|v0\\.0\\.25|v0\\.0\\.24|v0\\.0\\.23|v0\\.0\\.22|v0\\.0\\.21|artifacthub\\.io|v0\\.0\\.20|v0\\.0\\.18|v0\\.0\\.17|v0\\.0\\.16|v0\\.0\\.15|v0\\.0\\.14|v0\\.0\\.13|v0\\.0\\.12|v0\\.0\\.11|v0\\.0\\.10|v0\\.0\\.9|v0\\.0\\.8|v0\\.0\\.7|v0\\.0\\.6|v0\\.0\\.5|v0\\.0\\.4|v0\\.0\\.3|v0\\.0\\.2|v0\\.0\\.1|v0\\.0\\.19)$/",
-      "description": "image-age: ghcr.io/spegel-org/helm-charts/spegel tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/spegel-org/helm-charts/spegel tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -700,7 +700,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/spegel-org/helm-charts/spegel rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/spegel-org/helm-charts/spegel rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -720,7 +720,7 @@
     },
     {
       "allowedVersions": "/^(v1\\.5\\.0|1\\.5\\.0|latest|v1\\.4\\.0|1\\.4\\.0|v1\\.3\\.0|1\\.3\\.0|v1\\.2\\.0|v1\\.1\\.0|v1\\.0\\.0)$/",
-      "description": "image-age: ghcr.io/victoriametrics-community/mcp-victoriatraces tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/victoriametrics-community/mcp-victoriatraces tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -729,7 +729,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/victoriametrics-community/mcp-victoriatraces rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/victoriametrics-community/mcp-victoriatraces rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -748,8 +748,8 @@
       ]
     },
     {
-      "allowedVersions": "/^(0\\.13\\.13|0\\.13\\.12|0\\.13\\.11|0\\.13\\.10|0\\.13\\.9|0\\.13\\.8|0\\.13\\.7|0\\.13\\.6|0\\.13\\.5|0\\.13\\.4|0\\.13\\.3|0\\.13\\.2|0\\.13\\.1|0\\.13\\.0|0\\.12\\.5|0\\.12\\.4|0\\.12\\.3|0\\.12\\.2|0\\.12\\.1|0\\.12\\.0|0\\.11\\.32|0\\.11\\.31|0\\.11\\.30|0\\.11\\.29|0\\.11\\.28|0\\.11\\.27|0\\.11\\.26|0\\.11\\.25|0\\.11\\.24|0\\.11\\.23|0\\.11\\.22|0\\.11\\.21|0\\.11\\.20|0\\.11\\.19|0\\.11\\.18|0\\.11\\.17|0\\.11\\.16|0\\.11\\.15|0\\.11\\.14|0\\.11\\.13|0\\.11\\.12|0\\.11\\.11|0\\.11\\.10|0\\.11\\.9|0\\.11\\.8|0\\.11\\.7|0\\.11\\.6|0\\.11\\.5|0\\.11\\.4)$/",
-      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-logs-single tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "allowedVersions": "/^(0\\.13\\.14|0\\.13\\.13|0\\.13\\.12|0\\.13\\.11|0\\.13\\.10|0\\.13\\.9|0\\.13\\.8|0\\.13\\.7|0\\.13\\.6|0\\.13\\.5|0\\.13\\.4|0\\.13\\.3|0\\.13\\.2|0\\.13\\.1|0\\.13\\.0|0\\.12\\.5|0\\.12\\.4|0\\.12\\.3|0\\.12\\.2|0\\.12\\.1|0\\.12\\.0|0\\.11\\.32|0\\.11\\.31|0\\.11\\.30|0\\.11\\.29|0\\.11\\.28|0\\.11\\.27|0\\.11\\.26|0\\.11\\.25|0\\.11\\.24|0\\.11\\.23|0\\.11\\.22|0\\.11\\.21|0\\.11\\.20|0\\.11\\.19|0\\.11\\.18|0\\.11\\.17|0\\.11\\.16|0\\.11\\.15|0\\.11\\.14|0\\.11\\.13|0\\.11\\.12|0\\.11\\.11|0\\.11\\.10|0\\.11\\.9|0\\.11\\.8|0\\.11\\.7|0\\.11\\.6|0\\.11\\.5|0\\.11\\.4)$/",
+      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-logs-single tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -758,13 +758,13 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-logs-single rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-logs-single rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
       ],
       "matchJsonata": [
-        "($m := {\"0.11.10\":\"sha256:ebd8c34efba7a7aa14d11b502b663f8f11bb5ea2132e9f2859f7be24813cd8be\",\"0.11.11\":\"sha256:30d7d4693b36339b3ea0d0524a2cc4db9b5822c89d910287b1478946af09d3ef\",\"0.11.12\":\"sha256:aa6d7538788f26330d2e1782c01760868728ef0bddbb14cc36f012a17e16fb14\",\"0.11.13\":\"sha256:83e8426992b049673b94973abab6cd16a4171213c2e64e385c4cc606dc90f64a\",\"0.11.14\":\"sha256:626812eb95b2e40fb23e440e6a60a0b9f6a9c732c1b7973a4a852d79715a92e3\",\"0.11.15\":\"sha256:3c9a777ed722ecf194967d7d980923e6c4757c3ad82dca2cacd9d1e755ece91e\",\"0.11.16\":\"sha256:e4d83314d361732524c02285718dd680dba3552dcc4c6581cbe05ce4f87ab2ba\",\"0.11.17\":\"sha256:429c2074f1f143312953be540951ac1d67beb379a573f26db2ff899a0edb7743\",\"0.11.18\":\"sha256:2ff953e201e56688fc6e3a8ddf690775f763d0c187a15a8cb66ae91b63cd599f\",\"0.11.19\":\"sha256:b132430c7e7debbe84f53a2721f880510aae506341585dbaf08e60ee0646de84\",\"0.11.20\":\"sha256:ad085e4bbc3af8352ea7b01781843611ea006d59ab4967eddcc0973f5e1babb9\",\"0.11.21\":\"sha256:652ef84a955cc7dfba7786273942a8fb8701432baf527b9520bf0a0539c8ecf4\",\"0.11.22\":\"sha256:cf2405b5c05d311555ac9c6b029c911dc1b1b5a697b17639793e4cc0c022a396\",\"0.11.23\":\"sha256:1391c424d2c1e71e3558e76979ef62de9b3eb3bfd3d48528c41fc348510b8be8\",\"0.11.24\":\"sha256:20ced0b47a9d11fdadafde665d6323015277a00ccd7fa20a35824202995699fb\",\"0.11.25\":\"sha256:24ce59fc060eaeddbdd953a6c7918f234aa230149e3fbf2341d23600fb96f42a\",\"0.11.26\":\"sha256:bb7aa2a78e097c815defae4c1bf2712cc29a077c04b17e645355718ded1f2b7d\",\"0.11.27\":\"sha256:6d817cf3ee7d329751b996e9d17b024763ae2d482be6bd656dc5e21a646d0291\",\"0.11.28\":\"sha256:f86ccdaafc555738eaada8c3b3327c5f545e75d6dad610cbe84c9029353531b7\",\"0.11.29\":\"sha256:99d21fc6be72fa466e8ed5d3541a0b201db4e7399cfca3fba988e956cfefdce7\",\"0.11.30\":\"sha256:52a015dc7e1d70f26fa6910aaf69488cdb6309e1187b065a8f3dc60e8b06c400\",\"0.11.31\":\"sha256:80e3562089a395827ccb976acc0a3e5afe1b56b5d7679e06b980a1af909e5780\",\"0.11.32\":\"sha256:b2d76163330abeab3add0c15624978ef0ea73e65c42d5e799fac5c20cbcc0c78\",\"0.11.4\":\"sha256:2676e72218cd5fe0eea57c37186b1f755de1c2a5bfc37dd9bb319cc557aa51c8\",\"0.11.5\":\"sha256:1c488938b6a0874229c531b357eaf3f37d45cb4c8838e7adffb51deeb7c68b70\",\"0.11.6\":\"sha256:6b8b3d8f3a70e1c1471dbd4d8b6c0cd74aec4a6033c8a5c8f3dbbc71738e9414\",\"0.11.7\":\"sha256:852bba8693f0c09142fc684e4451c37ad677f020c32f84f39c43590aa2d45d23\",\"0.11.8\":\"sha256:3aa71b245a876ccc3adb23adbe6681fdfb3102520652ec4a7a4a45cf0d0b16f4\",\"0.11.9\":\"sha256:6ebbf6ee5fb14d1350f9821789e7b943274371d7a2d3b636fb9df04767e943ef\",\"0.12.0\":\"sha256:e163592884a3ee0c503dc2e76b153ffddb6f85e70c7f13e7d17f0a046d146460\",\"0.12.1\":\"sha256:35d4a292b3dee502df7b310aab6f6075f2c3926dd01c09244e5186c34f9087b5\",\"0.12.2\":\"sha256:6ef7a0ccff5eba6b82236f740cf5895597788cf80707ca40afde0f93893a59da\",\"0.12.3\":\"sha256:c3379541756f63121a790a1b629778fc0bc81cd673ff4ebe651457a2431c249a\",\"0.12.4\":\"sha256:898cd79df5750cf6cfac85ce1a0630b915d45c470c4de0773f1b44f8c7dbdf08\",\"0.12.5\":\"sha256:baf2504df79c9962153eb194777d9ff689869b1ed160ef0e03c4e8cd0370fd92\",\"0.13.0\":\"sha256:25e6e26d978a6bef5e3a2b07cd7f390553ae848e749dee992b25e68a676f1d7a\",\"0.13.1\":\"sha256:2378116c1a212d76eca53b5ef9c4c1152c4d5f8fd0b41f840ab04164399bb66c\",\"0.13.10\":\"sha256:11f104c4e2795ae275aa21abdbc877140d2b7127eb5a969f32b1563a59ebcb48\",\"0.13.11\":\"sha256:e7b1a1faa0a446853a19657ea335b528676d9fb30df4eddc80f7dfe929a7447e\",\"0.13.12\":\"sha256:a89531ea07e7a910c953da676d7e3b2fca73819060333e2b39634a8bebed5948\",\"0.13.13\":\"sha256:d4d5a6ba52a248757bb6cbf6643ccb9c285b0224b44784c7ba86bbc1a74ac36d\",\"0.13.2\":\"sha256:9abe046a7852f965ace355a994cb9ccb28269abbaf7a87711abf04fe512f08ca\",\"0.13.3\":\"sha256:c72dde9b1353579eed932d029f408168f3f5b31012986224e5aef4b7f65317f5\",\"0.13.4\":\"sha256:349a1d96c7432d6b43616d683f2fea85c9e837d501e9a59929dcea449efadb31\",\"0.13.5\":\"sha256:ed8f131fa15cbb7eb02e79b286d5521a838e93f607d408760b95eb7e0906e1f2\",\"0.13.6\":\"sha256:da089fa46c415967aa150d3f9bf9ddd9040d92a24631500ba1cc3fc0d947f70c\",\"0.13.7\":\"sha256:6e5b929b00253707f6868e71010d0691a0bc2c34fba028669f9c2421dcc20e52\",\"0.13.8\":\"sha256:d3fecd1a6b536470fe603546599af2827c7b0549b83a9300fab146a229ad985f\",\"0.13.9\":\"sha256:e32b6fbe50188a6b904642ae6686646ee708913bca494b558296136759225bc1\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
+        "($m := {\"0.11.10\":\"sha256:ebd8c34efba7a7aa14d11b502b663f8f11bb5ea2132e9f2859f7be24813cd8be\",\"0.11.11\":\"sha256:30d7d4693b36339b3ea0d0524a2cc4db9b5822c89d910287b1478946af09d3ef\",\"0.11.12\":\"sha256:aa6d7538788f26330d2e1782c01760868728ef0bddbb14cc36f012a17e16fb14\",\"0.11.13\":\"sha256:83e8426992b049673b94973abab6cd16a4171213c2e64e385c4cc606dc90f64a\",\"0.11.14\":\"sha256:626812eb95b2e40fb23e440e6a60a0b9f6a9c732c1b7973a4a852d79715a92e3\",\"0.11.15\":\"sha256:3c9a777ed722ecf194967d7d980923e6c4757c3ad82dca2cacd9d1e755ece91e\",\"0.11.16\":\"sha256:e4d83314d361732524c02285718dd680dba3552dcc4c6581cbe05ce4f87ab2ba\",\"0.11.17\":\"sha256:429c2074f1f143312953be540951ac1d67beb379a573f26db2ff899a0edb7743\",\"0.11.18\":\"sha256:2ff953e201e56688fc6e3a8ddf690775f763d0c187a15a8cb66ae91b63cd599f\",\"0.11.19\":\"sha256:b132430c7e7debbe84f53a2721f880510aae506341585dbaf08e60ee0646de84\",\"0.11.20\":\"sha256:ad085e4bbc3af8352ea7b01781843611ea006d59ab4967eddcc0973f5e1babb9\",\"0.11.21\":\"sha256:652ef84a955cc7dfba7786273942a8fb8701432baf527b9520bf0a0539c8ecf4\",\"0.11.22\":\"sha256:cf2405b5c05d311555ac9c6b029c911dc1b1b5a697b17639793e4cc0c022a396\",\"0.11.23\":\"sha256:1391c424d2c1e71e3558e76979ef62de9b3eb3bfd3d48528c41fc348510b8be8\",\"0.11.24\":\"sha256:20ced0b47a9d11fdadafde665d6323015277a00ccd7fa20a35824202995699fb\",\"0.11.25\":\"sha256:24ce59fc060eaeddbdd953a6c7918f234aa230149e3fbf2341d23600fb96f42a\",\"0.11.26\":\"sha256:bb7aa2a78e097c815defae4c1bf2712cc29a077c04b17e645355718ded1f2b7d\",\"0.11.27\":\"sha256:6d817cf3ee7d329751b996e9d17b024763ae2d482be6bd656dc5e21a646d0291\",\"0.11.28\":\"sha256:f86ccdaafc555738eaada8c3b3327c5f545e75d6dad610cbe84c9029353531b7\",\"0.11.29\":\"sha256:99d21fc6be72fa466e8ed5d3541a0b201db4e7399cfca3fba988e956cfefdce7\",\"0.11.30\":\"sha256:52a015dc7e1d70f26fa6910aaf69488cdb6309e1187b065a8f3dc60e8b06c400\",\"0.11.31\":\"sha256:80e3562089a395827ccb976acc0a3e5afe1b56b5d7679e06b980a1af909e5780\",\"0.11.32\":\"sha256:b2d76163330abeab3add0c15624978ef0ea73e65c42d5e799fac5c20cbcc0c78\",\"0.11.4\":\"sha256:2676e72218cd5fe0eea57c37186b1f755de1c2a5bfc37dd9bb319cc557aa51c8\",\"0.11.5\":\"sha256:1c488938b6a0874229c531b357eaf3f37d45cb4c8838e7adffb51deeb7c68b70\",\"0.11.6\":\"sha256:6b8b3d8f3a70e1c1471dbd4d8b6c0cd74aec4a6033c8a5c8f3dbbc71738e9414\",\"0.11.7\":\"sha256:852bba8693f0c09142fc684e4451c37ad677f020c32f84f39c43590aa2d45d23\",\"0.11.8\":\"sha256:3aa71b245a876ccc3adb23adbe6681fdfb3102520652ec4a7a4a45cf0d0b16f4\",\"0.11.9\":\"sha256:6ebbf6ee5fb14d1350f9821789e7b943274371d7a2d3b636fb9df04767e943ef\",\"0.12.0\":\"sha256:e163592884a3ee0c503dc2e76b153ffddb6f85e70c7f13e7d17f0a046d146460\",\"0.12.1\":\"sha256:35d4a292b3dee502df7b310aab6f6075f2c3926dd01c09244e5186c34f9087b5\",\"0.12.2\":\"sha256:6ef7a0ccff5eba6b82236f740cf5895597788cf80707ca40afde0f93893a59da\",\"0.12.3\":\"sha256:c3379541756f63121a790a1b629778fc0bc81cd673ff4ebe651457a2431c249a\",\"0.12.4\":\"sha256:898cd79df5750cf6cfac85ce1a0630b915d45c470c4de0773f1b44f8c7dbdf08\",\"0.12.5\":\"sha256:baf2504df79c9962153eb194777d9ff689869b1ed160ef0e03c4e8cd0370fd92\",\"0.13.0\":\"sha256:25e6e26d978a6bef5e3a2b07cd7f390553ae848e749dee992b25e68a676f1d7a\",\"0.13.1\":\"sha256:2378116c1a212d76eca53b5ef9c4c1152c4d5f8fd0b41f840ab04164399bb66c\",\"0.13.10\":\"sha256:11f104c4e2795ae275aa21abdbc877140d2b7127eb5a969f32b1563a59ebcb48\",\"0.13.11\":\"sha256:e7b1a1faa0a446853a19657ea335b528676d9fb30df4eddc80f7dfe929a7447e\",\"0.13.12\":\"sha256:a89531ea07e7a910c953da676d7e3b2fca73819060333e2b39634a8bebed5948\",\"0.13.13\":\"sha256:d4d5a6ba52a248757bb6cbf6643ccb9c285b0224b44784c7ba86bbc1a74ac36d\",\"0.13.14\":\"sha256:6e3f7c02490cf0b466fde00ce10ca4ab11bcfa4f349bc03285b827343b3fca0e\",\"0.13.2\":\"sha256:9abe046a7852f965ace355a994cb9ccb28269abbaf7a87711abf04fe512f08ca\",\"0.13.3\":\"sha256:c72dde9b1353579eed932d029f408168f3f5b31012986224e5aef4b7f65317f5\",\"0.13.4\":\"sha256:349a1d96c7432d6b43616d683f2fea85c9e837d501e9a59929dcea449efadb31\",\"0.13.5\":\"sha256:ed8f131fa15cbb7eb02e79b286d5521a838e93f607d408760b95eb7e0906e1f2\",\"0.13.6\":\"sha256:da089fa46c415967aa150d3f9bf9ddd9040d92a24631500ba1cc3fc0d947f70c\",\"0.13.7\":\"sha256:6e5b929b00253707f6868e71010d0691a0bc2c34fba028669f9c2421dcc20e52\",\"0.13.8\":\"sha256:d3fecd1a6b536470fe603546599af2827c7b0549b83a9300fab146a229ad985f\",\"0.13.9\":\"sha256:e32b6fbe50188a6b904642ae6686646ee708913bca494b558296136759225bc1\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
       ],
       "matchPackageNames": [
         "ghcr.io/victoriametrics/helm-charts/victoria-logs-single"
@@ -777,8 +777,8 @@
       ]
     },
     {
-      "allowedVersions": "/^(0\\.99\\.0|0\\.98\\.1|0\\.98\\.0|0\\.97\\.1|0\\.97\\.0|0\\.96\\.1|0\\.96\\.0|0\\.95\\.2|0\\.95\\.1|0\\.95\\.0|0\\.94\\.0|0\\.93\\.0|0\\.92\\.1|0\\.92\\.0|0\\.91\\.2|0\\.91\\.1|0\\.91\\.0|0\\.90\\.2|0\\.90\\.1|0\\.90\\.0|0\\.89\\.0|0\\.88\\.0|0\\.87\\.0|0\\.86\\.2|0\\.86\\.1|0\\.86\\.0|0\\.85\\.10|0\\.85\\.9|0\\.85\\.8|0\\.85\\.7|0\\.85\\.6|0\\.85\\.5|0\\.85\\.4|0\\.85\\.3|0\\.85\\.2|0\\.85\\.1|0\\.85\\.0|0\\.84\\.0|0\\.83\\.0|0\\.82\\.0|0\\.81\\.0|0\\.80\\.0|0\\.79\\.1|0\\.79\\.0|0\\.78\\.0|0\\.77\\.0|0\\.76\\.0|0\\.75\\.0|0\\.74\\.1)$/",
-      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-metrics-k8s-stack tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "allowedVersions": "/^(0\\.99\\.1|0\\.99\\.0|0\\.98\\.1|0\\.98\\.0|0\\.97\\.1|0\\.97\\.0|0\\.96\\.1|0\\.96\\.0|0\\.95\\.2|0\\.95\\.1|0\\.95\\.0|0\\.94\\.0|0\\.93\\.0|0\\.92\\.1|0\\.92\\.0|0\\.91\\.2|0\\.91\\.1|0\\.91\\.0|0\\.90\\.2|0\\.90\\.1|0\\.90\\.0|0\\.89\\.0|0\\.88\\.0|0\\.87\\.0|0\\.86\\.2|0\\.86\\.1|0\\.86\\.0|0\\.85\\.10|0\\.85\\.9|0\\.85\\.8|0\\.85\\.7|0\\.85\\.6|0\\.85\\.5|0\\.85\\.4|0\\.85\\.3|0\\.85\\.2|0\\.85\\.1|0\\.85\\.0|0\\.84\\.0|0\\.83\\.0|0\\.82\\.0|0\\.81\\.0|0\\.80\\.0|0\\.79\\.1|0\\.79\\.0|0\\.78\\.0|0\\.77\\.0|0\\.76\\.0|0\\.75\\.0|0\\.74\\.1)$/",
+      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-metrics-k8s-stack tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -787,13 +787,13 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-metrics-k8s-stack rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-metrics-k8s-stack rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
       ],
       "matchJsonata": [
-        "($m := {\"0.74.1\":\"sha256:dbf189a348da62eee412015d834b8eefc09c5a351255bdfb0d1c99a579db3f66\",\"0.75.0\":\"sha256:35bd2988cdd852eee6c2bfc88f05d53697a0d246d5f79b6997757414a3c4aa00\",\"0.76.0\":\"sha256:45b224cf867e8cb062ea9a95d363f3ea89504a4879aba2ed36d3cd0be12f8f77\",\"0.77.0\":\"sha256:e6074fb263846ec5b9a6baa158ad23cbce077de632355659d87615088439273d\",\"0.78.0\":\"sha256:296ad9071f6b479e2bbc1a41951a66b3267f9ad4c5c5e40b76546ab92dbcc9fa\",\"0.79.0\":\"sha256:25f591d1a3456e42670a392cff1ef88fffbc65e18e4abbb6e6e90aa4315a34fe\",\"0.79.1\":\"sha256:a8dcf799b1a5e1788d6c1f5628a4d2936b672f5ae876c7260cdba6f39d9be62d\",\"0.80.0\":\"sha256:89b6c5cf4ba34af7ab6888d804dd6429c8be983a37453ae626dab4e57e964c3c\",\"0.81.0\":\"sha256:b8f7f31f3ee1ce7cb70fa6713c8f58519afe68d15a2cd0b9ed5a4b80c4c1de22\",\"0.82.0\":\"sha256:59cae7796638028f333f9db6f6e4296be52883f00281a0c190fb1fcb4eac7649\",\"0.83.0\":\"sha256:bbaa8dfb46f8dfae303c3f6560eeb1e10a8083a8df13debc54910e7a484c65cf\",\"0.84.0\":\"sha256:d3eaded51394cc204bf56be1f6b713d16d601558fe527a3e810a0e61b8d09f44\",\"0.85.0\":\"sha256:9ee28c7792a236034f1bfd442a56421168d09cc5647b38caa39b8a2e75e9519a\",\"0.85.1\":\"sha256:6545c3efa0228543abfc462794e075ca8c37683b581c780e847a6732549d75ba\",\"0.85.10\":\"sha256:558b1b8d2fe7b2010cb9059969c4e2c6302f60d902b4d80339b3428d4e271c4d\",\"0.85.2\":\"sha256:04aff78cfad6cc6500bb0e9117717a0d48c685dde166e3b675853ea519569822\",\"0.85.3\":\"sha256:68a8b8cb17967b58a095b4541c84c619517c9fa6e96c40bdfca889156caa17e9\",\"0.85.4\":\"sha256:4dc545a96abbf69abd142cdfdca0ca960e89b8829766a4a6edbd8bd99b03998f\",\"0.85.5\":\"sha256:7d4be0c90bdacfa674f3c3f4c5428c0560bcc4c7c7f67d805c104691d47c38ae\",\"0.85.6\":\"sha256:501fd1409699009e48952ff02723c006af20e7c693e5fe74e5a20e5336bc5a35\",\"0.85.7\":\"sha256:c98304ed9da19c0ba40ae367d4d05b57d7f5516c3f61a8339e53eac9faf5bcdc\",\"0.85.8\":\"sha256:94391a380864fa34b903ac93f4e32b85844830acaa8d236e4f890c7e5fb92095\",\"0.85.9\":\"sha256:eae5aa25dc3b722dff06c9b862484a0040e57574f8fd9ca37c3a1fdb7ce0626b\",\"0.86.0\":\"sha256:b2c249d078009b6f6c36e5f38e817c5cbe1a8b2d04a8f0a67fccda81b60da9b5\",\"0.86.1\":\"sha256:a5da55913424de7602c52b91331de055de48deb0335468520cdecf69a46ca116\",\"0.86.2\":\"sha256:c417f7466d4c06a4679bc13eff4fe261e34d52d9ee9e7403c623d0aa775e2c0c\",\"0.87.0\":\"sha256:0c65c8ea21d0ffdc1276da79e16b73eb7ff260d301cc61336ecb7619f93c66a8\",\"0.88.0\":\"sha256:216b0562e4f44227ede0b7a35b75657c7421a5e9736810b3117f1d69f988fea5\",\"0.89.0\":\"sha256:b4e0dee1a9376deeb5f1b6a71d7bbd5cf47f2a5514f7cb0f15ef56a0f8e1ced1\",\"0.90.0\":\"sha256:090817973bfd91766806532e36c7f5cb1a7c5b04f6b89192572bfc62785918d2\",\"0.90.1\":\"sha256:34e7f6841918de0a01b04489e445cce915c76e9870401a98779864bb15821689\",\"0.90.2\":\"sha256:c8891917df7d3605f5930ba657560e9bdaf818a997fcd567286e06eb2cdd25fd\",\"0.91.0\":\"sha256:ccb3b5a73a8befdafa5cf18230e9af2c8e0d46e3b99d938ea3c32db5e969c880\",\"0.91.1\":\"sha256:27f99fd54f1af21c97ca5694465b2e30be769c7d06723b4accf537abd812160c\",\"0.91.2\":\"sha256:9783c9b651fdece12a03ba4c62b84689b6df6c6e7c92d4f4949b3bc4114020a5\",\"0.92.0\":\"sha256:fca73a5d13eae938c54ea0f036bb0561cea50e7c66a6bfed4dca30db9da0873f\",\"0.92.1\":\"sha256:c3284c7424216db704a9fb3bc92411aab2be487b2db93bbe61f9e31558f8cab7\",\"0.93.0\":\"sha256:4296bf8b576abe312ef2bd905abfc96bade936dfb9fda44fddd965ff93232e4e\",\"0.94.0\":\"sha256:9db6261ee258901cddca27eb96f8ef37435d7f6184dc786eb30f73eed8254cfc\",\"0.95.0\":\"sha256:c18a44589ebb3f8be9e1497a09392e2c6091d31d28a9a1cd2f9e9b1158f0ce5c\",\"0.95.1\":\"sha256:8a1d3d6b60034520219d95c2b3bce4a93e66816957ce64525cb16ef469c66a41\",\"0.95.2\":\"sha256:e4901e7ffbecc89db34cffc785d646b02b8b2d7d2cab546aeabf3e9bd821b0f8\",\"0.96.0\":\"sha256:5f3e783289f25f6498a9f0f66a8d1b2aa54256df48452863f449bc36dae0ee39\",\"0.96.1\":\"sha256:396f5671ad5ef50bffe9aa8ec652e34ee958d23e986bb273059738fce042168b\",\"0.97.0\":\"sha256:cacce57f9d0e9ec5d6fc0b8a73061945a57286bd0f0452b174ecdc0587457fc5\",\"0.97.1\":\"sha256:04f0ecbc002c2d9845c89d3c4b6a0ce9a7a4aa00452743b167d0711daebd89e3\",\"0.98.0\":\"sha256:9d209084af015900d2b9966d4fefa4fae8ec9cce4f4b2d53135dda169b9e50d2\",\"0.98.1\":\"sha256:686f866acd3e4edcb45721c904ab112bd410fd94fef697849928a1b8f254d07c\",\"0.99.0\":\"sha256:2c3bb57b5226964d87d2f63cdd65338aea9a366f70d1636c6987e0c5d6159108\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
+        "($m := {\"0.74.1\":\"sha256:dbf189a348da62eee412015d834b8eefc09c5a351255bdfb0d1c99a579db3f66\",\"0.75.0\":\"sha256:35bd2988cdd852eee6c2bfc88f05d53697a0d246d5f79b6997757414a3c4aa00\",\"0.76.0\":\"sha256:45b224cf867e8cb062ea9a95d363f3ea89504a4879aba2ed36d3cd0be12f8f77\",\"0.77.0\":\"sha256:e6074fb263846ec5b9a6baa158ad23cbce077de632355659d87615088439273d\",\"0.78.0\":\"sha256:296ad9071f6b479e2bbc1a41951a66b3267f9ad4c5c5e40b76546ab92dbcc9fa\",\"0.79.0\":\"sha256:25f591d1a3456e42670a392cff1ef88fffbc65e18e4abbb6e6e90aa4315a34fe\",\"0.79.1\":\"sha256:a8dcf799b1a5e1788d6c1f5628a4d2936b672f5ae876c7260cdba6f39d9be62d\",\"0.80.0\":\"sha256:89b6c5cf4ba34af7ab6888d804dd6429c8be983a37453ae626dab4e57e964c3c\",\"0.81.0\":\"sha256:b8f7f31f3ee1ce7cb70fa6713c8f58519afe68d15a2cd0b9ed5a4b80c4c1de22\",\"0.82.0\":\"sha256:59cae7796638028f333f9db6f6e4296be52883f00281a0c190fb1fcb4eac7649\",\"0.83.0\":\"sha256:bbaa8dfb46f8dfae303c3f6560eeb1e10a8083a8df13debc54910e7a484c65cf\",\"0.84.0\":\"sha256:d3eaded51394cc204bf56be1f6b713d16d601558fe527a3e810a0e61b8d09f44\",\"0.85.0\":\"sha256:9ee28c7792a236034f1bfd442a56421168d09cc5647b38caa39b8a2e75e9519a\",\"0.85.1\":\"sha256:6545c3efa0228543abfc462794e075ca8c37683b581c780e847a6732549d75ba\",\"0.85.10\":\"sha256:558b1b8d2fe7b2010cb9059969c4e2c6302f60d902b4d80339b3428d4e271c4d\",\"0.85.2\":\"sha256:04aff78cfad6cc6500bb0e9117717a0d48c685dde166e3b675853ea519569822\",\"0.85.3\":\"sha256:68a8b8cb17967b58a095b4541c84c619517c9fa6e96c40bdfca889156caa17e9\",\"0.85.4\":\"sha256:4dc545a96abbf69abd142cdfdca0ca960e89b8829766a4a6edbd8bd99b03998f\",\"0.85.5\":\"sha256:7d4be0c90bdacfa674f3c3f4c5428c0560bcc4c7c7f67d805c104691d47c38ae\",\"0.85.6\":\"sha256:501fd1409699009e48952ff02723c006af20e7c693e5fe74e5a20e5336bc5a35\",\"0.85.7\":\"sha256:c98304ed9da19c0ba40ae367d4d05b57d7f5516c3f61a8339e53eac9faf5bcdc\",\"0.85.8\":\"sha256:94391a380864fa34b903ac93f4e32b85844830acaa8d236e4f890c7e5fb92095\",\"0.85.9\":\"sha256:eae5aa25dc3b722dff06c9b862484a0040e57574f8fd9ca37c3a1fdb7ce0626b\",\"0.86.0\":\"sha256:b2c249d078009b6f6c36e5f38e817c5cbe1a8b2d04a8f0a67fccda81b60da9b5\",\"0.86.1\":\"sha256:a5da55913424de7602c52b91331de055de48deb0335468520cdecf69a46ca116\",\"0.86.2\":\"sha256:c417f7466d4c06a4679bc13eff4fe261e34d52d9ee9e7403c623d0aa775e2c0c\",\"0.87.0\":\"sha256:0c65c8ea21d0ffdc1276da79e16b73eb7ff260d301cc61336ecb7619f93c66a8\",\"0.88.0\":\"sha256:216b0562e4f44227ede0b7a35b75657c7421a5e9736810b3117f1d69f988fea5\",\"0.89.0\":\"sha256:b4e0dee1a9376deeb5f1b6a71d7bbd5cf47f2a5514f7cb0f15ef56a0f8e1ced1\",\"0.90.0\":\"sha256:090817973bfd91766806532e36c7f5cb1a7c5b04f6b89192572bfc62785918d2\",\"0.90.1\":\"sha256:34e7f6841918de0a01b04489e445cce915c76e9870401a98779864bb15821689\",\"0.90.2\":\"sha256:c8891917df7d3605f5930ba657560e9bdaf818a997fcd567286e06eb2cdd25fd\",\"0.91.0\":\"sha256:ccb3b5a73a8befdafa5cf18230e9af2c8e0d46e3b99d938ea3c32db5e969c880\",\"0.91.1\":\"sha256:27f99fd54f1af21c97ca5694465b2e30be769c7d06723b4accf537abd812160c\",\"0.91.2\":\"sha256:9783c9b651fdece12a03ba4c62b84689b6df6c6e7c92d4f4949b3bc4114020a5\",\"0.92.0\":\"sha256:fca73a5d13eae938c54ea0f036bb0561cea50e7c66a6bfed4dca30db9da0873f\",\"0.92.1\":\"sha256:c3284c7424216db704a9fb3bc92411aab2be487b2db93bbe61f9e31558f8cab7\",\"0.93.0\":\"sha256:4296bf8b576abe312ef2bd905abfc96bade936dfb9fda44fddd965ff93232e4e\",\"0.94.0\":\"sha256:9db6261ee258901cddca27eb96f8ef37435d7f6184dc786eb30f73eed8254cfc\",\"0.95.0\":\"sha256:c18a44589ebb3f8be9e1497a09392e2c6091d31d28a9a1cd2f9e9b1158f0ce5c\",\"0.95.1\":\"sha256:8a1d3d6b60034520219d95c2b3bce4a93e66816957ce64525cb16ef469c66a41\",\"0.95.2\":\"sha256:e4901e7ffbecc89db34cffc785d646b02b8b2d7d2cab546aeabf3e9bd821b0f8\",\"0.96.0\":\"sha256:5f3e783289f25f6498a9f0f66a8d1b2aa54256df48452863f449bc36dae0ee39\",\"0.96.1\":\"sha256:396f5671ad5ef50bffe9aa8ec652e34ee958d23e986bb273059738fce042168b\",\"0.97.0\":\"sha256:cacce57f9d0e9ec5d6fc0b8a73061945a57286bd0f0452b174ecdc0587457fc5\",\"0.97.1\":\"sha256:04f0ecbc002c2d9845c89d3c4b6a0ce9a7a4aa00452743b167d0711daebd89e3\",\"0.98.0\":\"sha256:9d209084af015900d2b9966d4fefa4fae8ec9cce4f4b2d53135dda169b9e50d2\",\"0.98.1\":\"sha256:686f866acd3e4edcb45721c904ab112bd410fd94fef697849928a1b8f254d07c\",\"0.99.0\":\"sha256:2c3bb57b5226964d87d2f63cdd65338aea9a366f70d1636c6987e0c5d6159108\",\"0.99.1\":\"sha256:19c2c484b6fdec6301a5cbad6e937d7bb5f4970005725d3748f9fde444a36b5b\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
       ],
       "matchPackageNames": [
         "ghcr.io/victoriametrics/helm-charts/victoria-metrics-k8s-stack"
@@ -806,8 +806,8 @@
       ]
     },
     {
-      "allowedVersions": "/^(0\\.68\\.2|0\\.68\\.1|0\\.68\\.0|0\\.67\\.3|0\\.67\\.2|0\\.67\\.1|0\\.67\\.0|0\\.66\\.3|0\\.66\\.2|0\\.66\\.1|0\\.66\\.0|0\\.65\\.1|0\\.65\\.0|0\\.64\\.1|0\\.63\\.1|0\\.63\\.0|0\\.62\\.1|0\\.62\\.0|0\\.61\\.1|0\\.61\\.0|0\\.60\\.0|0\\.59\\.5|0\\.59\\.4|0\\.59\\.3|0\\.59\\.2|0\\.59\\.1|0\\.59\\.0|0\\.58\\.1|0\\.58\\.0|0\\.57\\.1|0\\.57\\.0|0\\.56\\.4|0\\.56\\.3|0\\.56\\.2|0\\.56\\.1|0\\.56\\.0|0\\.55\\.3|0\\.55\\.2|0\\.55\\.1|0\\.55\\.0|0\\.54\\.1|0\\.54\\.0|0\\.53\\.0|0\\.52\\.1|0\\.52\\.0|0\\.51\\.4|0\\.51\\.3|0\\.51\\.2|0\\.51\\.1|0\\.51\\.0)$/",
-      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-metrics-operator tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "allowedVersions": "/^(0\\.68\\.2|0\\.68\\.1|0\\.68\\.0|0\\.67\\.3|0\\.67\\.2|0\\.67\\.1|0\\.67\\.0|0\\.66\\.3|0\\.66\\.2|0\\.66\\.1|0\\.66\\.0|0\\.65\\.1|0\\.65\\.0|0\\.64\\.1|0\\.63\\.1|0\\.63\\.0|0\\.62\\.1|0\\.62\\.0|0\\.61\\.1|0\\.61\\.0|0\\.60\\.0|0\\.59\\.5|0\\.59\\.4|0\\.59\\.3|0\\.59\\.2|0\\.59\\.1|0\\.59\\.0|0\\.58\\.1|0\\.58\\.0|0\\.57\\.1|0\\.57\\.0|0\\.56\\.4|0\\.56\\.3|0\\.56\\.2|0\\.56\\.1|0\\.56\\.0|0\\.55\\.3|0\\.55\\.2|0\\.55\\.1|0\\.55\\.0|0\\.54\\.1|0\\.54\\.0|0\\.53\\.0|0\\.52\\.1|0\\.52\\.0|0\\.51\\.4|0\\.51\\.3|0\\.51\\.2|0\\.51\\.1)$/",
+      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-metrics-operator tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -816,13 +816,13 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-metrics-operator rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-metrics-operator rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
       ],
       "matchJsonata": [
-        "($m := {\"0.51.0\":\"sha256:8dad730948689b48a3461664472550ca764eb59af14ffb526edac62ef0a230ae\",\"0.51.1\":\"sha256:0ba95af855379ea69932ff67b38d53bce6f3802f281e31f9434e3817c02d2a1d\",\"0.51.2\":\"sha256:8c57556ed9166e0f8fa894ba5ff3c010757de126e87ff2410727825cc50ff3ec\",\"0.51.3\":\"sha256:b2bd54d032c3a2303f7effd1748c86c75e9ee91f5d05c11a05bebdd6bb82c39d\",\"0.51.4\":\"sha256:eec5dff72d33bcf7be69a73acbc1d5bae053b8dd62bcb3fdd951a0676a851d11\",\"0.52.0\":\"sha256:af7be408035d522bdd45485dca43ec99e960cddcd5d4c3e64d0fd4a0bcdeddd2\",\"0.52.1\":\"sha256:d23cee1356768f7e1d32607476bfa9b54c63b55ff1f437a824b3e7071ce7498c\",\"0.53.0\":\"sha256:246cdabe9afe2efdcf6e2cce52c44e5df7ed0709560358f800d943712a4cfc54\",\"0.54.0\":\"sha256:6a89da3f5bafc322a5a7c1ddf0048860347bc8c161880048f7b8ca254ce62479\",\"0.54.1\":\"sha256:25c01c1318a3a00f37afac79594f486d286c2d8e2f8ff5a0575a62ea33f82e33\",\"0.55.0\":\"sha256:f977879ff05e908e4a995ff694f008154191126098c436aa6c441811bad5d967\",\"0.55.1\":\"sha256:71583b3b167ee75df49be536fefdcc44a9d9a38d19106e937e24bbe46f559f59\",\"0.55.2\":\"sha256:0f6438ed1acaeaff3400640eb75d1b525fbee1ab84444078cfe444c77b099912\",\"0.55.3\":\"sha256:88b943191a3a80d3ec699c5c32044dd8e198c57116918c70847e5d01280056b8\",\"0.56.0\":\"sha256:65788fa42f2d8e6c0ed3ed41bc992ce483bb350ef2cefc9ac1cb442d865fb967\",\"0.56.1\":\"sha256:dd28a593226bdf6bb829360f15e81a771c6d7d547315cfd5ad68614ea5fd806f\",\"0.56.2\":\"sha256:9bc6a8ac7c8aac1b4b97889bcba0781a31ab656c41ad8d62bdf28fa7db430e4a\",\"0.56.3\":\"sha256:5fe3fc7036ca12098a8d0b87efbae1ef00990aca5aeba02eb2cacc3d23516ced\",\"0.56.4\":\"sha256:ad303fc0d7ecaf8566383dffd5e533642df59c217cdb875e8977ede900872440\",\"0.57.0\":\"sha256:d7a72e8a859064945fc7258e8039069dae0f9c3317addf527ffe4eb6a7e382c9\",\"0.57.1\":\"sha256:2ddb02a372ce9b63ca6dc4e3065c1cd7f4cd5c408edb1ffd16555dc3407d9d73\",\"0.58.0\":\"sha256:455e077912316006c28d6793cdd82c3ca9f5f50f2a63eceb3ee769804d38e8e2\",\"0.58.1\":\"sha256:46cdb6d2f3eb2ea448678439ffaa6b7709ca8c3b47d8a11b034d8902f3bc839b\",\"0.59.0\":\"sha256:40641bdc29dfa0b95e0641b9125a8a95eee447ec4d4562a92d25e80064082f67\",\"0.59.1\":\"sha256:d4850a9807512c3981685c4fc0abb92fcb509e230ded3b27a20341ebdcbf8296\",\"0.59.2\":\"sha256:debd77911194c58329718d0d828e3356fd8335ce202d12e0c97c8a8fd5b5b838\",\"0.59.3\":\"sha256:c23b030cbfe8e13065f2e70e9f0f5355e9d2f5d5f5bea2fab3763bbaa764621d\",\"0.59.4\":\"sha256:7abbaf0c8f6e1c6e6a25bbcda6f023cb4a5859521e3c216a5e85b4f34e085e04\",\"0.59.5\":\"sha256:8ad2d2e048f44ed8a40e7243a1d20742f88564941e71b5c790ba8bef06395363\",\"0.60.0\":\"sha256:725bb210c0625d48329957b08c14dd2d3da1000f6ffee4b33bfa2a9353d52606\",\"0.61.0\":\"sha256:0a0132518364d55cf0fb23960628be6d8b300b521be846e4eb47ee0b2814e3a4\",\"0.61.1\":\"sha256:609dbd8bba68cc7d925b2ca09af9c1d1ae318588e99b9d6423718cd531313c4b\",\"0.62.0\":\"sha256:f241e9e5e05fb4f0f433665a8d0b05c3a3bba6787ed50a0283c384ad3d1c2472\",\"0.62.1\":\"sha256:d98540261ca67d8e2de48792edc2471c0254d8fae926a042e76bca2bf0822344\",\"0.63.0\":\"sha256:71589e58b476b4765be0f9f5bdbaba6549a3cacbc9760f3862fcdb2513968613\",\"0.63.1\":\"sha256:fba76b9dcbb60cfa8f2071e3fc3fa120fe4b1c09719cff29d5ff9d7f426edc3e\",\"0.64.1\":\"sha256:104e8d0e75a70082571e5912c4e960d2540e773ec708958d9392cab23a6e695e\",\"0.65.0\":\"sha256:59957a058c4b93918a40c77a151fda8bc7aebc2007608d848da49dfd5ba18771\",\"0.65.1\":\"sha256:03104ae8eecaa1134272302fbd4b19c3be053b62324961ee29e6faaade070f1e\",\"0.66.0\":\"sha256:7db5d1ca7810f9d76dc7a2220d1795963bc2903f22ac4c5c470383f38e849909\",\"0.66.1\":\"sha256:5dbe0e0cfb38c8538cc9dd2aadc9f13fcc337c0d0a652ba9cac5569930b4b6f8\",\"0.66.2\":\"sha256:a875b8002b4bcff53640a5a609a46ed6f5e638ee923dfbd67765ebf59bd9bf89\",\"0.66.3\":\"sha256:d3a10692235cc9f992a2c9e44a6c458dc60c6cc2d5123283f22e601c1630aa90\",\"0.67.0\":\"sha256:9379df0814b1f145f8947bd2b6e355254c4b7f6621b421f0e4d7a5dcc619cd76\",\"0.67.1\":\"sha256:10f4fc9685053816048d2d40c6dcb486abbb5d4f7def3101ae887598c0a87bd7\",\"0.67.2\":\"sha256:454e94bbc58a44edf760c69d69d3e2cbc4a355b90b5adda2dcc28069213fb442\",\"0.67.3\":\"sha256:8447678a05189d443fdb085f4fc3c843d6ef8f4cbaf170f8895003b260bc6189\",\"0.68.0\":\"sha256:8909878fcabae56f1736cea81548019447260d599f2450becc3258ab84791259\",\"0.68.1\":\"sha256:1817be5446c975a306e404d6b605eafc45dbe6512a64d25b80d72f458fa4664a\",\"0.68.2\":\"sha256:93bc3993a31b39f3c97ba7d9113cacf2bfc944beff29c4e366934f8f16ea086e\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
+        "($m := {\"0.51.1\":\"sha256:0ba95af855379ea69932ff67b38d53bce6f3802f281e31f9434e3817c02d2a1d\",\"0.51.2\":\"sha256:8c57556ed9166e0f8fa894ba5ff3c010757de126e87ff2410727825cc50ff3ec\",\"0.51.3\":\"sha256:b2bd54d032c3a2303f7effd1748c86c75e9ee91f5d05c11a05bebdd6bb82c39d\",\"0.51.4\":\"sha256:eec5dff72d33bcf7be69a73acbc1d5bae053b8dd62bcb3fdd951a0676a851d11\",\"0.52.0\":\"sha256:af7be408035d522bdd45485dca43ec99e960cddcd5d4c3e64d0fd4a0bcdeddd2\",\"0.52.1\":\"sha256:d23cee1356768f7e1d32607476bfa9b54c63b55ff1f437a824b3e7071ce7498c\",\"0.53.0\":\"sha256:246cdabe9afe2efdcf6e2cce52c44e5df7ed0709560358f800d943712a4cfc54\",\"0.54.0\":\"sha256:6a89da3f5bafc322a5a7c1ddf0048860347bc8c161880048f7b8ca254ce62479\",\"0.54.1\":\"sha256:25c01c1318a3a00f37afac79594f486d286c2d8e2f8ff5a0575a62ea33f82e33\",\"0.55.0\":\"sha256:f977879ff05e908e4a995ff694f008154191126098c436aa6c441811bad5d967\",\"0.55.1\":\"sha256:71583b3b167ee75df49be536fefdcc44a9d9a38d19106e937e24bbe46f559f59\",\"0.55.2\":\"sha256:0f6438ed1acaeaff3400640eb75d1b525fbee1ab84444078cfe444c77b099912\",\"0.55.3\":\"sha256:88b943191a3a80d3ec699c5c32044dd8e198c57116918c70847e5d01280056b8\",\"0.56.0\":\"sha256:65788fa42f2d8e6c0ed3ed41bc992ce483bb350ef2cefc9ac1cb442d865fb967\",\"0.56.1\":\"sha256:dd28a593226bdf6bb829360f15e81a771c6d7d547315cfd5ad68614ea5fd806f\",\"0.56.2\":\"sha256:9bc6a8ac7c8aac1b4b97889bcba0781a31ab656c41ad8d62bdf28fa7db430e4a\",\"0.56.3\":\"sha256:5fe3fc7036ca12098a8d0b87efbae1ef00990aca5aeba02eb2cacc3d23516ced\",\"0.56.4\":\"sha256:ad303fc0d7ecaf8566383dffd5e533642df59c217cdb875e8977ede900872440\",\"0.57.0\":\"sha256:d7a72e8a859064945fc7258e8039069dae0f9c3317addf527ffe4eb6a7e382c9\",\"0.57.1\":\"sha256:2ddb02a372ce9b63ca6dc4e3065c1cd7f4cd5c408edb1ffd16555dc3407d9d73\",\"0.58.0\":\"sha256:455e077912316006c28d6793cdd82c3ca9f5f50f2a63eceb3ee769804d38e8e2\",\"0.58.1\":\"sha256:46cdb6d2f3eb2ea448678439ffaa6b7709ca8c3b47d8a11b034d8902f3bc839b\",\"0.59.0\":\"sha256:40641bdc29dfa0b95e0641b9125a8a95eee447ec4d4562a92d25e80064082f67\",\"0.59.1\":\"sha256:d4850a9807512c3981685c4fc0abb92fcb509e230ded3b27a20341ebdcbf8296\",\"0.59.2\":\"sha256:debd77911194c58329718d0d828e3356fd8335ce202d12e0c97c8a8fd5b5b838\",\"0.59.3\":\"sha256:c23b030cbfe8e13065f2e70e9f0f5355e9d2f5d5f5bea2fab3763bbaa764621d\",\"0.59.4\":\"sha256:7abbaf0c8f6e1c6e6a25bbcda6f023cb4a5859521e3c216a5e85b4f34e085e04\",\"0.59.5\":\"sha256:8ad2d2e048f44ed8a40e7243a1d20742f88564941e71b5c790ba8bef06395363\",\"0.60.0\":\"sha256:725bb210c0625d48329957b08c14dd2d3da1000f6ffee4b33bfa2a9353d52606\",\"0.61.0\":\"sha256:0a0132518364d55cf0fb23960628be6d8b300b521be846e4eb47ee0b2814e3a4\",\"0.61.1\":\"sha256:609dbd8bba68cc7d925b2ca09af9c1d1ae318588e99b9d6423718cd531313c4b\",\"0.62.0\":\"sha256:f241e9e5e05fb4f0f433665a8d0b05c3a3bba6787ed50a0283c384ad3d1c2472\",\"0.62.1\":\"sha256:d98540261ca67d8e2de48792edc2471c0254d8fae926a042e76bca2bf0822344\",\"0.63.0\":\"sha256:71589e58b476b4765be0f9f5bdbaba6549a3cacbc9760f3862fcdb2513968613\",\"0.63.1\":\"sha256:fba76b9dcbb60cfa8f2071e3fc3fa120fe4b1c09719cff29d5ff9d7f426edc3e\",\"0.64.1\":\"sha256:104e8d0e75a70082571e5912c4e960d2540e773ec708958d9392cab23a6e695e\",\"0.65.0\":\"sha256:59957a058c4b93918a40c77a151fda8bc7aebc2007608d848da49dfd5ba18771\",\"0.65.1\":\"sha256:03104ae8eecaa1134272302fbd4b19c3be053b62324961ee29e6faaade070f1e\",\"0.66.0\":\"sha256:7db5d1ca7810f9d76dc7a2220d1795963bc2903f22ac4c5c470383f38e849909\",\"0.66.1\":\"sha256:5dbe0e0cfb38c8538cc9dd2aadc9f13fcc337c0d0a652ba9cac5569930b4b6f8\",\"0.66.2\":\"sha256:a875b8002b4bcff53640a5a609a46ed6f5e638ee923dfbd67765ebf59bd9bf89\",\"0.66.3\":\"sha256:d3a10692235cc9f992a2c9e44a6c458dc60c6cc2d5123283f22e601c1630aa90\",\"0.67.0\":\"sha256:9379df0814b1f145f8947bd2b6e355254c4b7f6621b421f0e4d7a5dcc619cd76\",\"0.67.1\":\"sha256:10f4fc9685053816048d2d40c6dcb486abbb5d4f7def3101ae887598c0a87bd7\",\"0.67.2\":\"sha256:454e94bbc58a44edf760c69d69d3e2cbc4a355b90b5adda2dcc28069213fb442\",\"0.67.3\":\"sha256:8447678a05189d443fdb085f4fc3c843d6ef8f4cbaf170f8895003b260bc6189\",\"0.68.0\":\"sha256:8909878fcabae56f1736cea81548019447260d599f2450becc3258ab84791259\",\"0.68.1\":\"sha256:1817be5446c975a306e404d6b605eafc45dbe6512a64d25b80d72f458fa4664a\",\"0.68.2\":\"sha256:93bc3993a31b39f3c97ba7d9113cacf2bfc944beff29c4e366934f8f16ea086e\"}; $exists(newDigest) and ($exists($lookup($m, newValue)) ? $lookup($m, newValue) != newDigest : true))"
       ],
       "matchPackageNames": [
         "ghcr.io/victoriametrics/helm-charts/victoria-metrics-operator"
@@ -836,7 +836,7 @@
     },
     {
       "allowedVersions": "/^(0\\.1\\.13|0\\.1\\.12|0\\.1\\.11|0\\.1\\.10|0\\.1\\.9|0\\.1\\.8|0\\.1\\.7|0\\.1\\.6|0\\.1\\.5|0\\.1\\.4|0\\.1\\.3|0\\.1\\.2|0\\.1\\.1|0\\.1\\.0|0\\.0\\.9|0\\.0\\.8|0\\.0\\.7|0\\.0\\.6|0\\.0\\.5|0\\.0\\.4|0\\.0\\.3|0\\.0\\.2|0\\.0\\.1)$/",
-      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-traces-single tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-traces-single tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -845,7 +845,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-traces-single rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/victoriametrics/helm-charts/victoria-traces-single rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -865,7 +865,7 @@
     },
     {
       "allowedVersions": "/^(v1\\.11\\.0|1\\.11\\.0|latest|v1\\.10\\.0|1\\.10\\.0|v1\\.9\\.0|1\\.9\\.0)$/",
-      "description": "image-age: ghcr.io/victoriametrics/mcp-victorialogs tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/victoriametrics/mcp-victorialogs tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -874,7 +874,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/victoriametrics/mcp-victorialogs rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/victoriametrics/mcp-victorialogs rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -894,7 +894,7 @@
     },
     {
       "allowedVersions": "/^(v1\\.22\\.0|1\\.22\\.0|latest|v1\\.21\\.0|1\\.21\\.0|v1\\.20\\.2|1\\.20\\.2|v1\\.20\\.1|1\\.20\\.1|v1\\.20\\.0|1\\.20\\.0|v1\\.19\\.0|1\\.19\\.0)$/",
-      "description": "image-age: ghcr.io/victoriametrics/mcp-victoriametrics tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/victoriametrics/mcp-victoriametrics tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -903,7 +903,7 @@
       ]
     },
     {
-      "description": "image-age: ghcr.io/victoriametrics/mcp-victoriametrics rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: ghcr.io/victoriametrics/mcp-victoriametrics rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -923,7 +923,7 @@
     },
     {
       "allowedVersions": "/^(3\\.0\\.14-ubuntu24\\.04|3\\.0-ubuntu24\\.04|3\\.0-noble|3\\.0\\.14-noble|noble|ubuntu24\\.04|3-ubuntu24\\.04|3-noble|4\\.0\\.11-alpine3\\.23|4\\.0\\.11-alpine|4\\.0-alpine3\\.23|3\\.0\\.14-ubuntu22\\.04|4-alpine|alpine|4\\.0-alpine|alpine3\\.23|4-alpine3\\.23|ubuntu22\\.04|jammy|3-ubuntu22\\.04|3\\.0-ubuntu22\\.04|3-jammy|3\\.0-jammy|3\\.0\\.14-jammy|4-alpine3\\.22|4\\.0-alpine3\\.22|4\\.0\\.11-alpine3\\.22|alpine3\\.22|3\\.0-resolute|3\\.0\\.14-resolute|3\\.0-ubuntu26\\.04|3\\.0\\.14-ubuntu|3\\.0\\.14-ubuntu26\\.04|3-ubuntu26\\.04|ubuntu|ubuntu26\\.04|resolute|3-ubuntu|3-resolute|3\\.0-ubuntu|2\\.2\\.7-trixie|2\\.2\\.7-debian13|latest|debian|debian13|trixie|2|2-debian|2-debian13|2-trixie)$/",
-      "description": "image-age: mcr.microsoft.com/devcontainers/base tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: mcr.microsoft.com/devcontainers/base tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -932,7 +932,7 @@
       ]
     },
     {
-      "description": "image-age: mcr.microsoft.com/devcontainers/base rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: mcr.microsoft.com/devcontainers/base rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -952,7 +952,7 @@
     },
     {
       "allowedVersions": "/^(10\\.0\\.15-windowsservercore-ltsc2025|10\\.0-nanoserver-ltsc2022|10\\.0-windowsservercore-ltsc2025|10\\.0-windowsservercore-ltsc2022|8\\.0\\.34-noble-chiseled|9\\.0\\.23-noble-chiseled|8\\.0\\.33-noble-chiseled|10\\.0\\.14-noble-chiseled|9\\.0\\.22-noble-chiseled|8\\.0\\.32-noble-chiseled|10\\.0\\.13-noble-chiseled|9\\.0\\.21-noble-chiseled|9\\.0\\.20-noble-chiseled|10\\.0\\.12-noble-chiseled|8\\.0\\.31-noble-chiseled|8\\.0\\.30-noble-chiseled|10\\.0\\.11-noble-chiseled|9\\.0\\.19-noble-chiseled|10\\.0\\.10-noble-chiseled|9\\.0\\.18-noble-chiseled|8\\.0\\.29-noble-chiseled|9\\.0\\.17-noble-chiseled|8\\.0\\.28-noble-chiseled|10\\.0\\.9-noble-chiseled|10\\.0\\.8-noble-chiseled|9\\.0\\.16-noble-chiseled|8\\.0\\.27-noble-chiseled|10\\.0\\.7-noble-chiseled|8\\.0\\.26-noble-chiseled|9\\.0\\.15-noble-chiseled|10\\.0\\.6-noble-chiseled|9\\.0\\.14-noble-chiseled|8\\.0\\.25-noble-chiseled|10\\.0\\.5-noble-chiseled|10\\.0\\.4-noble-chiseled|8\\.0\\.24-noble-chiseled|10\\.0\\.3-noble-chiseled|9\\.0\\.13-noble-chiseled|9\\.0\\.12-noble-chiseled|8\\.0\\.23-noble-chiseled|10\\.0\\.2-noble-chiseled|8\\.0\\.22-noble-chiseled|9\\.0\\.11-noble-chiseled|10\\.0\\.1-noble-chiseled|10\\.0\\.0-noble-chiseled|8\\.0\\.21-noble-chiseled|9\\.0\\.10-noble-chiseled|8\\.0\\.20-noble-chiseled|9\\.0\\.9-noble-chiseled|9\\.0\\.8-noble-chiseled|8\\.0\\.19-noble-chiseled|8\\.0\\.18-noble-chiseled|9\\.0\\.7-noble-chiseled|8\\.0\\.17-noble-chiseled)$/",
-      "description": "image-age: mcr.microsoft.com/dotnet/aspnet tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: mcr.microsoft.com/dotnet/aspnet tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -961,7 +961,7 @@
       ]
     },
     {
-      "description": "image-age: mcr.microsoft.com/dotnet/aspnet rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: mcr.microsoft.com/dotnet/aspnet rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -981,7 +981,7 @@
     },
     {
       "allowedVersions": "/^(9\\.0\\.321-noble|8\\.0\\.428-noble|10\\.0\\.403-noble|9\\.0\\.320-noble|8\\.0\\.427-noble|8\\.0\\.426-noble|10\\.0\\.402-noble|9\\.0\\.319-noble|9\\.0\\.318-noble|8\\.0\\.425-noble|10\\.0\\.401-noble|8\\.0\\.424-noble|10\\.0\\.400-noble|9\\.0\\.317-noble|9\\.0\\.316-noble|10\\.0\\.302-noble|8\\.0\\.423-noble|9\\.0\\.315-noble|8\\.0\\.422-noble|10\\.0\\.301-noble|8\\.0\\.421-noble|9\\.0\\.314-noble|10\\.0\\.300-noble|10\\.0\\.203-noble|10\\.0\\.202-noble|9\\.0\\.313-noble|8\\.0\\.420-noble|8\\.0\\.419-noble|9\\.0\\.312-noble|10\\.0\\.201-noble|10\\.0\\.200-noble|10\\.0\\.103-noble|8\\.0\\.418-noble|9\\.0\\.311-noble|8\\.0\\.417-noble|10\\.0\\.102-noble|9\\.0\\.310-noble|9\\.0\\.309-noble|8\\.0\\.416-noble|9\\.0\\.308-noble|10\\.0\\.101-noble|9\\.0\\.307-noble|10\\.0\\.100-noble|8\\.0\\.415-noble|9\\.0\\.306-noble|8\\.0\\.414-noble|9\\.0\\.305-noble|8\\.0\\.413-noble|9\\.0\\.304-noble)$/",
-      "description": "image-age: mcr.microsoft.com/dotnet/sdk tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: mcr.microsoft.com/dotnet/sdk tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -990,7 +990,7 @@
       ]
     },
     {
-      "description": "image-age: mcr.microsoft.com/dotnet/sdk rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: mcr.microsoft.com/dotnet/sdk rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -1010,7 +1010,7 @@
     },
     {
       "allowedVersions": "/^(2\\.2\\.362|latest|2\\.2\\.361|2\\.2\\.360|2\\.2\\.359|2\\.2\\.358|2\\.2\\.357|2\\.2\\.356|2\\.2\\.355|2\\.2\\.354|2\\.2\\.353|2\\.2\\.352|2\\.2\\.351|2\\.2\\.350|2\\.2\\.4|2\\.2\\.35|2\\.2\\.34|2\\.2\\.33|2\\.2\\.32|2\\.2\\.31|2\\.2\\.30|2\\.2\\.29|2\\.2\\.28|2\\.2\\.27|2\\.2\\.26|2\\.2\\.25|2\\.2\\.24|2\\.2\\.23|2\\.2\\.22|2\\.2\\.21|2\\.2\\.2|2\\.2\\.1|2\\.2\\.0|2\\.1\\.0|2\\.0\\.3|2\\.0\\.2|2\\.0\\.1|2\\.0\\.0|2\\.0\\.0-rc1|v0\\.3|v2-latest|1\\.11\\.0|1\\.10\\.0|1\\.9\\.0|v0\\.3s|v0\\.2|latest-dev)$/",
-      "description": "image-age: mcr.microsoft.com/presidio-analyzer tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: mcr.microsoft.com/presidio-analyzer tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -1019,7 +1019,7 @@
       ]
     },
     {
-      "description": "image-age: mcr.microsoft.com/presidio-analyzer rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: mcr.microsoft.com/presidio-analyzer rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -1039,7 +1039,7 @@
     },
     {
       "allowedVersions": "/^(latest|2\\.2\\.362|2\\.2\\.361|2\\.2\\.360|2\\.2\\.359|2\\.2\\.358|2\\.2\\.357|2\\.2\\.356|2\\.2\\.355|2\\.2\\.354|2\\.2\\.353|2\\.2\\.352|2\\.2\\.351|2\\.2\\.350|2\\.2\\.4|2\\.2\\.35|2\\.2\\.34|2\\.2\\.33|2\\.2\\.32|2\\.2\\.31|2\\.2\\.30|2\\.2\\.29|2\\.2\\.28|2\\.2\\.27|2\\.2\\.26|2\\.2\\.25|2\\.2\\.24|2\\.2\\.23|2\\.2\\.22|2\\.2\\.21|2\\.2\\.2|2\\.2\\.1|2\\.2\\.0|2\\.1\\.0|2\\.0\\.3|2\\.0\\.2|2\\.0\\.1|2\\.0\\.0|2\\.0\\.0-rc1|v0\\.3|v2-latest|1\\.11\\.0|1\\.10\\.0|1\\.9\\.0|v0\\.3s|v0\\.2|latest-dev)$/",
-      "description": "image-age: mcr.microsoft.com/presidio-anonymizer tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: mcr.microsoft.com/presidio-anonymizer tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -1048,7 +1048,7 @@
       ]
     },
     {
-      "description": "image-age: mcr.microsoft.com/presidio-anonymizer rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: mcr.microsoft.com/presidio-anonymizer rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -1068,7 +1068,7 @@
     },
     {
       "allowedVersions": "/^(v20\\.2\\.5-20261028|v20\\.2\\.5|v20\\.2|v20|v21\\.2\\.0-20261027|v21\\.2\\.0|v21\\.2|v21|v21\\.1\\.2-20261009|v21\\.1\\.2|v21\\.1|v19\\.2\\.7-20261009|v19\\.2\\.7|v19\\.2|v19|v21\\.1\\.1-20260924|v21\\.1\\.1|v20\\.2\\.4-20260818|v20\\.2\\.4|v19\\.2\\.6-20260818|v19\\.2\\.6|v20\\.2\\.3-20260804|v20\\.2\\.3|v21\\.1\\.0-20260717|v21\\.1\\.0|v19\\.2\\.5-20260709|v19\\.2\\.5|reef-bkp-disk-replacement|v20\\.2\\.2-20260616|v20\\.2\\.2|v19\\.2\\.4-20260528|v19\\.2\\.4|v20\\.2\\.1-20260402|v20\\.2\\.1|v18\\.2\\.8-20260313|v18\\.2\\.8|v18\\.2|v18|v20\\.2\\.0-20260312|v20\\.2\\.0-20251104|v20\\.2\\.0|v20\\.1\\.1-20251003|v20\\.1\\.1|v20\\.1|v20\\.1\\.0-20250905|v20\\.1\\.0|v19\\.2\\.3-20250717|v19\\.2\\.3|v18\\.2\\.7-20250507|v18\\.2\\.7|v18\\.2\\.6|v18\\.2\\.5|v19\\.2\\.2|v19\\.2\\.1|v17\\.2\\.8|v19\\.2\\.0|v19\\.1\\.1|v18\\.2\\.4|v19\\.1\\.0|v18\\.2\\.2|v17\\.2\\.7|v16\\.2\\.15)$/",
-      "description": "image-age: quay.io/ceph/ceph tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: quay.io/ceph/ceph tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -1077,7 +1077,7 @@
       ]
     },
     {
-      "description": "image-age: quay.io/ceph/ceph rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: quay.io/ceph/ceph rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -1097,7 +1097,7 @@
     },
     {
       "allowedVersions": "/^(v0\\.15\\.1|v0\\.15\\.0|v0\\.14\\.0|v0\\.13\\.0|v0\\.12\\.0|v0\\.11\\.0|v0\\.10\\.0|v0\\.9\\.1|v0\\.9\\.0|v0\\.8\\.0|v0\\.7\\.0|v0\\.6\\.0|v0\\.5\\.0|v0\\.4\\.0|v0\\.3\\.0|v0\\.2\\.1|v0\\.2\\.0|v0\\.1\\.1|v0\\.1\\.0)$/",
-      "description": "image-age: quay.io/csiaddons/k8s-controller tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: quay.io/csiaddons/k8s-controller tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -1106,7 +1106,7 @@
       ]
     },
     {
-      "description": "image-age: quay.io/csiaddons/k8s-controller rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: quay.io/csiaddons/k8s-controller rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -1126,7 +1126,7 @@
     },
     {
       "allowedVersions": "/^(v0\\.15\\.1|v0\\.15\\.0|v0\\.14\\.0|v0\\.13\\.0|v0\\.12\\.0|v0\\.11\\.0|v0\\.10\\.0|v0\\.9\\.1|v0\\.9\\.0|v0\\.8\\.0|v0\\.7\\.0|v0\\.6\\.0|v0\\.5\\.0|v0\\.4\\.0|v0\\.3\\.0|v0\\.2\\.1|v0\\.2\\.0|v0\\.1\\.1|v0\\.1\\.0)$/",
-      "description": "image-age: quay.io/csiaddons/k8s-sidecar tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: quay.io/csiaddons/k8s-sidecar tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -1135,7 +1135,7 @@
       ]
     },
     {
-      "description": "image-age: quay.io/csiaddons/k8s-sidecar rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: quay.io/csiaddons/k8s-sidecar rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -1154,8 +1154,8 @@
       ]
     },
     {
-      "allowedVersions": "/^(v1\\.15\\.0|v1\\.14\\.7|v1\\.14\\.6|v1\\.14\\.4|v1\\.14\\.3|v1\\.14\\.2|v1\\.14\\.0|v1\\.14\\.1|v1\\.13\\.2|v1\\.13\\.1|v1\\.13\\.0|v1\\.12\\.4|v1\\.12\\.3|v1\\.12\\.2|v1\\.12\\.1|v1\\.12\\.0|v1\\.11\\.4|v1\\.11\\.3|v1\\.11\\.1|v1\\.11\\.0|v1\\.10\\.1|v1\\.9\\.4|v1\\.10\\.0|v1\\.8\\.5|v1\\.8\\.4|v1\\.8\\.3|v1\\.7\\.0|v1\\.9\\.3|v1\\.8\\.0|v1\\.7\\.1|v1\\.6\\.9|v1\\.8\\.6|v1\\.6\\.6|v1\\.6\\.7)$/",
-      "description": "image-age: registry.k8s.io/coredns/coredns tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "allowedVersions": "/^(v1\\.15\\.0|v1\\.14\\.7|v1\\.14\\.6|v1\\.14\\.4|v1\\.14\\.3|v1\\.14\\.2|v1\\.14\\.0|v1\\.14\\.1|v1\\.13\\.2|v1\\.13\\.1|v1\\.13\\.0|v1\\.12\\.4|v1\\.12\\.3|v1\\.12\\.2|v1\\.12\\.1|v1\\.12\\.0|v1\\.11\\.4|v1\\.11\\.3|v1\\.11\\.1|v1\\.11\\.0|v1\\.10\\.1|v1\\.9\\.4|v1\\.10\\.0|v1\\.9\\.3|v1\\.6\\.9|v1\\.7\\.1|v1\\.8\\.5|v1\\.8\\.0|v1\\.8\\.6|v1\\.8\\.3|v1\\.8\\.4|v1\\.6\\.7|v1\\.6\\.6|v1\\.7\\.0)$/",
+      "description": "image-age: registry.k8s.io/coredns/coredns tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -1164,7 +1164,7 @@
       ]
     },
     {
-      "description": "image-age: registry.k8s.io/coredns/coredns rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: registry.k8s.io/coredns/coredns rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -1183,8 +1183,8 @@
       ]
     },
     {
-      "allowedVersions": "/^(v8\\.7\\.1|v8\\.7\\.0|v8\\.6\\.0|v8\\.5\\.0|v8\\.4\\.0|v8\\.3\\.0|v8\\.2\\.1|v8\\.1\\.1|v8\\.2\\.0|v8\\.0\\.2|v8\\.1\\.0|v8\\.0\\.1|v8\\.0\\.0|v6\\.3\\.4|v7\\.0\\.2|v7\\.0\\.1|v7\\.0\\.0|v6\\.3\\.3|v6\\.3\\.2|v6\\.3\\.1|v6\\.2\\.3|v6\\.3\\.0|v6\\.2\\.2|v6\\.2\\.1|v6\\.2\\.0|v6\\.1\\.0|v6\\.0\\.1|v4\\.0\\.1|v1\\.2\\.2|v6\\.0\\.0|v1\\.1\\.0|v3\\.0\\.3|v2\\.1\\.4|v2\\.1\\.5|v5\\.0\\.0|v3\\.0\\.2|v3\\.0\\.1|v4\\.1\\.1|v4\\.2\\.0|v5\\.0\\.1|v4\\.2\\.1|v2\\.1\\.3|v4\\.1\\.0|v3\\.0\\.0|v2\\.1\\.2|v1\\.2\\.0|v4\\.0\\.0|v2\\.1\\.1|v2\\.0\\.1|v2\\.1\\.0)$/",
-      "description": "image-age: registry.k8s.io/sig-storage/csi-snapshotter tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "allowedVersions": "/^(v8\\.7\\.1|v8\\.7\\.0|v8\\.6\\.0|v8\\.5\\.0|v8\\.4\\.0|v8\\.3\\.0|v8\\.2\\.1|v8\\.1\\.1|v8\\.2\\.0|v8\\.0\\.2|v8\\.1\\.0|v8\\.0\\.1|v8\\.0\\.0|v6\\.3\\.4|v7\\.0\\.2|v7\\.0\\.1|v7\\.0\\.0|v6\\.3\\.3|v6\\.3\\.2|v6\\.3\\.1|v6\\.2\\.3|v6\\.3\\.0|v6\\.2\\.2|v6\\.2\\.1|v6\\.2\\.0|v6\\.1\\.0|v3\\.0\\.0|v4\\.2\\.0|v5\\.0\\.0|v6\\.0\\.1|v4\\.1\\.1|v2\\.1\\.4|v1\\.2\\.2|v4\\.2\\.1|v4\\.1\\.0|v4\\.0\\.0|v3\\.0\\.1|v3\\.0\\.2|v4\\.0\\.1|v1\\.2\\.0|v5\\.0\\.1|v3\\.0\\.3|v2\\.1\\.1|v2\\.0\\.1|v6\\.0\\.0|v2\\.1\\.5|v2\\.1\\.3|v1\\.1\\.0|v2\\.1\\.2|v2\\.1\\.0)$/",
+      "description": "image-age: registry.k8s.io/sig-storage/csi-snapshotter tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -1193,7 +1193,7 @@
       ]
     },
     {
-      "description": "image-age: registry.k8s.io/sig-storage/csi-snapshotter rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: registry.k8s.io/sig-storage/csi-snapshotter rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -1212,8 +1212,8 @@
       ]
     },
     {
-      "allowedVersions": "/^(v8\\.7\\.1|v8\\.7\\.0|v8\\.6\\.0|v8\\.5\\.0|v8\\.4\\.0|v8\\.3\\.0|v8\\.2\\.1|v8\\.1\\.1|v8\\.2\\.0|v8\\.0\\.2|v8\\.1\\.0|v8\\.0\\.1|v8\\.0\\.0|v6\\.3\\.4|v7\\.0\\.2|v7\\.0\\.1|v7\\.0\\.0|v6\\.3\\.3|v6\\.3\\.2|v6\\.2\\.3|v6\\.3\\.1|v6\\.3\\.0|v6\\.2\\.2|v6\\.2\\.1|v6\\.2\\.0|v6\\.1\\.0|v5\\.0\\.0|v4\\.0\\.1|v3\\.0\\.1|v2\\.1\\.3|v2\\.1\\.2|v6\\.0\\.0|v3\\.0\\.0|v2\\.1\\.4|v3\\.0\\.2|v5\\.0\\.1|v4\\.1\\.1|v4\\.0\\.0|v4\\.1\\.0|v4\\.2\\.0|v4\\.2\\.1|v3\\.0\\.3|v6\\.0\\.1|v2\\.1\\.1|v2\\.1\\.5)$/",
-      "description": "image-age: registry.k8s.io/sig-storage/snapshot-controller tags built at least 7 days ago, dated 2026-12-04T08:07:16Z",
+      "allowedVersions": "/^(v8\\.7\\.1|v8\\.7\\.0|v8\\.6\\.0|v8\\.5\\.0|v8\\.4\\.0|v8\\.3\\.0|v8\\.2\\.1|v8\\.1\\.1|v8\\.2\\.0|v8\\.0\\.2|v8\\.1\\.0|v8\\.0\\.1|v8\\.0\\.0|v7\\.0\\.2|v6\\.3\\.4|v7\\.0\\.1|v7\\.0\\.0|v6\\.3\\.3|v6\\.3\\.2|v6\\.2\\.3|v6\\.3\\.1|v6\\.3\\.0|v6\\.2\\.2|v6\\.2\\.1|v6\\.2\\.0|v6\\.1\\.0|v3\\.0\\.1|v3\\.0\\.0|v5\\.0\\.0|v4\\.1\\.1|v2\\.1\\.4|v4\\.2\\.1|v4\\.0\\.0|v3\\.0\\.3|v2\\.1\\.3|v2\\.1\\.5|v6\\.0\\.0|v3\\.0\\.2|v6\\.0\\.1|v4\\.0\\.1|v5\\.0\\.1|v4\\.1\\.0|v2\\.1\\.1|v4\\.2\\.0|v2\\.1\\.2)$/",
+      "description": "image-age: registry.k8s.io/sig-storage/snapshot-controller tags built at least 7 days ago, dated 2026-12-04T21:03:52Z",
       "matchDatasources": [
         "docker"
       ],
@@ -1222,7 +1222,7 @@
       ]
     },
     {
-      "description": "image-age: registry.k8s.io/sig-storage/snapshot-controller rebuilds younger than 7 days wait, dated 2026-12-04T08:07:16Z",
+      "description": "image-age: registry.k8s.io/sig-storage/snapshot-controller rebuilds younger than 7 days wait, dated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -1241,7 +1241,7 @@
       ]
     },
     {
-      "description": "image-age: registry image not yet dated, picked up on its next run, 2026-12-04T08:07:16Z",
+      "description": "image-age: registry image not yet dated, picked up on its next run, 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
@@ -1316,13 +1316,13 @@
       ]
     },
     {
-      "description": "image-age: data older than 36h, see the image-age workflow in repo-operator, generated 2026-12-04T08:07:16Z",
+      "description": "image-age: data older than 36h, see the image-age workflow in repo-operator, generated 2026-12-04T21:03:52Z",
       "enabled": false,
       "matchDatasources": [
         "docker"
       ],
       "matchJsonata": [
-        "$toMillis($now()) > 1796501236000"
+        "$toMillis($now()) > 1796547832000"
       ],
       "matchPackageNames": [
         "/^[^/]+\\.[^/]+\\//",
