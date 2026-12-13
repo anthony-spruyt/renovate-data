@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:45:20Z",
+  "generatedAt": "2026-12-13T22:00:35Z",
   "inventory": {
     "failedRepos": [],
     "images": {
@@ -177,13 +177,13 @@
       "ghcr.io/gohugoio/hugo": {
         "pins": [
           {
-            "digest": "sha256:e9236ddd7ab95f459dc967b81cfb4959ce95a96fd1752eed7ed47d13ce27e468",
+            "digest": "sha256:1c89f0304273b880e31c912a3bdadd2654d9cd2bbcb1de1b9c53381bb1c8034a",
             "repo": "anthony-spruyt/blog",
-            "tag": "v0.171.0"
+            "tag": "v0.171.1"
           }
         ],
         "tags": [
-          "v0.171.0"
+          "v0.171.1"
         ]
       },
       "ghcr.io/home-operations/drm-exporter": {
@@ -528,6 +528,12 @@
       },
       {
         "digest": "sha256:4c2cd1dee442c9a99924a378c7c126fac8fef14771579ef567c3f2bdd7a5122a",
+        "firstSeen": 1797199235,
+        "pushedAt": 1795381810,
+        "tag": "33072e7a2364b72d7f0eca96cc7486876bca1a80"
+      },
+      {
+        "digest": "sha256:4c2cd1dee442c9a99924a378c7c126fac8fef14771579ef567c3f2bdd7a5122a",
         "firstSeen": 1796181070,
         "pushedAt": 1795381810,
         "tag": "4112abb8336a8ce64fc6fb4719232ff45e4028c7"
@@ -588,6 +594,12 @@
       },
       {
         "digest": "sha256:a97e59debfbb00f104068c1de7d9c6d4163abc117d437d97797ba31b14e9ce9f",
+        "firstSeen": 1797199235,
+        "pushedAt": 1795381810,
+        "tag": "debug-33072e7a2364b72d7f0eca96cc7486876bca1a80"
+      },
+      {
+        "digest": "sha256:a97e59debfbb00f104068c1de7d9c6d4163abc117d437d97797ba31b14e9ce9f",
         "firstSeen": 1796181070,
         "pushedAt": 1795381810,
         "tag": "debug-4112abb8336a8ce64fc6fb4719232ff45e4028c7"
@@ -639,6 +651,12 @@
         "firstSeen": 1795420654,
         "pushedAt": 1795381809,
         "tag": "riscv64-130048d94000cec18d16cc44cc561e1e81052304"
+      },
+      {
+        "digest": "sha256:2f33c8c531739ebec6c39b0d652638c7f238cfac0f9638eede485b08f5beca79",
+        "firstSeen": 1797199235,
+        "pushedAt": 1795381809,
+        "tag": "riscv64-33072e7a2364b72d7f0eca96cc7486876bca1a80"
       },
       {
         "digest": "sha256:2f33c8c531739ebec6c39b0d652638c7f238cfac0f9638eede485b08f5beca79",
@@ -696,6 +714,12 @@
       },
       {
         "digest": "sha256:3e7f48d714a3298b4df1a69fbc8809dd6fadd16c306838862fffc2895b168158",
+        "firstSeen": 1797199235,
+        "pushedAt": 1795381809,
+        "tag": "debug-nonroot-33072e7a2364b72d7f0eca96cc7486876bca1a80"
+      },
+      {
+        "digest": "sha256:3e7f48d714a3298b4df1a69fbc8809dd6fadd16c306838862fffc2895b168158",
         "firstSeen": 1796181070,
         "pushedAt": 1795381809,
         "tag": "debug-nonroot-4112abb8336a8ce64fc6fb4719232ff45e4028c7"
@@ -750,6 +774,12 @@
       },
       {
         "digest": "sha256:85bf22e23ae5e437aedb1e34ce55fceb6c1ca778855cbf9d43159f3dc941a17f",
+        "firstSeen": 1797199235,
+        "pushedAt": 1795381809,
+        "tag": "debug-riscv64-33072e7a2364b72d7f0eca96cc7486876bca1a80"
+      },
+      {
+        "digest": "sha256:85bf22e23ae5e437aedb1e34ce55fceb6c1ca778855cbf9d43159f3dc941a17f",
         "firstSeen": 1796181070,
         "pushedAt": 1795381809,
         "tag": "debug-riscv64-4112abb8336a8ce64fc6fb4719232ff45e4028c7"
@@ -795,30 +825,6 @@
         "firstSeen": 1795420654,
         "pushedAt": 1795381809,
         "tag": "nonroot"
-      },
-      {
-        "digest": "sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5",
-        "firstSeen": 1795420654,
-        "pushedAt": 1795381809,
-        "tag": "nonroot-130048d94000cec18d16cc44cc561e1e81052304"
-      },
-      {
-        "digest": "sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5",
-        "firstSeen": 1796181070,
-        "pushedAt": 1795381809,
-        "tag": "nonroot-4112abb8336a8ce64fc6fb4719232ff45e4028c7"
-      },
-      {
-        "digest": "sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5",
-        "firstSeen": 1796543675,
-        "pushedAt": 1795381809,
-        "tag": "nonroot-46c3064b64e48915addf208e3d9085f70d17b6e4"
-      },
-      {
-        "digest": "sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5",
-        "firstSeen": 1796873159,
-        "pushedAt": 1795381809,
-        "tag": "nonroot-4c2aa745f85b8eeaf84effdc34d9d065a3f04fc2"
       }
     ],
     "ghcr.io/berriai/litellm-non_root": [
@@ -5193,9 +5199,9 @@
     ],
     "ghcr.io/home-operations/drm-exporter": [
       {
-        "digest": "sha256:ab2cb1f8a27f9d20aff0fb658ca73d39f3d618e2ff898700a6828431bde03c8b",
-        "firstSeen": 1797002952,
-        "pushedAt": 1796954026,
+        "digest": "sha256:f9f68cdb2730e68e65095281b37cc6cb8fa7a3f2f1ccaf6b13ab6a944220d57e",
+        "firstSeen": 1797199235,
+        "pushedAt": 1797149752,
         "tag": "main"
       },
       {
@@ -7065,16 +7071,58 @@
     ],
     "ghcr.io/sirkirby/unifi-network-mcp": [
       {
-        "digest": "sha256:e0f10a600722143addb10d77e142e0e845b6e88042d28e18f78ba9ec2a5082a3",
-        "firstSeen": 1797069018,
-        "pushedAt": 1797018782,
-        "tag": "sha-ebf39e9"
+        "digest": "sha256:b2631358378c10f7c11a04d833257ca160c2dda6607585dbe2ffd9bea9ddb5fc",
+        "firstSeen": 1797199235,
+        "pushedAt": 1797195196,
+        "tag": "0.58.0"
+      },
+      {
+        "digest": "sha256:b2631358378c10f7c11a04d833257ca160c2dda6607585dbe2ffd9bea9ddb5fc",
+        "firstSeen": 1797199235,
+        "pushedAt": 1797195196,
+        "tag": "latest"
+      },
+      {
+        "digest": "sha256:b094b6dfae7c4c6a19d6dfacadcbe8a38b8f6a49d757d76de917a6ed7c910de1",
+        "firstSeen": 1797199235,
+        "pushedAt": 1797195089,
+        "tag": "sha-1250968"
+      },
+      {
+        "digest": "sha256:b094b6dfae7c4c6a19d6dfacadcbe8a38b8f6a49d757d76de917a6ed7c910de1",
+        "firstSeen": 1797199235,
+        "pushedAt": 1797195089,
+        "tag": "main"
+      },
+      {
+        "digest": "sha256:24f701a18a0a0d2a864f2120121d6aae5359b4d9c66907bf83bbf0eb283ea3f2",
+        "firstSeen": 1797199235,
+        "pushedAt": 1797195004,
+        "tag": "sha-7e86e50"
+      },
+      {
+        "digest": "sha256:90379ec59a98a9a694776c1ed781477eedc12e2038bdc007faaaa8ce95fe0a0a",
+        "firstSeen": 1797199235,
+        "pushedAt": 1797193228,
+        "tag": "sha-9da53dd"
+      },
+      {
+        "digest": "sha256:494b6910b4fb1a4623069ddaaee8e79474f3d76c80c0cdc924fe8ed69d140c3b",
+        "firstSeen": 1797199235,
+        "pushedAt": 1797191945,
+        "tag": "sha-a86bc90"
+      },
+      {
+        "digest": "sha256:4c7ec67ddc3933fd0973be2ac636dce36839365f7585990d15450eb19c6d2ada",
+        "firstSeen": 1797199235,
+        "pushedAt": 1797178913,
+        "tag": "sha-f65158f"
       },
       {
         "digest": "sha256:e0f10a600722143addb10d77e142e0e845b6e88042d28e18f78ba9ec2a5082a3",
         "firstSeen": 1797069018,
         "pushedAt": 1797018782,
-        "tag": "main"
+        "tag": "sha-ebf39e9"
       },
       {
         "digest": "sha256:6c245915fa121bc7e49f147e6b077a32135fda609f55d32de4c4b4b0f16b53ad",
@@ -7087,12 +7135,6 @@
         "firstSeen": 1797002952,
         "pushedAt": 1797001387,
         "tag": "0.57.4"
-      },
-      {
-        "digest": "sha256:9c3fa8652176954493dd608db90c7cb884f2f10a14b587a1116d2a0bd52e2923",
-        "firstSeen": 1797002952,
-        "pushedAt": 1797001387,
-        "tag": "latest"
       },
       {
         "digest": "sha256:5998188e1d924dd9fa67d7764eb9ac9eac9b6335e8412e4916c019cde61a4aa0",
