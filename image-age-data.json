@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:41:44Z",
+  "generatedAt": "2026-12-18T13:06:07Z",
   "inventory": {
     "failedRepos": [],
     "images": {
@@ -291,13 +291,13 @@
       "ghcr.io/sirkirby/unifi-network-mcp": {
         "pins": [
           {
-            "digest": "sha256:f4cf2ed0261680128f7af48901123d626c4da206ab3600c6260fd25cc206be7f",
+            "digest": "sha256:4cb0d7e1e5df3288f86d02afebf389850252d26e97e0bbf41666a7bec23265d1",
             "repo": "anthony-spruyt/spruyt-labs",
-            "tag": "0.55.2"
+            "tag": "0.57.2"
           }
         ],
         "tags": [
-          "0.55.2"
+          "0.57.2"
         ]
       },
       "ghcr.io/spegel-org/helm-charts/spegel": {
@@ -3467,24 +3467,6 @@
         "firstSeen": 1793853272,
         "pushedAt": 1784734342,
         "tag": "v0.55.0-1784734330"
-      },
-      {
-        "digest": "sha256:4325d960b2939766bd80a99acb7a8452e6f59ecf2a57ee77b8b1f23f87ed5e5a",
-        "firstSeen": 1793853272,
-        "pushedAt": 1783953114,
-        "tag": "v0.55.0"
-      },
-      {
-        "digest": "sha256:7c2e75fa9b418da7c5f7f82d98f737acab85bf13a9163813cf5e5df53a825b0f",
-        "firstSeen": 1793853272,
-        "pushedAt": 1783691373,
-        "tag": "v0.54.1-1783691352"
-      },
-      {
-        "digest": "sha256:8353f6345c3f3324caea927017a446b82cdb870ed9dae56dea876e2a09578ed6",
-        "firstSeen": 1793853272,
-        "pushedAt": 1783510079,
-        "tag": "v0.54.1"
       }
     ],
     "ghcr.io/coredns/charts/coredns": [
@@ -5741,9 +5723,9 @@
     ],
     "ghcr.io/oxsecurity/megalinter-ci_light": [
       {
-        "digest": "sha256:b56bc1fe289939e896dc0c54abfa18a7b856eff0084cffd68af8580d9efb0db3",
-        "firstSeen": 1797455912,
-        "pushedAt": 1797417519,
+        "digest": "sha256:2f20af9a68aaa574dd8e1d162dc5a2099a4ead33f0119901af59d2dc5552604e",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797587860,
         "tag": "beta"
       },
       {
@@ -5845,9 +5827,9 @@
     ],
     "ghcr.io/oxsecurity/megalinter-go": [
       {
-        "digest": "sha256:e7ea63274c345971afd413c4a60114ffee8d3cdfcf72fe97580e670082c42b6e",
-        "firstSeen": 1797455912,
-        "pushedAt": 1797417561,
+        "digest": "sha256:884dbe0a7af1ae9fe6ca26ec566b356d1e4a3f7a4a143cad074c09765e38bbdd",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797587895,
         "tag": "beta"
       },
       {
@@ -8831,6 +8813,24 @@
     ],
     "ghcr.io/victoriametrics/mcp-victorialogs": [
       {
+        "digest": "sha256:ff1850217a3ce09f27a07497f1aea54306959f151c6020139368ec340d448fd8",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797591461,
+        "tag": "v1.12.0"
+      },
+      {
+        "digest": "sha256:ff1850217a3ce09f27a07497f1aea54306959f151c6020139368ec340d448fd8",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797591461,
+        "tag": "1.12.0"
+      },
+      {
+        "digest": "sha256:ff1850217a3ce09f27a07497f1aea54306959f151c6020139368ec340d448fd8",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797591461,
+        "tag": "latest"
+      },
+      {
         "digest": "sha256:0b3acd058159adc196ace66b2168895d4fbe6cb2ed75bbad49799863ac4dc56e",
         "firstSeen": 1795560057,
         "pushedAt": 1795522832,
@@ -8841,12 +8841,6 @@
         "firstSeen": 1795560057,
         "pushedAt": 1795522832,
         "tag": "1.11.0"
-      },
-      {
-        "digest": "sha256:0b3acd058159adc196ace66b2168895d4fbe6cb2ed75bbad49799863ac4dc56e",
-        "firstSeen": 1795560057,
-        "pushedAt": 1795522832,
-        "tag": "latest"
       },
       {
         "digest": "sha256:e4b1f38f708a5c99606395ba2de514eab6730ec67440f929c6e3b6f261945d4b",
@@ -8875,6 +8869,24 @@
     ],
     "ghcr.io/victoriametrics/mcp-victoriametrics": [
       {
+        "digest": "sha256:b3a829204e7e3e900b8c10adff8d956598ecced54d13ceb5a109638c046348cc",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797592493,
+        "tag": "v1.23.0"
+      },
+      {
+        "digest": "sha256:b3a829204e7e3e900b8c10adff8d956598ecced54d13ceb5a109638c046348cc",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797592493,
+        "tag": "1.23.0"
+      },
+      {
+        "digest": "sha256:b3a829204e7e3e900b8c10adff8d956598ecced54d13ceb5a109638c046348cc",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797592493,
+        "tag": "latest"
+      },
+      {
         "digest": "sha256:d304060eaf2e104e6c90e6b68c71a0cac668b7c6aa9fedaa5b35023eaabbaa99",
         "firstSeen": 1795560057,
         "pushedAt": 1795515844,
@@ -8885,12 +8897,6 @@
         "firstSeen": 1795560057,
         "pushedAt": 1795515844,
         "tag": "1.22.0"
-      },
-      {
-        "digest": "sha256:d304060eaf2e104e6c90e6b68c71a0cac668b7c6aa9fedaa5b35023eaabbaa99",
-        "firstSeen": 1795560057,
-        "pushedAt": 1795515844,
-        "tag": "latest"
       },
       {
         "digest": "sha256:c03d2a0160871d0870cf082c39c04046fb7951b3cd9ac459f4e1daebc1599e44",
@@ -9359,63 +9365,63 @@
     ],
     "mcr.microsoft.com/dotnet/aspnet": [
       {
-        "digest": "sha256:a1446d06d23a553dccb13e206cdf3db153da7235e692f50ae81616e16fafcf6a",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499379,
-        "tag": "10.0.16-noble-arm32v7"
-      },
-      {
-        "digest": "sha256:a84a78a01d38f9fe54058562a507c0fc24f9193625a4d3df124755a985d14d72",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499378,
-        "tag": "10.0"
-      },
-      {
-        "digest": "sha256:a84a78a01d38f9fe54058562a507c0fc24f9193625a4d3df124755a985d14d72",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499378,
-        "tag": "10.0.16-noble"
-      },
-      {
-        "digest": "sha256:8850e59268a8e50d507500e90c0963a81fb85373e00755c89c50aa0984e2adc5",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499377,
-        "tag": "10.0-noble-amd64"
-      },
-      {
-        "digest": "sha256:664dbe3618e4c5d8909851eac7c1852d6581df9205422c0e12838be97d2dcaac",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499377,
-        "tag": "10.0-noble-arm64v8"
-      },
-      {
-        "digest": "sha256:8850e59268a8e50d507500e90c0963a81fb85373e00755c89c50aa0984e2adc5",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499377,
+        "digest": "sha256:4244b023f263ba06f5bc03c57a18c7706b23113bd897ede5110ec30b3049625f",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585660,
         "tag": "10.0.16-noble-amd64"
       },
       {
-        "digest": "sha256:664dbe3618e4c5d8909851eac7c1852d6581df9205422c0e12838be97d2dcaac",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499377,
+        "digest": "sha256:4377197d028aa12b767ac26a94b416109fc4cdda7c1c7658c2f761b4754229c7",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585659,
         "tag": "10.0.16-noble-arm64v8"
       },
       {
-        "digest": "sha256:a1446d06d23a553dccb13e206cdf3db153da7235e692f50ae81616e16fafcf6a",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499376,
-        "tag": "10.0-noble-arm32v7"
+        "digest": "sha256:4244b023f263ba06f5bc03c57a18c7706b23113bd897ede5110ec30b3049625f",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585656,
+        "tag": "10.0-noble-amd64"
       },
       {
-        "digest": "sha256:a84a78a01d38f9fe54058562a507c0fc24f9193625a4d3df124755a985d14d72",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499369,
+        "digest": "sha256:48d998547a4ababd526e52f9d11420393ca8671648025978813ec7f46feae8b4",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585602,
+        "tag": "10.0"
+      },
+      {
+        "digest": "sha256:48d998547a4ababd526e52f9d11420393ca8671648025978813ec7f46feae8b4",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585602,
         "tag": "10.0.16"
       },
       {
-        "digest": "sha256:a84a78a01d38f9fe54058562a507c0fc24f9193625a4d3df124755a985d14d72",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499319,
+        "digest": "sha256:48d998547a4ababd526e52f9d11420393ca8671648025978813ec7f46feae8b4",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585602,
+        "tag": "10.0.16-noble"
+      },
+      {
+        "digest": "sha256:fb5a2db0edc66b378d6a16ba8e7297aef1b50ad2d5cab9af3bc521193e51d3c6",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585601,
+        "tag": "10.0-noble-arm32v7"
+      },
+      {
+        "digest": "sha256:4377197d028aa12b767ac26a94b416109fc4cdda7c1c7658c2f761b4754229c7",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585600,
+        "tag": "10.0-noble-arm64v8"
+      },
+      {
+        "digest": "sha256:fb5a2db0edc66b378d6a16ba8e7297aef1b50ad2d5cab9af3bc521193e51d3c6",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585600,
+        "tag": "10.0.16-noble-arm32v7"
+      },
+      {
+        "digest": "sha256:48d998547a4ababd526e52f9d11420393ca8671648025978813ec7f46feae8b4",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585597,
         "tag": "10.0-noble"
       },
       {
@@ -11455,112 +11461,112 @@
     ],
     "mcr.microsoft.com/dotnet/sdk": [
       {
-        "digest": "sha256:48c804ba986558a40924f3a4fbba2fc62fea7fc1eb4512acd664a218387d231e",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499440,
-        "tag": "10.0-noble-aot-amd64"
-      },
-      {
-        "digest": "sha256:bf38259177b2e290ddad534a42f8a338a2153fe83ad2ea8d6bfc574d7c563814",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499439,
-        "tag": "10.0-noble-arm64v8"
-      },
-      {
-        "digest": "sha256:9cd13a3712e8bd30a512962f7650f0091b37575d17e8d4592ac0c24d8b611035",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499439,
-        "tag": "10.0.405-noble-aot-arm64v8"
-      },
-      {
-        "digest": "sha256:d07e626992dba09b53fc84c602ac1d9df0a57b60fc5c32464712f1531d8ae561",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499438,
+        "digest": "sha256:a4f8ce15d176ff2a5a58ac2bab31d052544e0ccd3fa3c29dcd40f41cfd010c27",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585720,
         "tag": "10.0-noble-arm32v7"
       },
       {
-        "digest": "sha256:d07e626992dba09b53fc84c602ac1d9df0a57b60fc5c32464712f1531d8ae561",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499438,
+        "digest": "sha256:a4f8ce15d176ff2a5a58ac2bab31d052544e0ccd3fa3c29dcd40f41cfd010c27",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585718,
         "tag": "10.0.405-noble-arm32v7"
       },
       {
-        "digest": "sha256:bf38259177b2e290ddad534a42f8a338a2153fe83ad2ea8d6bfc574d7c563814",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499438,
-        "tag": "10.0.405-noble-arm64v8"
-      },
-      {
-        "digest": "sha256:48c804ba986558a40924f3a4fbba2fc62fea7fc1eb4512acd664a218387d231e",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499437,
-        "tag": "10.0.405-noble-aot-amd64"
-      },
-      {
-        "digest": "sha256:d97ec65b2aa644215bf7954983929c7df708af88ee8a96ca4e2cbfc76c7a627d",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499436,
-        "tag": "10.0-noble-amd64"
-      },
-      {
-        "digest": "sha256:d97ec65b2aa644215bf7954983929c7df708af88ee8a96ca4e2cbfc76c7a627d",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499436,
-        "tag": "10.0.405-noble-amd64"
-      },
-      {
-        "digest": "sha256:9cd13a3712e8bd30a512962f7650f0091b37575d17e8d4592ac0c24d8b611035",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499428,
-        "tag": "10.0-noble-aot-arm64v8"
-      },
-      {
-        "digest": "sha256:fa419f9d0c1a9f879d7170740932ecbd8b36724c792c9ab3a838db74e089038f",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499408,
-        "tag": "10.0-aot"
-      },
-      {
-        "digest": "sha256:1c547a334138af68cb39bc40ac7cb312d805818994691ac7bd4548340947a0fa",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499407,
-        "tag": "10.0-noble"
-      },
-      {
-        "digest": "sha256:fa419f9d0c1a9f879d7170740932ecbd8b36724c792c9ab3a838db74e089038f",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499407,
-        "tag": "10.0.405-aot"
-      },
-      {
-        "digest": "sha256:1c547a334138af68cb39bc40ac7cb312d805818994691ac7bd4548340947a0fa",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499407,
+        "digest": "sha256:75e4e163eab3277548a21815b44d3ac4aef3ecfd86150ab7543ba9074555dc2e",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585691,
         "tag": "10.0.405-noble"
       },
       {
-        "digest": "sha256:1c547a334138af68cb39bc40ac7cb312d805818994691ac7bd4548340947a0fa",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499406,
+        "digest": "sha256:75e4e163eab3277548a21815b44d3ac4aef3ecfd86150ab7543ba9074555dc2e",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585690,
+        "tag": "10.0-noble"
+      },
+      {
+        "digest": "sha256:75e4e163eab3277548a21815b44d3ac4aef3ecfd86150ab7543ba9074555dc2e",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585689,
         "tag": "10.0"
       },
       {
-        "digest": "sha256:fa419f9d0c1a9f879d7170740932ecbd8b36724c792c9ab3a838db74e089038f",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499406,
-        "tag": "10.0-noble-aot"
-      },
-      {
-        "digest": "sha256:1c547a334138af68cb39bc40ac7cb312d805818994691ac7bd4548340947a0fa",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499406,
+        "digest": "sha256:75e4e163eab3277548a21815b44d3ac4aef3ecfd86150ab7543ba9074555dc2e",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585689,
         "tag": "10.0.405"
       },
       {
-        "digest": "sha256:fa419f9d0c1a9f879d7170740932ecbd8b36724c792c9ab3a838db74e089038f",
-        "firstSeen": 1797514435,
-        "pushedAt": 1797499405,
+        "digest": "sha256:1c6b4ec43512817df1b889f3578e0cde7fa2ae820b833d5b13977625a8b788f0",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585662,
+        "tag": "10.0-noble-aot-arm64v8"
+      },
+      {
+        "digest": "sha256:efd4da49cac81404fcf4f22656aeccc810610d32f0a2044c75f503507ac2bebd",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585662,
         "tag": "10.0.405-noble-aot"
+      },
+      {
+        "digest": "sha256:efd4da49cac81404fcf4f22656aeccc810610d32f0a2044c75f503507ac2bebd",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585660,
+        "tag": "10.0-aot"
+      },
+      {
+        "digest": "sha256:75f6b5c5dc4aa317221f75509c519a8baf747f8969a2d3aa5623ffaa468fb6ef",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585660,
+        "tag": "10.0-noble-aot-amd64"
+      },
+      {
+        "digest": "sha256:efd4da49cac81404fcf4f22656aeccc810610d32f0a2044c75f503507ac2bebd",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585660,
+        "tag": "10.0.405-aot"
+      },
+      {
+        "digest": "sha256:1c6b4ec43512817df1b889f3578e0cde7fa2ae820b833d5b13977625a8b788f0",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585660,
+        "tag": "10.0.405-noble-aot-arm64v8"
+      },
+      {
+        "digest": "sha256:cfc63bfc6fbaab90db58e073df75f84b89b19fae78dcd685e4f4ab60a2de1e17",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585659,
+        "tag": "10.0-noble-amd64"
+      },
+      {
+        "digest": "sha256:cfc63bfc6fbaab90db58e073df75f84b89b19fae78dcd685e4f4ab60a2de1e17",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585659,
+        "tag": "10.0.405-noble-amd64"
+      },
+      {
+        "digest": "sha256:75f6b5c5dc4aa317221f75509c519a8baf747f8969a2d3aa5623ffaa468fb6ef",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585659,
+        "tag": "10.0.405-noble-aot-amd64"
+      },
+      {
+        "digest": "sha256:9f5d66cfaa7cdd994f7e5e38cc18472d4de1fad28b7885e8aa364e6a9df752da",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585656,
+        "tag": "10.0.405-noble-arm64v8"
+      },
+      {
+        "digest": "sha256:efd4da49cac81404fcf4f22656aeccc810610d32f0a2044c75f503507ac2bebd",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585651,
+        "tag": "10.0-noble-aot"
+      },
+      {
+        "digest": "sha256:9f5d66cfaa7cdd994f7e5e38cc18472d4de1fad28b7885e8aa364e6a9df752da",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797585611,
+        "tag": "10.0-noble-arm64v8"
       },
       {
         "digest": "sha256:c226e61e6acc7b0831b10ff14351585696e7f907e5553ab52fd8583487e9459b",
@@ -13635,9 +13641,9 @@
     ],
     "quay.io/csiaddons/k8s-controller": [
       {
-        "digest": "sha256:df7d2483a7c2a85f931e784c3642b8c4aa1fff1424508ff4874b14b06288a7c0",
-        "firstSeen": 1797344089,
-        "pushedAt": 1797311530,
+        "digest": "sha256:b9c7319647bac6c934c719f3263d5ddc2459cbce12321a9df7da4f368a02fcbd",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797594378,
         "tag": "latest"
       },
       {
@@ -13757,9 +13763,9 @@
     ],
     "quay.io/csiaddons/k8s-sidecar": [
       {
-        "digest": "sha256:e9dbd5b7999cbb131fd9292ce2e3c7a89c144cce41ab22fd62c168531b0e3657",
-        "firstSeen": 1797344089,
-        "pushedAt": 1797311581,
+        "digest": "sha256:d765c2717f88bdfa46fade3ec0a7735da7551a937fd10d0ffa52fb6be8136345",
+        "firstSeen": 1797599167,
+        "pushedAt": 1797594403,
         "tag": "latest"
       },
       {
