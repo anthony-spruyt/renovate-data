@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:01:13Z",
+  "generatedAt": "2026-12-25T06:35:11Z",
   "inventory": {
     "failedRepos": [],
     "images": {
@@ -129,13 +129,13 @@
       "ghcr.io/czlonkowski/n8n-mcp": {
         "pins": [
           {
-            "digest": "sha256:49625a01a19374adb79c14553e56d404bd22605bfccf3f4bc7128a0b841607a6",
+            "digest": "sha256:e7c6e7e0003e677353f72698af25b1c90828d1350d5b46ec7de6d0db104f8d5f",
             "repo": "anthony-spruyt/spruyt-labs",
-            "tag": "2.107.0"
+            "tag": "2.108.0"
           }
         ],
         "tags": [
-          "2.107.0"
+          "2.108.0"
         ]
       },
       "ghcr.io/data-privacy-stack/presidio-analyzer": {
@@ -829,6 +829,42 @@
     ],
     "ghcr.io/berriai/litellm": [
       {
+        "digest": "sha256:77a5829661ef3bcf03ba661ce9e59668ceaab6e1d1dc6dc52b14811209c43110",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798164428,
+        "tag": "1.115.1"
+      },
+      {
+        "digest": "sha256:77a5829661ef3bcf03ba661ce9e59668ceaab6e1d1dc6dc52b14811209c43110",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798164428,
+        "tag": "v1.115.1"
+      },
+      {
+        "digest": "sha256:77a5829661ef3bcf03ba661ce9e59668ceaab6e1d1dc6dc52b14811209c43110",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798164428,
+        "tag": "main-stable"
+      },
+      {
+        "digest": "sha256:77a5829661ef3bcf03ba661ce9e59668ceaab6e1d1dc6dc52b14811209c43110",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798164428,
+        "tag": "latest"
+      },
+      {
+        "digest": "sha256:7a0601d48a654c4712630e5aa91a3c1cf65194b5dbf9d91a29922e91a064021a",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798163511,
+        "tag": "1.114.3"
+      },
+      {
+        "digest": "sha256:7a0601d48a654c4712630e5aa91a3c1cf65194b5dbf9d91a29922e91a064021a",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798163511,
+        "tag": "v1.114.3"
+      },
+      {
         "digest": "sha256:131a01b2ca3ae85d279c5d99b5e97de4aceaee3167d15de8fd344baef80d3556",
         "firstSeen": 1798068002,
         "pushedAt": 1798067111,
@@ -911,18 +947,6 @@
         "firstSeen": 1798004496,
         "pushedAt": 1797976016,
         "tag": "v1.115.0"
-      },
-      {
-        "digest": "sha256:985c86adab944dc7d8dc88ff8a1b8d325c221b196c965ab1747f29eb5a33fc07",
-        "firstSeen": 1798004496,
-        "pushedAt": 1797976016,
-        "tag": "main-stable"
-      },
-      {
-        "digest": "sha256:985c86adab944dc7d8dc88ff8a1b8d325c221b196c965ab1747f29eb5a33fc07",
-        "firstSeen": 1798004496,
-        "pushedAt": 1797976016,
-        "tag": "latest"
       },
       {
         "digest": "sha256:bbd6a42197374609fba9da8ca2e4a48d96cae2c60662d94ecd4627fe3481bec3",
@@ -1273,18 +1297,6 @@
         "tag": "v1.113.2"
       },
       {
-        "digest": "sha256:54285b0f73689b1e1cc6788d9880d494a17e7460a962c84df94596f75d260cee",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796936245,
-        "tag": "1.115.0-dev.1"
-      },
-      {
-        "digest": "sha256:54285b0f73689b1e1cc6788d9880d494a17e7460a962c84df94596f75d260cee",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796936245,
-        "tag": "v1.115.0-dev.1"
-      },
-      {
         "digest": "sha256:0064d21a028c3a7f47bda5c662fd2a2c6913d6b234edf413eb851d3593e4b4b2",
         "firstSeen": 1798004496,
         "pushedAt": 1796875189,
@@ -1297,18 +1309,6 @@
         "tag": "v1.112.4"
       },
       {
-        "digest": "sha256:ee3566e14e0f26323b0359fbc36908720bc3e8df7d80d11c45ced8329cbc683d",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796865792,
-        "tag": "1.114.0-rc.1"
-      },
-      {
-        "digest": "sha256:ee3566e14e0f26323b0359fbc36908720bc3e8df7d80d11c45ced8329cbc683d",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796865792,
-        "tag": "v1.114.0-rc.1"
-      },
-      {
         "digest": "sha256:e66ca4822ce39747f4e27137370bc426d49432d5f0097ea23dfc4aafa4980aab",
         "firstSeen": 1798004496,
         "pushedAt": 1796856619,
@@ -1319,18 +1319,6 @@
         "firstSeen": 1798004496,
         "pushedAt": 1796856619,
         "tag": "v1.113.1"
-      },
-      {
-        "digest": "sha256:85a3d8a46a09c0126909266b827fe479c1278ef65e31d10df7075db575272ce8",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796849939,
-        "tag": "v1.108.29-lts"
-      },
-      {
-        "digest": "sha256:85a3d8a46a09c0126909266b827fe479c1278ef65e31d10df7075db575272ce8",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796849939,
-        "tag": "1.108.29-lts"
       },
       {
         "digest": "sha256:85a3d8a46a09c0126909266b827fe479c1278ef65e31d10df7075db575272ce8",
@@ -1403,54 +1391,6 @@
         "firstSeen": 1798004496,
         "pushedAt": 1796504500,
         "tag": "v1.108.26"
-      },
-      {
-        "digest": "sha256:3c608333c550304e7fbfa2bcfc0cb9d6a901bba99d9b797d0ea1e3dcb268ed6f",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796424112,
-        "tag": "1.112.2"
-      },
-      {
-        "digest": "sha256:3c608333c550304e7fbfa2bcfc0cb9d6a901bba99d9b797d0ea1e3dcb268ed6f",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796424112,
-        "tag": "v1.112.2"
-      },
-      {
-        "digest": "sha256:228ebe23d6fe92beb56769f790e9467e13f46f324432a5a00166f6e3adfe392b",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796421969,
-        "tag": "1.108.25"
-      },
-      {
-        "digest": "sha256:228ebe23d6fe92beb56769f790e9467e13f46f324432a5a00166f6e3adfe392b",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796421969,
-        "tag": "v1.108.25"
-      },
-      {
-        "digest": "sha256:5c844e51280f0d1a550d4e291beacf8fb275c3bf34992c9df4aad96b499fbfb1",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796329668,
-        "tag": "1.108.24"
-      },
-      {
-        "digest": "sha256:5c844e51280f0d1a550d4e291beacf8fb275c3bf34992c9df4aad96b499fbfb1",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796329668,
-        "tag": "v1.108.24"
-      },
-      {
-        "digest": "sha256:2a7674629d3fe9307c7906a2d72488de6a875e27228fbe0332756753ec4d24b2",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796247071,
-        "tag": "1.112.1"
-      },
-      {
-        "digest": "sha256:2a7674629d3fe9307c7906a2d72488de6a875e27228fbe0332756753ec4d24b2",
-        "firstSeen": 1798004496,
-        "pushedAt": 1796247071,
-        "tag": "v1.112.1"
       },
       {
         "digest": "sha256:b24ca460c3793d8122b530a6fc569f73b9017e049b21681c13571a9501d11d4e",
@@ -7855,16 +7795,106 @@
     ],
     "ghcr.io/sirkirby/unifi-network-mcp": [
       {
-        "digest": "sha256:637ebfb1c8d0be4c44b06a58d83c59e17a6d5719605fe6e4ec91a5f2ce5555a7",
-        "firstSeen": 1798138873,
-        "pushedAt": 1798138866,
-        "tag": "sha-7552e81"
+        "digest": "sha256:0be25aa1a81246a52bc8d93227026319c8cf0c4dddd96ec9a1966c6fb2e5b7d5",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798167694,
+        "tag": "sha-abffba9"
+      },
+      {
+        "digest": "sha256:0be25aa1a81246a52bc8d93227026319c8cf0c4dddd96ec9a1966c6fb2e5b7d5",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798167694,
+        "tag": "main"
+      },
+      {
+        "digest": "sha256:28abad6aec76713e7c3f6142e1560a20f6bf39f7d107fba0b0ef59f814a8b4bd",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798167346,
+        "tag": "sha-de0cf73"
+      },
+      {
+        "digest": "sha256:295d69498b200615f5516ba97eb81ebe51ac25ed9ba07c9b915d0aab8e3963cf",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798165655,
+        "tag": "0.64.0"
+      },
+      {
+        "digest": "sha256:295d69498b200615f5516ba97eb81ebe51ac25ed9ba07c9b915d0aab8e3963cf",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798165655,
+        "tag": "latest"
+      },
+      {
+        "digest": "sha256:68fd674bf25be56cf065c409797177d7c9b68b6f397cad72246e7195c17ede9c",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798165635,
+        "tag": "sha-48e9a9e"
+      },
+      {
+        "digest": "sha256:8614839969d11f08b1e95c74bdfdf3cf7b1da50f2eca7ccd253035d06a4e57f6",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798165331,
+        "tag": "sha-022ba2d"
+      },
+      {
+        "digest": "sha256:78671b3a6a26183d6ea2cb3da8e1682b265a643fc252530cebb7c7a47d2cc6d6",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798164365,
+        "tag": "sha-40d35e0"
+      },
+      {
+        "digest": "sha256:997234bdf9f544c1d21c91b2233e061bcb3259c30871c24ba017af2aa5187906",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798163053,
+        "tag": "sha-7c5f034"
+      },
+      {
+        "digest": "sha256:f2ad5dc6a627828023c4591e8a99810a4de63c66ef600b9f5acf2b9dfb5477a7",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798160125,
+        "tag": "sha-47858fb"
+      },
+      {
+        "digest": "sha256:f0003c9e166348533c91269f9a4c7a060e6e030312f625ac038af9fda1dc1ec3",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798156487,
+        "tag": "sha-4f23c90"
+      },
+      {
+        "digest": "sha256:9a0a77da7c7e40d28159b733e55a0dc9b437b15def5c1eebfb7385fee08778c0",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798148650,
+        "tag": "sha-4d2866d"
+      },
+      {
+        "digest": "sha256:845b86649cb9b0e316398134c6c26c0e2e4c0a280fc677c998bdcd4cacdf0f8e",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798147634,
+        "tag": "sha-9e4d5fe"
+      },
+      {
+        "digest": "sha256:d4201ff9f83c334a3f1253e98dd9a729968be6e920dc14846ea1a1d42b6a14f8",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798143802,
+        "tag": "sha-2ca4ddc"
+      },
+      {
+        "digest": "sha256:951ae7c189cda06222e074defeb525a6d7568a817e174812b7cbfa864d34783c",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798142969,
+        "tag": "sha-1824f55"
+      },
+      {
+        "digest": "sha256:3fc7217e84794b7d7d034a1c50ea050e2ce081bfc4b9cec669a12e763961de6f",
+        "firstSeen": 1798180511,
+        "pushedAt": 1798140919,
+        "tag": "sha-b2585bd"
       },
       {
         "digest": "sha256:637ebfb1c8d0be4c44b06a58d83c59e17a6d5719605fe6e4ec91a5f2ce5555a7",
         "firstSeen": 1798138873,
         "pushedAt": 1798138866,
-        "tag": "main"
+        "tag": "sha-7552e81"
       },
       {
         "digest": "sha256:6b1218a91da5174045ce89965a34e65890d967f32020007d1f30cdfb824de2a5",
@@ -7877,12 +7907,6 @@
         "firstSeen": 1798138873,
         "pushedAt": 1798127926,
         "tag": "0.63.1"
-      },
-      {
-        "digest": "sha256:3ef263f0b9abd63ac63e094139caff83f48be09a9b8b79365127ef6627b27f4b",
-        "firstSeen": 1798138873,
-        "pushedAt": 1798127926,
-        "tag": "latest"
       },
       {
         "digest": "sha256:ec3e61bc1b84b57d74dd6cc2fed2eb1bed18c2025042bd6d4e33ee2d19cef177",
@@ -8809,52 +8833,10 @@
         "tag": "sha-b60eb1f"
       },
       {
-        "digest": "sha256:2f03d80590213fa3266e7e790d30cae9b767d8a73c479d5c9074ba0c89b2faa5",
-        "firstSeen": 1796944434,
-        "pushedAt": 1796932495,
-        "tag": "sha-33d4c5a"
-      },
-      {
-        "digest": "sha256:1829b8adb9cdbc5af82ce161faff11369ae701c2f22f0b65db85296a3d7114d4",
-        "firstSeen": 1796944434,
-        "pushedAt": 1796931651,
-        "tag": "sha-971d416"
-      },
-      {
-        "digest": "sha256:f43c3199779db0d5e512985a4d670f97dd26ba829efc7e54dbe4c3f30e919a50",
-        "firstSeen": 1796944434,
-        "pushedAt": 1796923654,
-        "tag": "sha-7fcc6f4"
-      },
-      {
-        "digest": "sha256:7bdfab9b3bcfb97f510e891a8b420a5c8e45d1d2fdbba166f17e294d76ee0d35",
-        "firstSeen": 1796944434,
-        "pushedAt": 1796923437,
-        "tag": "sha-230c3c7"
-      },
-      {
-        "digest": "sha256:aead0f012de35a12c7789dc2bd961ddbb9257839a0b72306a750bdf4dde13eaf",
-        "firstSeen": 1796944434,
-        "pushedAt": 1796921053,
-        "tag": "sha-2995c61"
-      },
-      {
         "digest": "sha256:cff426ec5e6c857ad64f29deb7b13415e04e7822beba40ca5f0731f88a0bc789",
         "firstSeen": 1796944434,
         "pushedAt": 1796921047,
         "tag": "0.56.0"
-      },
-      {
-        "digest": "sha256:f4cf2ed0261680128f7af48901123d626c4da206ab3600c6260fd25cc206be7f",
-        "firstSeen": 1796873159,
-        "pushedAt": 1796840917,
-        "tag": "0.55.2"
-      },
-      {
-        "digest": "sha256:7ad4edec565dce442564f5178bc67c16e16b96a83b1312316248df69c444a7c9",
-        "firstSeen": 1798068002,
-        "pushedAt": 1796832425,
-        "tag": "0.55.1"
       }
     ],
     "ghcr.io/spegel-org/helm-charts/spegel": [
