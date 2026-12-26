@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:19:47Z",
+  "generatedAt": "2026-12-26T13:31:18Z",
   "inventory": {
     "failedRepos": [],
     "images": {
@@ -201,13 +201,13 @@
       "ghcr.io/gohugoio/hugo": {
         "pins": [
           {
-            "digest": "sha256:9a16babd604d23ada7858b9171a4d7d9c5c74c468c71548ba84ef6f4a8b7c050",
+            "digest": "sha256:5d6760b0ab7b8b88b4af9a833301b08e8205a3380b277334dfefb8c769041cf6",
             "repo": "anthony-spruyt/blog",
-            "tag": "v0.172.3"
+            "tag": "v0.172.4"
           }
         ],
         "tags": [
-          "v0.172.3"
+          "v0.172.4"
         ]
       },
       "ghcr.io/home-operations/drm-exporter": {
@@ -6531,9 +6531,9 @@
     ],
     "ghcr.io/oxsecurity/megalinter-ci_light": [
       {
-        "digest": "sha256:ce614ac784694366bd60f3dbd814a7fc19cafd5def80cff10098608403390f49",
-        "firstSeen": 1798265987,
-        "pushedAt": 1798242961,
+        "digest": "sha256:8eb718ba03f867b83961c2109500333c7dbaa1e584bc7c638023ad63eb3eb047",
+        "firstSeen": 1798291878,
+        "pushedAt": 1798290520,
         "tag": "beta"
       },
       {
@@ -6635,9 +6635,9 @@
     ],
     "ghcr.io/oxsecurity/megalinter-go": [
       {
-        "digest": "sha256:23568021138bf5d8e462195a7a523b6ea53ffcd57293dbb28ff143c7191dddd9",
-        "firstSeen": 1798265987,
-        "pushedAt": 1798242987,
+        "digest": "sha256:07924596bcd7dc7bda1bbda9e2140423d61a25b3882b0bac0ffc7f24a07e6766",
+        "firstSeen": 1798291878,
+        "pushedAt": 1798290558,
         "tag": "beta"
       },
       {
@@ -8707,12 +8707,6 @@
         "tag": "sha-5f392c2"
       },
       {
-        "digest": "sha256:97cfb5a3711cfef29535d72e8b98088db0c2e335f49919c6036cc65a28f5eb2b",
-        "firstSeen": 1797002952,
-        "pushedAt": 1796946702,
-        "tag": "sha-d7e0111"
-      },
-      {
         "digest": "sha256:4cb0d7e1e5df3288f86d02afebf389850252d26e97e0bbf41666a7bec23265d1",
         "firstSeen": 1796944434,
         "pushedAt": 1796939624,
@@ -9029,6 +9023,12 @@
     ],
     "ghcr.io/victoriametrics/helm-charts/victoria-logs-single": [
       {
+        "digest": "sha256:b22e241629afb5d0040092c27b1cae6ded47a30570a7087307f56b30c9ceff8f",
+        "firstSeen": 1798291878,
+        "pushedAt": 1798285535,
+        "tag": "0.13.16"
+      },
+      {
         "digest": "sha256:d594335b1378e99cf773c84412dccc55e0cf1754fe2846d2ec85030f31721670",
         "firstSeen": 1797002952,
         "pushedAt": 1796967464,
@@ -9330,6 +9330,12 @@
       }
     ],
     "ghcr.io/victoriametrics/helm-charts/victoria-metrics-k8s-stack": [
+      {
+        "digest": "sha256:c513473766f69a0df0f6565d3870f9d1927f99fc27812374e3a643e1aa6f15b9",
+        "firstSeen": 1798291878,
+        "pushedAt": 1798285537,
+        "tag": "0.102.0"
+      },
       {
         "digest": "sha256:d6eeeaef1f698280df98530f3c4fa146f3f92b9e6ddcf5f8bd405558af940c9f",
         "firstSeen": 1797868405,
